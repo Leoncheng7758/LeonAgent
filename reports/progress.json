@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-09T19:20:09+09:00",
-  "phase": "film_isolated_benchmark_and_real_cpu_resume",
+  "jst": "2026-12-09T20:31:43+09:00",
+  "phase": "continuous_cpu_real_supervision",
   "stats": {
     "by_scene": {
       "insect": {
@@ -162,12 +162,12 @@
     "teacher_rife_cached": true,
     "all_eval_frozen": true
   },
-  "new_independent_originals": 1,
+  "new_independent_originals": 4,
   "new_real_supervision": 3,
-  "cumulative_real_supervision": 5,
-  "cumulative_supervised_originals": 3,
-  "new_supervision_cpu_steps": 4,
-  "current_resumed_cpu_run_step": 8,
+  "cumulative_real_supervision": 12,
+  "cumulative_supervised_originals": 7,
+  "new_supervision_cpu_steps": 12,
+  "current_resumed_cpu_run_step": 20,
   "new_teacher_qualified_for_commercial_train": 0,
   "new_teacher_distillation_cpu_steps": 0,
   "new_teacher_distillation_gpu_steps": 0,
@@ -230,5 +230,76 @@
     "new_formal_kd_admissions": 0,
     "actual_gpu_s": 0,
     "total_production_throughput": null
+  },
+  "cpu_continuation": {
+    "jst": "2026-12-09T20:31:43+09:00",
+    "student_parameters": 57434816,
+    "cpu_absolute_step": 20,
+    "cpu_new_supervision_steps": 12,
+    "cpu_new_kd_steps": 0,
+    "gpu_new_steps": 0,
+    "formal_teacher_groups_new": 0,
+    "gpu_check": "One scheduled same-account free T4 recheck remains pending; previous live no GPU.",
+    "new_verified_source_files": 4,
+    "new_admitted_source_files": 2,
+    "new_admitted_supervision": 3,
+    "cumulative_admitted_supervision": 12,
+    "cumulative_supervised_sources": 7,
+    "training_compute_s": 108.37251574000004,
+    "mean_step_s": 9.031042978333337,
+    "visible_vcpu": 9,
+    "threads": 4,
+    "micro_batch": 2,
+    "precision": "FP32",
+    "peak_rss_mib": 2187.30859375,
+    "holdout": {
+      "prior": [
+        23.953787443269743,
+        0.6439362267653147
+      ],
+      "after": [
+        24.294933164221707,
+        0.6514414608478546
+      ],
+      "farneback": [
+        28.527316767167523,
+        0.7524156828721364
+      ],
+      "linear": [
+        26.21477907004098,
+        0.6630990227063497
+      ]
+    },
+    "holdout_count": 15,
+    "holdout_sources": 5,
+    "holdout_seconds": 84.38790287199981,
+    "checkpoint": {
+      "step": 20,
+      "weights_file": "LeonFrame_V01_CPU_Step20_Weights.pt",
+      "weights_sha256": "91cb264483dacd64fa22033169017e76ff2e9a2fafd5c7770f3cb5ef3497f8b4",
+      "optimizer_rng_cursor_file": "LeonFrame_V01_CPU_Step20_Resume_State.pt",
+      "optimizer_resume_sha256": "6ecece477409ed3b933b43cd2fbd77aa9af67ff0881ef71d0d7c14deda4ec866",
+      "full_checkpoint_sha256": "f283356bfc02aed7b696157875d4e4ef1b6fd1e9dceec8ee69fd1d065a90db92",
+      "dataset_sha256": "6a7c86fd9e4d4728b623e237fd560d787e6bcc78c6c4f69e93e7bada490b320d",
+      "reload_verified": true
+    },
+    "film": {
+      "teacher": "google/film/TensorFlow2/film/1;Kaggle:1049",
+      "archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+      "device": "CPU",
+      "tf_version": "2.19.1",
+      "actual_calls": 12,
+      "source_count": 7,
+      "numeric_pass_count": 3,
+      "screen_pass_count": 2,
+      "subjective_review": "completed_for_screen_passes",
+      "formal_kd_admissions": 0,
+      "mean_inference_s": 3.4616320362499664,
+      "mean_validation_and_cache_s": 0.07148430649997788,
+      "wall_s": 46.321191252999824,
+      "visual_reviewed": 2,
+      "visual_pass_research_only": 1
+    },
+    "current_session_zero_fees": true
   }
 }

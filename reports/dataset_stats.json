@@ -417,5 +417,84 @@
       }
     ],
     "untouched_original_gpu_payload": true
+  },
+  "cpu_newbatch": {
+    "new_independent_files_verified": 4,
+    "new_admitted_originals": 2,
+    "new_admitted_groups": 3,
+    "cumulative_supervision_groups": 12,
+    "cumulative_supervision_originals": 7,
+    "numeric_candidates": 95,
+    "reject_and_admit_counts": {
+      "low_motion": 27,
+      "visual_rejected": 30,
+      "cut_or_excess_motion": 25,
+      "admitted": 3,
+      "near_duplicate": 10
+    },
+    "pinned_source_and_group_hashes": [
+      {
+        "id": "v8/0000",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_sha256": "c6a21a3a7619ca7fbcbc1b4d012d7098d18f599f0200f735d31cae15a4772dd1",
+        "source_sha1": "8b88e51a5726642ec427b7067fd6f6743fe8c741",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AV8.webm&oldid=1060986341",
+        "author": "BMKME",
+        "files": {
+          "F0.png": "0aa1e5c84e6b079fe8c563b14f14bf05eec6308950ff2a329259e9a4a6a6e477",
+          "F1.png": "83625ebc90d13eac4e7a9c3cf75aea7aa7c1b0cd67990314137b821da6629eab",
+          "F2.png": "50931eeb806d91d4d4e56a04930e467d1aba1eb609ee3b8aee14396988d5ab7d"
+        },
+        "frames_20fps": [
+          0,
+          4,
+          8
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "waterstream/0000",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_sha256": "26e471fdcd86dc91d4aa2a9a1eca0733b1761cad3c86d94196e3c6b60de4e96f",
+        "source_sha1": "373afa93e8f271a91a3675d978fce507f8fd386a",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AStreamOfFlowingWater.webm&oldid=1027598927",
+        "author": "Patjos.scot",
+        "files": {
+          "F0.png": "0e390c07209d185e21d1e7c62bd7bd6cb8980370041ca836552973e7ef80f69a",
+          "F1.png": "f0a3a3b058cdd2d5c52ae9f535f889f118bf04f234edd1f0f2d34e02d83534a1",
+          "F2.png": "33df426562191a81fbd62cd56ea625800fa10b787c31dd8e8b901fa39a742928"
+        },
+        "frames_20fps": [
+          0,
+          4,
+          8
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "waterstream/0416",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_sha256": "26e471fdcd86dc91d4aa2a9a1eca0733b1761cad3c86d94196e3c6b60de4e96f",
+        "source_sha1": "373afa93e8f271a91a3675d978fce507f8fd386a",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AStreamOfFlowingWater.webm&oldid=1027598927",
+        "author": "Patjos.scot",
+        "files": {
+          "F0.png": "2ea0bc15b3a1f5a000d07bfc7bb6493f4c8d6bfbaa3d2b529626307cb8a173be",
+          "F1.png": "c374f4dfe93714295b7eff0d746f633ccd828e814dbb030105d2ff2748b0eba6",
+          "F2.png": "b537d2b9cec3fa76b266b49384a35f4d629f768d45a9b7af722a773e09b3e0ea"
+        },
+        "frames_20fps": [
+          416,
+          420,
+          424
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      }
+    ],
+    "new_formal_teacher_groups": 0,
+    "holdout_not_train": true
   }
 }

@@ -26,3 +26,8 @@ RIFE 4.25-lite 实际 CPU 可运行，最初严格加载报额外键，已按作
 - 19:43 JST 核对，GPU 状态无新证据：无重复连接，等待 Kaggle 用户登录，未读取或上传私人 Drive。
 
 - 20:13 JST 未有 Kaggle 登录回复或新的 GPU 分配信号，按间隔不刷连接；保留 20:43 JST 单次可核查。新实拍仅监督，教师商用准入仍未放行。
+
+## Continuity update at 2026-12-09T20:31:43+09:00
+- Supersedes any prior pause of CPU training: 12 real supervision updates, Step 20 verified and reloaded. More source diversity is needed before the 100-update target; do not oversample 12 groups as a substitute.
+- FILM v1 formal production teacher path gated by unresolved provenance, not an explicit prohibition in Apache 2.0. Keep research outputs segregated. Do not use held-out windows for training. Separate KD counter remains zero.
+- When a real free GPU returns, diagnostics and benchmark may run without resetting training. Do not start the old Step-8 cell for a production continuation; update and verify the Step-20 model/optimizer/RNG/cursor integration first. Private Drive access remains limited to user-authorized action.

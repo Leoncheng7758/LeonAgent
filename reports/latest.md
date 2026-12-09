@@ -1,3 +1,13 @@
+# LeonFrame V0.1 | 2026-12-09T20:31:43+09:00
+- Verified **57,434,816 parameters**. Resumed both weights and AdamW optimizer at CPU step 8. **12 new real FP32 supervised optimizer steps, reached Step 20**; one pass over 12 admitted groups, including the four already queued and the three new groups. KD 0; GPU 0. Batch: two 64px tiles per microbatch, eight microbatches per 256px group, four CPU compute threads.
+- Active optimizer-step time 108.37 s (9.03 s/update). 9 visible logical CPUs; current phase process peak RSS 2187 MiB. Loss range 0.019525–0.187009, different groups.
+- Source production: four new CC0 originals verified against Commons SHA-1, 95 candidates, three accepted from two new originals; total 12 accepted groups, seven origins. 25 cuts/excess motion, 27 low motion, 10 perceptual duplicates, 30 visual rejections. No rights-sensitive downloads accepted into training. Decoder/screening only was measured; end-to-end rate not validated.
+- Independent paired evaluation, 15 frozen windows / five sources, full 256px output: Step 8 **23.9538 dB / 0.64394**, Step 20 **24.2949 dB / 0.65144**, Farneback **28.5273 dB / 0.75242**. Not production acceptance.
+- Reloaded checkpoint, equal output with reloaded model, optimizer restored, RNG and data cursor stored. Whole checkpoint SHA-256 `f283356bfc02aed7b696157875d4e4ef1b6fd1e9dceec8ee69fd1d065a90db92`; no weights committed.
+- Isolated FILM CPU rerun: **12** calls, 3.462 s/call, 2 passed numerical/motion gates, 1 passed visual research review; commercial training credits: 0.
+- Prior live free Colab check did not provide GPU; next reasonable recheck remains scheduled, no GPU seconds or acceleration measured. No new charges. Commercial KD currently separate and blocked at license risk gate; the supervised branch is active. Delivery target Dec 18 unchanged; no production quality claims.
+
+## Previous verified record
 # LeonFrame V0.1 · 半小时实测
 
 记录：2026-12-09T19:17:54+09:00。教师评测集冻结，与训练分离。
