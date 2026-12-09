@@ -22,3 +22,5 @@ RIFE 4.25-lite 实际 CPU 可运行，最初严格加载报额外键，已按作
 
 ### 19:35 JST：新 Notebook 的明确 T4 请求复核
 点击 `Connect T4` 后界面一度显示已连接，但 `nvidia-smi` 返回 `FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'`；19:35:29 JST 实机检测：`/dev/nvidia*=[]`、`torch.cuda.is_available()=False`、设备名和显存为空、TensorFlow GPU 列表 `[]`。因此实际连接为无 GPU 后端，未执行 FILM 或学生训练，不计入 GPU 运行。仅断开本次新建的临时运行时。
+
+- 19:43 JST 核对，GPU 状态无新证据：无重复连接，等待 Kaggle 用户登录，未读取或上传私人 Drive。

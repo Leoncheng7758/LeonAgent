@@ -21,3 +21,8 @@
 
 ### 19:35 JST：新 Notebook 的明确 T4 请求复核
 点击 `Connect T4` 后界面一度显示已连接，但 `nvidia-smi` 返回 `FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'`；19:35:29 JST 实机检测：`/dev/nvidia*=[]`、`torch.cuda.is_available()=False`、设备名和显存为空、TensorFlow GPU 列表 `[]`。因此实际连接为无 GPU 后端，未执行 FILM 或学生训练，不计入 GPU 运行。仅断开本次新建的临时运行时。
+
+## 19:43 JST 定时核对
+- P0 免费 GPU：无新可用信号，未重复刷连接。最近 Colab 实测显示仅无 GPU 后端；Kaggle 登录交接等待回复，账户额度未验证；GCP 账单 403，按 Free Trial 限制未启动任何资源。型号/显存/CUDA、GPU FILM 延迟及加速比未测。GPU 0 秒、0 个真实训练步，新增正式蒸馏 0 组、0 步，零新增费用。
+- 新获得 1 个文件级 CC0 原视频、机械钟连续运动。CPU 解码 422 帧，抽取21个不重叠候选，20个与保留样本感知近似不计，1个检查通过进入独立普通监督池。累计合格普通监督6组/4源，本期新样本尚未训练；旧 GPU Notebook 输入包仍固定5组。留出窗无变更。此单源处理不作为批量产能。
+- 训练保持上一 57M CPU Step 8，无新增 CPU 步、Loss、Checkpoint、教师推理或验证结果。100 固定窗 CPU FILM 基线 1.794 秒/组，固定15窗学生23.03 dB 对传统25.62 dB。

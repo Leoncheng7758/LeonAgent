@@ -213,7 +213,7 @@
     }
   ],
   "new_gear_real_supervision_groups": 1,
-  "latest_checked_jst": "2026-12-09T19:20:09+09:00",
+  "latest_checked_jst": "2026-12-09T19:43:00+09:00",
   "new_independent_originals_this_period": 1,
   "latest_train_source": {
     "author": "AdamLynnMcGill007",
@@ -288,8 +288,36 @@
     ]
   },
   "continuation_real_supervision_groups": 3,
-  "cumulative_admitted_real_supervised_groups": 5,
+  "cumulative_admitted_real_supervised_groups": 6,
   "commercial_teacher_groups_new": 0,
   "film_holdout_only_verified": 100,
-  "film_holdout_visual_pass": 23
+  "film_holdout_visual_pass": 23,
+  "clock_addendum": {
+    "id": "clock0",
+    "split": "train_supervision_only",
+    "teacher_outputs": false,
+    "status": "admitted",
+    "license": "CC0-1.0",
+    "author": "Darklanlan",
+    "source_sha256": "069d9a266f584f14f009a2bc7d2e7fbc20cc87bdffebb8be87573ca939d2eb8b",
+    "source_sha1": "1f3b63e6742f38c331a81bb2e872597b9e394c96",
+    "source_url": "https://commons.wikimedia.org/w/index.php?title=File:Mechanical_movement_of_pendulum_clock.webm&oldid=1138368179",
+    "resolution": 256,
+    "frames_20fps": [
+      0,
+      4,
+      8
+    ],
+    "file_sha256": {
+      "F0.png": "da3415e76c95a4c46a78d61ec03d41aa2522e33318c2b9bfd725f10c6e8bc023",
+      "F1.png": "8591c158bdbda9e8083b219afe2647e0cad53b3bf0b0ef31d04fed313e0756a5",
+      "F2.png": "a8464e7f35fce5c91dc79ae1bfe64d2b169ab79c129d6886a4b159148b1d5804"
+    },
+    "notes": "Positive real-motion area 0.04568, adjacent maximum mean RGB difference 3.036/255; reviewed actual frames, mechanical movement same continuous scene; no visible people/plates/labels; soundtrack omitted.",
+    "decoded_frames": 422,
+    "candidate_windows": 21,
+    "near_duplicate_windows": 20,
+    "admitted_windows": 1,
+    "in_preexisting_gpu_input_zip": false
+  }
 }

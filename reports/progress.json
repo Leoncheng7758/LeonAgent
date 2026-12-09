@@ -216,5 +216,19 @@
     "matched_speedup": null,
     "actual_gpu_optimizer_steps": 0,
     "new_qualified_distill_train_groups": 0
+  },
+  "period_check": {
+    "jst": "2026-12-09T19:43:00+09:00",
+    "live_new_gpu_request": false,
+    "free_gpu_signal_new": false,
+    "new_real_supervision_groups": 1,
+    "cumulative_real_supervision_groups": 6,
+    "cumulative_real_supervision_originals": 4,
+    "new_cpu_optimizer_steps": 0,
+    "new_gpu_optimizer_steps": 0,
+    "new_teacher_calls": 0,
+    "new_formal_kd_admissions": 0,
+    "actual_gpu_s": 0,
+    "total_production_throughput": null
   }
 }
