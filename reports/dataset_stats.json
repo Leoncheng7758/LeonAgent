@@ -108,5 +108,109 @@
     "noticeable_double_edges": 1,
     "other_artifact": "water smears moving reflections",
     "notes": "Three fixed evaluation windows only; not an estimate for the full batch."
-  }
+  },
+  "rife_heldout_eval": {
+    "by_scene": {
+      "insect": {
+        "n": 20,
+        "rife_psnr": 18.256855535507203,
+        "rife_ssim": 0.5357959240674972,
+        "numeric": 0,
+        "screen": 0,
+        "visual_pass": 0
+      },
+      "mobile": {
+        "n": 22,
+        "rife_psnr": 31.806132489984687,
+        "rife_ssim": 0.9623079950159247,
+        "numeric": 20,
+        "screen": 18,
+        "visual_pass": 16
+      },
+      "pool": {
+        "n": 18,
+        "rife_psnr": 43.915491898854576,
+        "rife_ssim": 0.9010830620924631,
+        "numeric": 12,
+        "screen": 0,
+        "visual_pass": 0
+      },
+      "sands": {
+        "n": 20,
+        "rife_psnr": 28.392888259887695,
+        "rife_ssim": 0.7646931767463684,
+        "numeric": 2,
+        "screen": 2,
+        "visual_pass": 2
+      },
+      "water": {
+        "n": 20,
+        "rife_psnr": 15.42118172645569,
+        "rife_ssim": 0.4476093128323555,
+        "numeric": 0,
+        "screen": 0,
+        "visual_pass": 0
+      }
+    },
+    "actual": 100,
+    "target": 100,
+    "numeric_gate_pass": 34,
+    "numeric_plus_motion_gate": 20,
+    "visual_reviewed": 20,
+    "visual_pass": 18,
+    "research_cache_only": true,
+    "commercial_train_count": 0,
+    "cache_and_infer_wall_s": 55.16511029499998,
+    "rife_mean_cpu_s": 0.07785562777999644,
+    "model_weights_sha256": "81cdba223fe72a120130cc8552e5d2ecac824259d406f0c15323b3decf96b8b1",
+    "benchmark_complete": true
+  },
+  "heldout_sources": [
+    {
+      "id": "sands",
+      "sha256": "e0c6f9d63f3d806331b52fbb6a8b4fa001286462ba341d5e8973debec6a9dcbe",
+      "author": "L. Shyamal",
+      "license": "CC0-1.0",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File:Teri_sands.webm&oldid=774390196",
+      "motion": "camera_motion",
+      "split": "eval_frozen"
+    },
+    {
+      "id": "water",
+      "sha256": "f9151005b131635b83d843b707364332874adacb66848a678ddad96b31779978",
+      "author": "17davidsons",
+      "license": "CC0-1.0",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File:Water_surface.webm&oldid=1305655836",
+      "motion": "deformation",
+      "split": "eval_frozen"
+    },
+    {
+      "id": "insect",
+      "sha256": "cb2cb4cf486cb57f7b1d7159b7b0ca7a4b38e504a4ab21db09850c31fde1e3a7",
+      "author": "L. Shyamal",
+      "license": "CC0-1.0",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File:Blaberidae_walking.webm&oldid=1027333383",
+      "motion": "articulated_occlusion",
+      "split": "eval_frozen"
+    },
+    {
+      "id": "pool",
+      "sha256": "0f3520eb11d87ac39a3544e4e9082698a76b689abc9e830cdf4fdeb7903e4976",
+      "author": "MarkBuckawicki",
+      "license": "CC0-1.0",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File:Quick_Pool_Break.webm&oldid=462819491",
+      "motion": "fast_objects",
+      "split": "eval_frozen"
+    },
+    {
+      "id": "mobile",
+      "sha256": "184e95d298c317376806c3cc2270f503a5aa707cfc57f616e6c6f9a3cc322005",
+      "author": "Fons Heijnsbroek",
+      "license": "CC0-1.0",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File:Mobiel_film_3.webm&oldid=1098528447",
+      "motion": "rotation",
+      "split": "eval_frozen"
+    }
+  ],
+  "new_gear_real_supervision_groups": 1
 }

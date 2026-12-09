@@ -24,5 +24,12 @@
     "optimizer_sha256": "c3f9c2743f58b0d19c9e9645e2194c77e0475e065151885029d48eb0488bd14c",
     "private_archive": false,
     "reloaded": true
+  },
+  {
+    "profile": "supervision_gear_new",
+    "step": 4,
+    "weights_sha256": "be8a1cd810acd25051d1a02a7852c7196a4de963f63fc67f9e6d7220a68f1a16",
+    "optimizer_sha256": "0d3bed7b1f748ea745a0cd608416520d8e01adbcc0984b5d2b5fba10322c8dcc",
+    "reload": true
   }
 ]

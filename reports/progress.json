@@ -1,30 +1,72 @@
 {
-  "date_jst": "2026-12-09T18:27:47+09:00",
-  "kd_baseline_steps": 1,
-  "matched_budget": 4,
-  "matched_four_way_means": {
-    "farneback": {
-      "psnr": 23.847250755670096,
-      "ssim": 0.7527889013290405
+  "jst": "2026-12-09T18:44:10+09:00",
+  "phase": "pretrained_teacher_rife425lite_isolated",
+  "stats": {
+    "by_scene": {
+      "insect": {
+        "n": 20,
+        "rife_psnr": 18.256855535507203,
+        "rife_ssim": 0.5357959240674972,
+        "numeric": 0,
+        "screen": 0,
+        "visual_pass": 0
+      },
+      "mobile": {
+        "n": 22,
+        "rife_psnr": 31.806132489984687,
+        "rife_ssim": 0.9623079950159247,
+        "numeric": 20,
+        "screen": 18,
+        "visual_pass": 16
+      },
+      "pool": {
+        "n": 18,
+        "rife_psnr": 43.915491898854576,
+        "rife_ssim": 0.9010830620924631,
+        "numeric": 12,
+        "screen": 0,
+        "visual_pass": 0
+      },
+      "sands": {
+        "n": 20,
+        "rife_psnr": 28.392888259887695,
+        "rife_ssim": 0.7646931767463684,
+        "numeric": 2,
+        "screen": 2,
+        "visual_pass": 2
+      },
+      "water": {
+        "n": 20,
+        "rife_psnr": 15.42118172645569,
+        "rife_ssim": 0.4476093128323555,
+        "numeric": 0,
+        "screen": 0,
+        "visual_pass": 0
+      }
     },
-    "teacher": {
-      "psnr": 24.111873360082924,
-      "ssim": 0.7656830350557963
-    },
-    "supervision": {
-      "psnr": 19.164527471066872,
-      "ssim": 0.4916369716326396
-    },
-    "distillation": {
-      "psnr": 19.163962036374677,
-      "ssim": 0.4915912051995595
-    }
+    "actual": 100,
+    "target": 100,
+    "numeric_gate_pass": 34,
+    "numeric_plus_motion_gate": 20,
+    "visual_reviewed": 20,
+    "visual_pass": 18,
+    "research_cache_only": true,
+    "commercial_train_count": 0,
+    "cache_and_infer_wall_s": 55.16511029499998,
+    "rife_mean_cpu_s": 0.07785562777999644,
+    "model_weights_sha256": "81cdba223fe72a120130cc8552e5d2ecac824259d406f0c15323b3decf96b8b1",
+    "benchmark_complete": true
   },
-  "matched_holdout_source_count": 3,
-  "new_admitted_train_teacher_groups": 0,
-  "completed_teacher_inferences": 52,
-  "mean_inference_cpu_s": 0.16027546536537984,
-  "gpu_steps": 0,
-  "commercial_clearance": false,
-  "total_teacher_inferences_this_report": 64
+  "mean": {
+    "rife_psnr": 27.31632279396057,
+    "rife_ssim": 0.723522392809391,
+    "frozen_psnr": 27.74752006530762,
+    "frozen_ssim": 0.7143690310418606,
+    "frozen_mean_cpu_s": 0.13918084565999833,
+    "paired_n": 100
+  },
+  "commercial_rife_distill_groups": 0,
+  "new_rife_kd_steps": 0,
+  "supervision_gear_new_cpu_steps": 4,
+  "gpu_steps": 0
 }

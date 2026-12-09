@@ -11,3 +11,6 @@
 | Wan2.2 TI2V-5B | [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/main/LICENSE.txt) | [官方权重明确 Apache-2.0](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)，拟使用版本未锁。 | 未获逐项训练素材与衍生商业使用链路证明；不作为本阶段低成本插帧教师。 |
 
 实跑教师使用自研几何数据训练的神经融合器，配合 OpenCV DIS 和前后向投影；不包含第三方模型权重。视频文件的 CC0/CC BY 许可与片中人物、车牌和品牌等第三方权利分别复查。
+
+## 纠偏更新：RIFE 4.25-lite
+[官方发布说明](https://github.com/hzwer/Practical-RIFE/blob/bbfd2ea90910789a860ea3e2b32a240cd577b75e/README.md#trained-model)对该预训练下载明确 MIT，本轮实际使用发布者官方 Google Drive 归档；权重 SHA256 `81cdba223fe72a120130cc8552e5d2ecac824259d406f0c15323b3decf96b8b1`，不是第三方转换权重。MIT 是明确的代码和权重使用依据；尚未查到对该二进制的明确非商用条款。训练数据未完全披露属于透明度和潜在第三方风险，不等于权重被判不可商用。现只用于隔离评估；商业学生准入尚未放行。FILM、GMFlow、RAFT 单独审计不变，未实际部署。
