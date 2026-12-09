@@ -2544,5 +2544,296 @@
         "teacher_sha256": "3012f5c290a91d33f6cb744596aac91c7a80b981328e5d4722671fa42cdaf7eb"
       }
     ]
+  },
+  "real_motion_0143_actual": {
+    "jst": "2026-12-10T01:50:02+09:00",
+    "acquisition": {
+      "verified": 5,
+      "intended": [
+        "tokyorail",
+        "shinybeetle",
+        "woodcarve6",
+        "woodcarve8",
+        "sordida",
+        "woodshop",
+        "morningbeetle",
+        "cutting"
+      ],
+      "issues": [
+        {
+          "source": "tokyorail",
+          "error": "AssertionError",
+          "reason": "no verified own-work declaration"
+        },
+        {
+          "source": "morningbeetle",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "cutting",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        }
+      ],
+      "rate_limit": null
+    },
+    "filtered_source_count": 4,
+    "excluded_source_count": 1,
+    "screened_candidates": 91,
+    "candidate_disposition": {
+      "visual_rejected": 69,
+      "near_duplicate": 6,
+      "admitted": 12,
+      "cut_or_excess_motion": 4
+    },
+    "screen_cpu_s": 9.289572390000103,
+    "observed_end_to_end_sample_admission_s": 220.4454083442688,
+    "accepted_supervised_groups_new": 12,
+    "accepted_supervised_groups_total": 103,
+    "new_independent_video_sources": 3,
+    "independent_video_sources_total": 42,
+    "official_cpu_film_calls": 19,
+    "official_cpu_film_average_s": 0.7504811278947607,
+    "official_cpu_film_qc_cache_s": 0.030715582105250706,
+    "film_decisions": {
+      "admit": 6,
+      "auto_reject": 12,
+      "visual_reject": 1
+    },
+    "film_rejections_overlapping": {
+      "psnr_below_28": 7,
+      "ssim_below_0.90": 7,
+      "motion_roi_psnr_below_21": 11
+    },
+    "new_true_kd_groups": 6,
+    "new_true_kd_sources": 3,
+    "total_true_kd_groups": 33,
+    "total_true_kd_sources": 19,
+    "cpu_paired_updates_each": 6,
+    "active_optimizer_s": {
+      "film_kd": 27.33514230700348,
+      "supervision": 26.54575216700505
+    },
+    "recorded_absolute_step": 64,
+    "gpu_steps": 0,
+    "added_fees": 0,
+    "commercial_release_approved": false,
+    "source_files": [
+      {
+        "id": "shinybeetle",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AShiny+golden+beetle+in+a+bottle.webm&oldid=1226245262",
+        "author": "Andy Li",
+        "license": "CC0-1.0",
+        "original_sha1": "92bc7a95cea2e60da07fbf1e494ec4d525102cce",
+        "original_sha256": "d290d437666af14fa2e993811411e56d5cba15ea55b50ba2e43d24c65b01d614"
+      },
+      {
+        "id": "woodcarve6",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWood+curving+process+6.webm&oldid=1220010637",
+        "author": "Ainembabazi leviticus",
+        "license": "CC0-1.0",
+        "original_sha1": "6480ecd220e518a02a44064ff3baae5591630d56",
+        "original_sha256": "c1d16ed95888d9e44acdc0ba8f20f16064bd9efb303f5cc774605315bf761f43"
+      },
+      {
+        "id": "sordida",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AB.+sordida+wing+buzz.webm&oldid=1279118946",
+        "author": "Caydebug",
+        "license": "CC0-1.0",
+        "original_sha1": "10a6a5f5d73c764efac4003355ae2d63f8050fd3",
+        "original_sha256": "a3be9dbc76efd8ab7c7d69962a12c9f7b97ca85725a890b3c1c733c098d28418"
+      },
+      {
+        "id": "woodshop",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AMondial+des+M%C3%A9tiers+2020+-+atelier+de+menuiserie.webm&oldid=806036339",
+        "author": "Benoît Prieur",
+        "license": "CC0-1.0",
+        "original_sha1": "88064469f310e412ccf51b0f634534c72710dd2f",
+        "original_sha256": "92465905c041189ab8569c176a71415241c00880d1b367246706b222292dd1cc"
+      }
+    ],
+    "source_exclusions": [
+      {
+        "id": "woodcarve8",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWood+curving+process+8.webm&oldid=1060411116",
+        "license": "CC0-1.0",
+        "original_sha1": "d2aecb697c376e4aa4be0c6f10ba234a3b76c0bb",
+        "original_sha256": "36eaf18f59484de4bf6c3e91ab264067153a3adfd8558bcbab0cac1d882872d8",
+        "isolation_reason": "same named camera/production series as woodcarve6; reserve outside this batch"
+      }
+    ],
+    "real_supervision_admitted": [
+      {
+        "id": "shinybeetle/0204",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AShiny+golden+beetle+in+a+bottle.webm&oldid=1226245262",
+        "source_sha256": "d290d437666af14fa2e993811411e56d5cba15ea55b50ba2e43d24c65b01d614",
+        "files": {
+          "F0.png": "67574e06391df785038519e47979e3bfd4623d4cace4bbe1a0088f1f041fd962",
+          "F1.png": "15da4c803e6b4dc313e64546efe1cfdca7b45046fe042a1a94c914885a70a8ce",
+          "F2.png": "067ddd8637a463fa4f395c2ea62447387a8a6a7c2c79c6610b1ad3fbffea1573"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "shinybeetle/0360",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AShiny+golden+beetle+in+a+bottle.webm&oldid=1226245262",
+        "source_sha256": "d290d437666af14fa2e993811411e56d5cba15ea55b50ba2e43d24c65b01d614",
+        "files": {
+          "F0.png": "8f85525077e9ca6d64aa6e40d3e994a8ac1709d5ae7950a4ceb0aae26d81cd03",
+          "F1.png": "3db88847bcfd3d806fe0c90c9f4d4efc747cb229c49f0d62c7fca4b003db5e6b",
+          "F2.png": "1873256cb2e6e7cadb485f135b5886a7d8b5066508b501e53826c18ac7f74b67"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "shinybeetle/0372",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AShiny+golden+beetle+in+a+bottle.webm&oldid=1226245262",
+        "source_sha256": "d290d437666af14fa2e993811411e56d5cba15ea55b50ba2e43d24c65b01d614",
+        "files": {
+          "F0.png": "fa39f3685a9edb8aee8f79b0c4ee9aa77413db52ab944aa14531b008a6519a9c",
+          "F1.png": "34710b2564dfcea8fb43c4782902e1079fd39840c07ec923186f9d372867c252",
+          "F2.png": "121ff6e6cf559126a379b6b7496c8a2dabe74bd1c015c82d7ab54e4f9bb4538b"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "sordida/0024",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AB.+sordida+wing+buzz.webm&oldid=1279118946",
+        "source_sha256": "a3be9dbc76efd8ab7c7d69962a12c9f7b97ca85725a890b3c1c733c098d28418",
+        "files": {
+          "F0.png": "573464d21857ea30a3c50e41ee5584f84395324ebb75c06f92f8ab988151ec7f",
+          "F1.png": "df104d83f9d5f65e4965eacb12ddd5e3baf15b2bb0404f42c5786f2d42857080",
+          "F2.png": "096bb4355a3a756b72b66bbff8f3a4d199efb1fc7a4e4b4f1065c326d9a9c182"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "sordida/0060",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AB.+sordida+wing+buzz.webm&oldid=1279118946",
+        "source_sha256": "a3be9dbc76efd8ab7c7d69962a12c9f7b97ca85725a890b3c1c733c098d28418",
+        "files": {
+          "F0.png": "ac0df9a13ba3a885334ee77b8e2ca0d0d094c6d943d4e1285115d16e4758a356",
+          "F1.png": "f55b67bddb18f36c12af9c4560a613534eb542ea6c4340f6a635c863408ebd67",
+          "F2.png": "b417f3d12e92bdd949537fa6d6005c027ecd0fd26a7a5a8a03d74302536ba9a8"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "sordida/0108",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AB.+sordida+wing+buzz.webm&oldid=1279118946",
+        "source_sha256": "a3be9dbc76efd8ab7c7d69962a12c9f7b97ca85725a890b3c1c733c098d28418",
+        "files": {
+          "F0.png": "6d6e0d5492053337f46bafd0a25043021e3ee856949ba0db6d783793301c8140",
+          "F1.png": "25cee4f646fe46690019f27305d709bb7c977afef402be413f52c5ce6c56b8c9",
+          "F2.png": "7588dcde9fccb42ff92e51dc11aab3b917d94d0cde1c38c3268d6118e605d4c8"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "sordida/0144",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AB.+sordida+wing+buzz.webm&oldid=1279118946",
+        "source_sha256": "a3be9dbc76efd8ab7c7d69962a12c9f7b97ca85725a890b3c1c733c098d28418",
+        "files": {
+          "F0.png": "73153551701cb0ac70c4bc885d9a9ad333ede1b877bd83d62efb02d8e6a214c8",
+          "F1.png": "cb1187c9820c2ac486b38337a6532c12c1e11e88b7938f35e98d562b26e3460d",
+          "F2.png": "e13479449f66958a5f3a9d390308e9ede315b411965e8be2766b47374af5467c"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "sordida/0168",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AB.+sordida+wing+buzz.webm&oldid=1279118946",
+        "source_sha256": "a3be9dbc76efd8ab7c7d69962a12c9f7b97ca85725a890b3c1c733c098d28418",
+        "files": {
+          "F0.png": "3d42de2dcc87b1759d3257d24b6d453408e757fd7d9a2d191fd5853efd0cc5fd",
+          "F1.png": "06675950b1bddb8f91ceed977d58434d13f6beef75c36e3468ea884fc412e94e",
+          "F2.png": "2267a1dc2ed7455ae9fcf7bed4bec6f894763d700e2a43843a653c6664fe7cd7"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "sordida/0180",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AB.+sordida+wing+buzz.webm&oldid=1279118946",
+        "source_sha256": "a3be9dbc76efd8ab7c7d69962a12c9f7b97ca85725a890b3c1c733c098d28418",
+        "files": {
+          "F0.png": "2f64dfbbbca71d50ea8d6278eb83ce5db20076d9124149e204c4b87f10b258b5",
+          "F1.png": "9b5675f5d9b86a328a4d404792e2554a385576af28c8f0516ce5fb8ce4293352",
+          "F2.png": "e945ea98e19bfd7904ba2506fc7c0de449f74ca20908372bd503b43ca8660144"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "woodcarve6/0132",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWood+curving+process+6.webm&oldid=1220010637",
+        "source_sha256": "c1d16ed95888d9e44acdc0ba8f20f16064bd9efb303f5cc774605315bf761f43",
+        "files": {
+          "F0.png": "3d393c0894d811609933f0ffee0bc4c512c58bbca67ad3d3f55b1c048a72e562",
+          "F1.png": "ea499a445f786ee58debe42099a6c3257d3134b9b1bd5fab3cb6b48708c1486f",
+          "F2.png": "a874681065f6610d66b2a797e2ef1f21343da79ebe468069b74c42906776e12a"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "woodcarve6/0144",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWood+curving+process+6.webm&oldid=1220010637",
+        "source_sha256": "c1d16ed95888d9e44acdc0ba8f20f16064bd9efb303f5cc774605315bf761f43",
+        "files": {
+          "F0.png": "b0a891c5e9331111a8348b1eb48de6a3073add8ab59048dae133d0e10b60e36d",
+          "F1.png": "acc2113803ebe5550d7f7e574db471e23b12cf15bfd668163a211c4ce5fbd35c",
+          "F2.png": "96af871a9ddbcb6c6253c252b639dc850959b7e6a3b7c2a8912e9df53864bb71"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "woodcarve6/0216",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWood+curving+process+6.webm&oldid=1220010637",
+        "source_sha256": "c1d16ed95888d9e44acdc0ba8f20f16064bd9efb303f5cc774605315bf761f43",
+        "files": {
+          "F0.png": "b100e7ea434c543427c191884d3a7584b240464890d7d4f1b2790ca4cb59430d",
+          "F1.png": "6f206850227f545beba401f11678ba7596a2e946abdd4a2f2de797032705780b",
+          "F2.png": "c230a3d4163a580cbfd8b64cca5c1e5bd4b082121b3de654e99e4e7c565198a5"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "film_admitted": [
+      {
+        "id": "shinybeetle/0204",
+        "source_sha256": "d290d437666af14fa2e993811411e56d5cba15ea55b50ba2e43d24c65b01d614",
+        "license": "CC0-1.0",
+        "teacher_sha256": "b859866cf287f34457bc35e5ec0427c0b22a0206e7d6739146c95b943a7bf91b"
+      },
+      {
+        "id": "woodcarve6/0132",
+        "source_sha256": "c1d16ed95888d9e44acdc0ba8f20f16064bd9efb303f5cc774605315bf761f43",
+        "license": "CC0-1.0",
+        "teacher_sha256": "f6cea8d025a2985f0fe88d441ef08f611902a90dabf4e37f95cb8e3f7c06caf4"
+      },
+      {
+        "id": "woodcarve6/0216",
+        "source_sha256": "c1d16ed95888d9e44acdc0ba8f20f16064bd9efb303f5cc774605315bf761f43",
+        "license": "CC0-1.0",
+        "teacher_sha256": "ea2546f8724703fc38033f560fe21d88242d7084089f5d218f3f33abf8304b6d"
+      },
+      {
+        "id": "shinybeetle/0360_half",
+        "source_sha256": "d290d437666af14fa2e993811411e56d5cba15ea55b50ba2e43d24c65b01d614",
+        "license": "CC0-1.0",
+        "teacher_sha256": "5206ffa079d53ffebc84aed23aeeabd1a9246cfbcb66684f557d21d51968de3d"
+      },
+      {
+        "id": "sordida/0108_half",
+        "source_sha256": "a3be9dbc76efd8ab7c7d69962a12c9f7b97ca85725a890b3c1c733c098d28418",
+        "license": "CC0-1.0",
+        "teacher_sha256": "40b6e023c1dfe978304b524d49a7d7ee5c7c8199ae635e7b94da96d0f1ede0e2"
+      },
+      {
+        "id": "sordida/0168_half",
+        "source_sha256": "a3be9dbc76efd8ab7c7d69962a12c9f7b97ca85725a890b3c1c733c098d28418",
+        "license": "CC0-1.0",
+        "teacher_sha256": "30d6b33e56807875e5220309541f82da921d6aae17d06cd1cd9eb7952f12a1f2"
+      }
+    ]
   }
 }
