@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-10T07:17:38+09:00",
-  "phase": "Audited data candidates; student checkpoint inaccessible",
+  "jst": "2026-12-10T07:45:00+09:00",
+  "phase": "Consolidated previously produced candidate metadata; checkpoint still inaccessible",
   "stats": {
     "by_scene": {
       "insect": {
@@ -2662,7 +2662,7 @@
           "same_budget_control": "paired",
           "previous_kd_psnr": 19.19500861345579,
           "farneback_psnr": 21.153395874461356,
-          "delta_db": -6.179857284749346e-05
+          "delta_db": -0.00006179857284749346
         },
         "mobile": {
           "n": 3,
@@ -3653,8 +3653,8 @@
       "prediction_hash_matches": 0,
       "mean_inference_s": 1.445687939933335,
       "max_score_absolute_delta": {
-        "psnr": 2.288818359375e-05,
-        "ssim": 4.76837158203125e-07,
+        "psnr": 0.00002288818359375,
+        "ssim": 4.76837158203125e-7,
         "roi": 0.000141143798828125
       },
       "model_archive_hash_verified": true,
@@ -4259,5 +4259,39 @@
     },
     "private_checkpoint_new": null,
     "throughput_formal": null
-  }
+  },
+  "pending_checkpoint_audit_0743": {
+    "jst": "2026-12-10T07:45:00+09:00",
+    "phase": "Consolidated previously produced candidate metadata; checkpoint still inaccessible",
+    "new_original_sources": 0,
+    "teacher_cpu_calls": 0,
+    "new_teacher_admissions": 0,
+    "new_supervised_admissions": 0,
+    "student_steps_cpu": 0,
+    "student_steps_gpu": 0,
+    "new_loss": null,
+    "new_checkpoint": null,
+    "new_heldout_eval": null,
+    "student_training_policy": "CPU-only per owner",
+    "historical_step": 64,
+    "historical_teacher_groups_actually_trained": 33,
+    "historical_supervised_admitted": 103,
+    "added_fees": 0,
+    "check": {
+      "pending_rows": 27,
+      "unique_originals": 13,
+      "with_exact_three_frame_hashes": 25,
+      "legacy_missing_frame_hashes": 2,
+      "unique_frame_hashes": 75,
+      "duplicate_prediction_hashes": 0,
+      "known_prior_teacher_output_hashes_compared": 28,
+      "known_prior_teacher_original_hashed_sources": 12,
+      "pending_matches_prior_teacher_output": [],
+      "pending_reuses_known_prior_teacher_source": [],
+      "candidate_pairs_compared": 300,
+      "candidate_pairs_flagged": [],
+      "admitted_historical_comparison_complete": false
+    }
+  },
+  "student_training_policy": "CPU-only"
 }

@@ -1,0 +1,1143 @@
+{
+  "schema": "leonvideo.pending_teacher_recovery_index.v2",
+  "input_commit": "dec20527c4e64f5e4d6f220f6c4d7cfe2e8937c5",
+  "teacher": {
+    "name": "Google FILM",
+    "kaggle_version": 1,
+    "archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2"
+  },
+  "numeric_gates": {
+    "psnr": 28,
+    "ssim": 0.9,
+    "motion_roi_psnr": 21
+  },
+  "formal_admissions": 0,
+  "admission_status": "blocked_missing_complete_historical_perceptual_reference_and_matched_training_checkpoint",
+  "current_run_verified_pixels": 0,
+  "entries": [
+    {
+      "source_batch": "real_motion_0213_recovery",
+      "sample_id": "gearbox/0060",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AVerne-Sch%C3%A4fermeiers+M%C3%BChle+-+Getriebe.webm&oldid=1311413152",
+      "source_author": "Ath",
+      "license": "CC0-1.0",
+      "source_sha1": "c85ed2416b0b73f9608bd1cf58722d9e9ea8be17",
+      "source_sha256": "d9d36281605485fe6073824e76eba304d7d71b4e817b2c0eaef14e4af3d53779",
+      "preprocessing_note": null,
+      "frame_indices": null,
+      "frame_sha256": null,
+      "frame_dct63": null,
+      "prediction_sha256": "dabd823def49736fadf70bf9e339f0b8fbefc6c92ddb3c5b5e85b6981f07668a",
+      "scores": {
+        "psnr": 28.81852149963379,
+        "ssim": 0.9008870124816895,
+        "motion_roi_psnr": 25.920495986938477
+      },
+      "visual_review": "visual_pass_pending_cross_round",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "legacy_missing_prior_input_hashes",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "08eae124c1565b115454245a92284ce197edb65ce915f2a06d8571bc32c2736a",
+        "inference_s": 2.4938357769999584,
+        "score_absolute_deltas": {
+          "psnr": 0,
+          "ssim": 2.384185791015625e-7,
+          "roi": 0
+        },
+        "numeric_pass": true
+      },
+      "provisional_frame_sha256_not_historically_verified": {
+        "F0.png": "80095fdb09f2a33d3acb54e32b0a741f761180570a77d417e6b6b395aecb45ec",
+        "F1.png": "3d0d050afe03e1d4686cd065aeb17e504d08f266e53545caa5cf012fcfcc66fe",
+        "F2.png": "446ca5a8c864e85c96268402618bc291e4154cdea92e506b9e48394537827e4d"
+      },
+      "last_candidate_audit": "real_motion_0213_recovery"
+    },
+    {
+      "source_batch": "real_motion_0213_recovery",
+      "sample_id": "cable/0192",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3ASchlossbergbahn.webm&oldid=1302186723",
+      "source_author": "Tokfo",
+      "license": "CC0-1.0",
+      "source_sha1": "e2d683c9781df56f54cb9b5482e62847cd20b7a5",
+      "source_sha256": "a105e0cf59fb2b10d87778b273cd83bdd8afe3a45ad455c869d2fbd9e0db8927",
+      "preprocessing_note": null,
+      "frame_indices": null,
+      "frame_sha256": null,
+      "frame_dct63": null,
+      "prediction_sha256": "4213cfe18959e03a91c8a7349dc3de2b98f157dd9dba369a1d44355688b13d18",
+      "scores": {
+        "psnr": 29.24935531616211,
+        "ssim": 0.9523894786834717,
+        "motion_roi_psnr": 24.919946670532227
+      },
+      "visual_review": "visual_pass_pending_cross_round",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "legacy_missing_prior_input_hashes",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "d64aecc91b5950421019e6dc25f1f7afb6b0ab1b825cb7912ae0e0ea0448702a",
+        "inference_s": 1.3152782110000771,
+        "score_absolute_deltas": {
+          "psnr": 0,
+          "ssim": 1.7881393432617188e-7,
+          "roi": 0.0000247955322265625
+        },
+        "numeric_pass": true
+      },
+      "provisional_frame_sha256_not_historically_verified": {
+        "F0.png": "699c76baeeac1bb1e7a10ef4514bcd85e94cae95a3e5ae79640b96fa11cc52aa",
+        "F1.png": "e4851ae4b4bab7698b6bcc7142bca8bdd669fbf0a9bc0c749e389afab589d085",
+        "F2.png": "c0a5d83850f8048482eddcc80fc606d8e49261df2026a86ebd846e7743b85d4b"
+      },
+      "last_candidate_audit": "real_motion_0213_recovery"
+    },
+    {
+      "source_batch": "real_motion_0243_inventory_pending",
+      "sample_id": "forage/0036",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AForage+harvester+video.webm&oldid=1256900498",
+      "source_author": "Wikideas1",
+      "license": "CC0-1.0",
+      "source_sha1": "9777d9c8cd17d86d63cb684c9f35309ae2d176f3",
+      "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+      "preprocessing_note": null,
+      "frame_indices": [
+        36,
+        38,
+        40
+      ],
+      "frame_sha256": {
+        "F0.png": "b73dfbd1fca18c2f3ae51c5fa37a200f756132759db21c5730dcd284fd508bfe",
+        "F1.png": "a066ceb661def796ee597d51b04d263cb67deb1de010a6941a84a5e7c7c3520e",
+        "F2.png": "35b4ab25a8267698a36118b453ff45c75bf34e68423e3f84b3d1bde7ebf6c391"
+      },
+      "frame_dct63": {
+        "F0.png": "dba3609713aaac52",
+        "F1.png": "dba3609712aea552",
+        "F2.png": "dba2649712aca55a"
+      },
+      "prediction_sha256": "5f3f03f8bd0df02be4c8e9409daab71de8e9d81ef1de71699f4e180c9bb15ebc",
+      "scores": {
+        "psnr": 35.676692962646484,
+        "ssim": 0.9579672813415527,
+        "motion_roi_psnr": 30.449237823486328
+      },
+      "visual_review": "Representative near-edge vehicle motion; outline retains shape at true midpoint without visible ghosting.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "b9d50899da6bec875f19b823b289075204f0e6b5e0bcc12425cef797c6a7ff97",
+        "inference_s": 2.457653624000045,
+        "score_absolute_deltas": {
+          "psnr": 0.000019073486328125,
+          "ssim": 4.76837158203125e-7,
+          "roi": 0
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0243_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0243_inventory_pending",
+      "sample_id": "forage/0132",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AForage+harvester+video.webm&oldid=1256900498",
+      "source_author": "Wikideas1",
+      "license": "CC0-1.0",
+      "source_sha1": "9777d9c8cd17d86d63cb684c9f35309ae2d176f3",
+      "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+      "preprocessing_note": null,
+      "frame_indices": [
+        132,
+        134,
+        136
+      ],
+      "frame_sha256": {
+        "F0.png": "a69944587971e052127a30ab662ee9335d2e0bb695c02b5544433f045fb4473d",
+        "F1.png": "d11eb0efe61769190c353695252bccf6d0cccc5946bfe41f19f6594ed96e45e0",
+        "F2.png": "3c81f0eee3098399a83ad0e6d2d672cb0c2a71ac7f1d51d0eaa7384821f37700"
+      },
+      "frame_dct63": {
+        "F0.png": "db212e3413ad716a",
+        "F1.png": "db212e3413ad716a",
+        "F2.png": "db212e3413ad716a"
+      },
+      "prediction_sha256": "33a16da33cffcb4bcca3de241bf07d3fa2d56d41eb4babcf63b61347a04d078f",
+      "scores": {
+        "psnr": 37.93191146850586,
+        "ssim": 0.967778742313385,
+        "motion_roi_psnr": 32.182735443115234
+      },
+      "visual_review": "Both distant vehicles maintain separation and the crop stream stays continuous during the centered viewpoint.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "4402cda950dfe242580bb4d420c975704ff6e042e6f37ac072c7faabf9691c8d",
+        "inference_s": 1.1204749779999474,
+        "score_absolute_deltas": {
+          "psnr": 0.0000152587890625,
+          "ssim": 3.5762786865234375e-7,
+          "roi": 0.000141143798828125
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0243_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0243_inventory_pending",
+      "sample_id": "forage/0228",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AForage+harvester+video.webm&oldid=1256900498",
+      "source_author": "Wikideas1",
+      "license": "CC0-1.0",
+      "source_sha1": "9777d9c8cd17d86d63cb684c9f35309ae2d176f3",
+      "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+      "preprocessing_note": null,
+      "frame_indices": [
+        228,
+        230,
+        232
+      ],
+      "frame_sha256": {
+        "F0.png": "28d8254bf8682bf93b0fb3d067e4049dacf511aab7ea4194755bdc1aea1a501c",
+        "F1.png": "128dfc9848b2bc95dcfc782f46999fd4fd1ba6dad82c1da1b568a45093774f3d",
+        "F2.png": "79a9de701ed5fca131eedda940a29863ab3911fdf172b8decb5ba607122e118b"
+      },
+      "frame_dct63": {
+        "F0.png": "d3622cb5136d455a",
+        "F1.png": "d3622cb5136d455a",
+        "F2.png": "d36228b5136d655a"
+      },
+      "prediction_sha256": "d5b84943eab68c9152b7eca4530afec95e3c295efc7fb99d1fa8063030f0705d",
+      "scores": {
+        "psnr": 36.320587158203125,
+        "ssim": 0.9651081562042236,
+        "motion_roi_psnr": 29.174470901489258
+      },
+      "visual_review": "Distinct farther field stripes and visible edge of the trailer behind the machine; no obvious double contours.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "04237ce154dfc9576f3e29f526501a7aec79118744adf9426c94e3e4ea46614a",
+        "inference_s": 1.154814387999977,
+        "score_absolute_deltas": {
+          "psnr": 0.000019073486328125,
+          "ssim": 2.384185791015625e-7,
+          "roi": 0.0000133514404296875
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0243_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0243_inventory_pending",
+      "sample_id": "bkwind/0132_half",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3ABrooklyn+Wind+Turbine.webm&oldid=835190676",
+      "source_author": "Tom Ackroyd",
+      "license": "CC0-1.0",
+      "source_sha1": "24ccf489ddd07e31b3a1f544ae5d62cd2e05aed4",
+      "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+      "preprocessing_note": null,
+      "frame_indices": [
+        133,
+        134,
+        135
+      ],
+      "frame_sha256": {
+        "F0.png": "50a75be80d1d802a5a6b1a0310517e347b7311d54ba3e2f08ce82ec0b3742d10",
+        "F1.png": "7fc2106fe839542dd193ebcd69cabb0f49d78281405e6feb457be95d9d8e16ed",
+        "F2.png": "8039fff7a2e8fd8aa45f7093e0cc52d3e9f23fd808bbd575e1a73e66b77239b0"
+      },
+      "frame_dct63": {
+        "F0.png": "e61987f80c84fccc",
+        "F1.png": "e61987f80c84fccc",
+        "F2.png": "e21987f80c86fccc"
+      },
+      "prediction_sha256": "dc59b03f5caa5ea5292d1a28b7f7f8c3f38ed2acf93f39354f69195c7e75f2a0",
+      "scores": {
+        "psnr": 33.01768112182617,
+        "ssim": 0.9868925213813782,
+        "motion_roi_psnr": 22.033321380615234
+      },
+      "visual_review": "Distinct wider rotor framing; visible blades and tower remain clean, without an obvious doubled blade.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "2bfb8b50c79fdcb34f988940acda5eebc1495663eb008bde3d6e76852fef390e",
+        "inference_s": 1.3667021049999448,
+        "score_absolute_deltas": {
+          "psnr": 0,
+          "ssim": 0,
+          "roi": 0.000003814697265625
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0243_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0243_inventory_pending",
+      "sample_id": "bkwind/0192_half",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3ABrooklyn+Wind+Turbine.webm&oldid=835190676",
+      "source_author": "Tom Ackroyd",
+      "license": "CC0-1.0",
+      "source_sha1": "24ccf489ddd07e31b3a1f544ae5d62cd2e05aed4",
+      "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+      "preprocessing_note": null,
+      "frame_indices": [
+        193,
+        194,
+        195
+      ],
+      "frame_sha256": {
+        "F0.png": "ecc8cf90f453298a5606a2ffe2c081ae544d76fa1b82ca99d382befe9664b9c2",
+        "F1.png": "ae2ca685766a45bc1853f26b22fab88be3d9ddcbc4d0d00e3b9bb758dd08ae8c",
+        "F2.png": "7f994f219b774511c39ac4396995e0fdbc9e577e80da7e59f40e23aecfc42ae7"
+      },
+      "frame_dct63": {
+        "F0.png": "f21d01f13a8338de",
+        "F1.png": "f21d01f33a8338da",
+        "F2.png": "f21d01f33e83319a"
+      },
+      "prediction_sha256": "f2a8d123a41f779a2c45a462299eb18380fe25c368b795763b3ab911426fb45c",
+      "scores": {
+        "psnr": 35.6281852722168,
+        "ssim": 0.991034984588623,
+        "motion_roi_psnr": 25.471485137939453
+      },
+      "visual_review": "Closer rotor framing with consistent midpoint and sharp blade edges; no duplicate tip or conspicuous ghosting.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "3fbcce3b7d7a2caad3fe4791968fdcf6aaca0cef7feac15dab07e2c382a255b2",
+        "inference_s": 1.4439054460000307,
+        "score_absolute_deltas": {
+          "psnr": 0.000003814697265625,
+          "ssim": 0,
+          "roi": 0
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0243_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0313_inventory_pending",
+      "sample_id": "streamtake/0048",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AWater+flowing+strem.webm&oldid=1090172650",
+      "source_author": "BhotaRohit",
+      "license": "CC0-1.0",
+      "source_sha1": "a9c73dc257ba26518e41dbeecda672869dbc145e",
+      "source_sha256": "5652e6490bea85dfb7a1da05e00fc7f3d8cc2cbd54790c03a48223f2256bc3d1",
+      "preprocessing_note": null,
+      "frame_indices": [
+        48,
+        50,
+        52
+      ],
+      "frame_sha256": {
+        "F0.png": "c751b448fe197099c6705df58a47a061199e10206dd6a529ffd9144fddfdaabe",
+        "F1.png": "a0c0fabbf206f0d325cf8013a813a9cdf4f4936c851b1a06a8054a980142c44e",
+        "F2.png": "f3ecb51b190be7d162dc8aa9ca911abc9a36b7073063f443d1de9bf88b6bed9c"
+      },
+      "frame_dct63": {
+        "F0.png": "b167e70de311b902",
+        "F1.png": "b377e509c9053dc0",
+        "F2.png": "b367ed09d98439c0"
+      },
+      "prediction_sha256": "18fdeb83509f4849f2753631c7630eeecb1d3a0acddcbf7b7b0604cfd886f1bf",
+      "scores": {
+        "psnr": 35.82398986816406,
+        "ssim": 0.9078073501586914,
+        "motion_roi_psnr": 31.198312759399414
+      },
+      "visual_review": "Continuous water texture and flow boundary near the true midpoint are visible, with no obvious doubled waterfall boundary or recognizable person; historical near-duplicate audit still pending.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "773b960c1b61ff9b18d5dfcc9fabb68e6bc1a32223e0d89a3b5d823c9f245c8f",
+        "inference_s": 1.2625695680000035,
+        "score_absolute_deltas": {
+          "psnr": 0.000003814697265625,
+          "ssim": 0,
+          "roi": 0.0000133514404296875
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0313_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0343_inventory_pending",
+      "sample_id": "monument/0000_half",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AMonument+aux+morts+Louvatange+et+vent.webm&oldid=955166377",
+      "source_author": "Benoît Prieur",
+      "license": "CC0-1.0",
+      "source_sha1": "b5a1ef83e036202f756fbe309f219f5618b3b422",
+      "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+      "preprocessing_note": "Fixed 512x512 crop at x=1184,y=128 (1920x1080 native) then area scale to 256x256; 20fps, without audio; removes text-containing memorial from ROI.",
+      "frame_indices": [
+        1,
+        2,
+        3
+      ],
+      "frame_sha256": {
+        "F0.png": "acc578129f47f872e5e30b4c5589e5ecbaae09002db708793e35f4ccf5addc64",
+        "F1.png": "aa7268d092701b48298143b7b8cc356813668f436263f3edbcbc68c1737809b9",
+        "F2.png": "71eb116d9d0df3eb306ea40116b18e24da943a2b0c26d5b7393149e739434415"
+      },
+      "frame_dct63": {
+        "F0.png": "2722e3f0e1f40f0e",
+        "F1.png": "2722e3f0e1f40f0e",
+        "F2.png": "2732e3f0c1f40f0e"
+      },
+      "prediction_sha256": "cbdfc5b3956ef0e68e2a595102cabf18748409f7a7636df414838aba68cb4fb0",
+      "scores": {
+        "psnr": 31.229887008666992,
+        "ssim": 0.9598504900932312,
+        "motion_roi_psnr": 21.925994873046875
+      },
+      "visual_review": "The fixed crop excludes the inscription entirely. Visible midpoint cloth silhouette retains its red edge and fold without obvious doubling. Awaiting complete historical de-duplication, no training use yet.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "df1c905d8f4f6939fb1f163bea009907aa129dcf48b6c4dc62a1d5d918191ac7",
+        "inference_s": 1.2717758559999766,
+        "score_absolute_deltas": {
+          "psnr": 0.00000762939453125,
+          "ssim": 0,
+          "roi": 0
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0343_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0413_inventory_pending",
+      "sample_id": "walksignal/0000",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AAmpelmannDemonstrationVideo.webm&oldid=809396579",
+      "source_author": "Closed Loop",
+      "license": "CC0-1.0",
+      "source_sha1": "0b4af2360ad4de1a591f17329667a485cb1a7928",
+      "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+      "preprocessing_note": "Fixed crop 288x288 at x=224,y=148 in 640x480 input; 20fps, area to 256x256, no audio. Removes operator and legible company text; accepted frames separately visually checked.",
+      "frame_indices": [
+        0,
+        2,
+        4
+      ],
+      "frame_sha256": {
+        "F0.png": "7476d85ed509809ad7a7962369e6c1d38def879e8fe82a38fb923656eb9778f5",
+        "F1.png": "b4c19e854d03f29ade346429e89bbc112560d08d2b2b085b9f406018996f9746",
+        "F2.png": "a67bec35f4d50e8c77d0476ebb88a05513ebfc2518b8efac27565b47217ff5b4"
+      },
+      "frame_dct63": {
+        "F0.png": "27cc19379993817c",
+        "F1.png": "27cc19379993887c",
+        "F2.png": "278c3937d993087c"
+      },
+      "prediction_sha256": "c856ab211062c83b1b712b5a89edaf39b72676f57582b90ed3c918da1a86c6f4",
+      "scores": {
+        "psnr": 30.905893325805664,
+        "ssim": 0.947335958480835,
+        "motion_roi_psnr": 26.364450454711914
+      },
+      "visual_review": "Hydraulic arm, lower railing and near-edge waves move continuously; fixed crop has no identifiable person or readable text.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "fc9be73e872dfe35880008fd819a9a7c00e6c99bb144abeeb3a51921722ab3e7",
+        "inference_s": 1.3507285690000117,
+        "score_absolute_deltas": {
+          "psnr": 0.0000019073486328125,
+          "ssim": 1.1920928955078125e-7,
+          "roi": 0
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0413_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0413_inventory_pending",
+      "sample_id": "walksignal/0336",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AAmpelmannDemonstrationVideo.webm&oldid=809396579",
+      "source_author": "Closed Loop",
+      "license": "CC0-1.0",
+      "source_sha1": "0b4af2360ad4de1a591f17329667a485cb1a7928",
+      "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+      "preprocessing_note": "Fixed crop 288x288 at x=224,y=148 in 640x480 input; 20fps, area to 256x256, no audio. Removes operator and legible company text; accepted frames separately visually checked.",
+      "frame_indices": [
+        336,
+        338,
+        340
+      ],
+      "frame_sha256": {
+        "F0.png": "334b4c5fc21c9bc88da89bc4c424c7b65203b9942939113df46aebcb64a8af62",
+        "F1.png": "79037f8acf7f0eeef7f106bbb19fa919d187fee2431be1204df0a6d797f7c5bc",
+        "F2.png": "0ece45a830fafe2bb58c75c13174383dec4f1df03c126b46c25b63523b8bdf14"
+      },
+      "frame_dct63": {
+        "F0.png": "6d98727a6c60253e",
+        "F1.png": "6d98727a6c602d1e",
+        "F2.png": "6d985a7a6c602d1e"
+      },
+      "prediction_sha256": "cc1555d16877b744482b3d05554e7bc4fed6631cb3a1afce9522babfe895be28",
+      "scores": {
+        "psnr": 35.82244110107422,
+        "ssim": 0.9760987758636475,
+        "motion_roi_psnr": 29.502286911010742
+      },
+      "visual_review": "Distinct position between rails and darker strut; predictable midpoint does not double the outlines.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "af7abb03fb2ebabf89a833ab56f6397e82def75d8ef89ca2183cb751bfa7855f",
+        "inference_s": 1.190068526999994,
+        "score_absolute_deltas": {
+          "psnr": 0.00002288818359375,
+          "ssim": 2.384185791015625e-7,
+          "roi": 0.0000247955322265625
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0413_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0413_inventory_pending",
+      "sample_id": "walksignal/0444",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AAmpelmannDemonstrationVideo.webm&oldid=809396579",
+      "source_author": "Closed Loop",
+      "license": "CC0-1.0",
+      "source_sha1": "0b4af2360ad4de1a591f17329667a485cb1a7928",
+      "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+      "preprocessing_note": "Fixed crop 288x288 at x=224,y=148 in 640x480 input; 20fps, area to 256x256, no audio. Removes operator and legible company text; accepted frames separately visually checked.",
+      "frame_indices": [
+        444,
+        446,
+        448
+      ],
+      "frame_sha256": {
+        "F0.png": "3dad7fe6005b7d6919d16aec46b982d8d2359c66e5fa5af761bcd47abcd96bda",
+        "F1.png": "3bd83411d6a600a7467ca7c519cf6455bd88b357a57ee2e519fef55aa8a1acfe",
+        "F2.png": "d7e012592ac1b7159e94ca6d8d85a0e8eef1480542b1b4114fe21cc06f3616b3"
+      },
+      "frame_dct63": {
+        "F0.png": "6fcc48786e3c442e",
+        "F1.png": "6fcc08786e3c462e",
+        "F2.png": "6fcc08786e3c462e"
+      },
+      "prediction_sha256": "0c96deae4e02b539750bdb70d50e27b3784308da9e44e53b4695ed81825d4429",
+      "scores": {
+        "psnr": 29.104745864868164,
+        "ssim": 0.9393076300621033,
+        "motion_roi_psnr": 22.002859115600586
+      },
+      "visual_review": "Later pose includes leaning strut, shifting soft water and distinct lower-rail boundary without obvious doubling.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "78a601602d483c0e46c394c9aae2409ca5597437f505e106fbd50ea550d8cdcf",
+        "inference_s": 1.2316340030000674,
+        "score_absolute_deltas": {
+          "psnr": 0.0000057220458984375,
+          "ssim": 1.7881393432617188e-7,
+          "roi": 0.0000095367431640625
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0413_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0443_inventory_pending",
+      "sample_id": "scraper/0024",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AScraper+pan+pickup+and+dropoff.webm&oldid=1074531467",
+      "source_author": "Wikideas1",
+      "license": "CC0-1.0",
+      "source_sha1": "6c4b279aed408f58434bbf70578e2c1d51abe3ef",
+      "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        24,
+        26,
+        28
+      ],
+      "frame_sha256": {
+        "F0.png": "09e0048679b275af56bfc596d793cf65c110d65e457ee9ce74204ce774e089b9",
+        "F1.png": "c42429304b569576874870b4584ecc89bda65b835dcfe35e3c05288b04cf03a1",
+        "F2.png": "8b94259dbb1008a8024e4b081cd8e63113b00e3e2a15064ba0e800e63b356a20"
+      },
+      "frame_dct63": {
+        "F0.png": "477a88f07cc6b02e",
+        "F1.png": "467a98f07cc6b02e",
+        "F2.png": "4e7a98f07cc6b00e"
+      },
+      "prediction_sha256": "cedb6128503efb85860c40fd1eadae9a7ca6a5b05b8af45720633ee473c5ad0e",
+      "scores": {
+        "psnr": 31.753042221069336,
+        "ssim": 0.904649019241333,
+        "motion_roi_psnr": 27.514612197875977
+      },
+      "visual_review": "Clear oblique view of both nearby machines and soil boundary, no obvious duplicated edges or readable identity.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "c560d3395bc211558f06dbfa20b9fdca4432dbeb6ec0036a391be5686a46cfc9",
+        "inference_s": 1.2169298930000423,
+        "score_absolute_deltas": {
+          "psnr": 0.0000171661376953125,
+          "ssim": 1.1920928955078125e-7,
+          "roi": 0.000030517578125
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0443_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0443_inventory_pending",
+      "sample_id": "scraper/0300",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AScraper+pan+pickup+and+dropoff.webm&oldid=1074531467",
+      "source_author": "Wikideas1",
+      "license": "CC0-1.0",
+      "source_sha1": "6c4b279aed408f58434bbf70578e2c1d51abe3ef",
+      "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        300,
+        302,
+        304
+      ],
+      "frame_sha256": {
+        "F0.png": "b7a42499e528d6c62c340b7fdfe7f9cd43e5107fa03db6eaa38b9735a616e3ed",
+        "F1.png": "62c51c8daab3d7a4c4986d3bc189eada6c9443704126b316766956c633375fcb",
+        "F2.png": "bf4fdc3a21906af554040c3e251829f1b424d09a777ed79cf29bd1bfa77c933a"
+      },
+      "frame_dct63": {
+        "F0.png": "d1bc6ac5f1858a1c",
+        "F1.png": "d1bc6ac0fb858a1c",
+        "F2.png": "d19c6ac0fb858a5c"
+      },
+      "prediction_sha256": "7d617fcd8a85cb221507f37688b9e4d9320610a6c087b3b8c54841b45f028f56",
+      "scores": {
+        "psnr": 33.099525451660156,
+        "ssim": 0.9483544230461121,
+        "motion_roi_psnr": 25.22188949584961
+      },
+      "visual_review": "Distinct wide view with a second machine separated visibly from scraper and tractor, no overlaid imagery.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "012ea69e9728299973015976801b0e2be59cbaa2a86f6809200968afaf49ed34",
+        "inference_s": 1.467179729999998,
+        "score_absolute_deltas": {
+          "psnr": 0.000003814697265625,
+          "ssim": 3.5762786865234375e-7,
+          "roi": 0
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0443_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0443_inventory_pending",
+      "sample_id": "scraper/0408",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AScraper+pan+pickup+and+dropoff.webm&oldid=1074531467",
+      "source_author": "Wikideas1",
+      "license": "CC0-1.0",
+      "source_sha1": "6c4b279aed408f58434bbf70578e2c1d51abe3ef",
+      "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        408,
+        410,
+        412
+      ],
+      "frame_sha256": {
+        "F0.png": "7fd4463779645f6a7cba1d02f7471629109a85f219a3641a6fa794d2ff63b6dd",
+        "F1.png": "05d31d55aa5d1cdfeb7de1d27a248c9d4f85cdf79caf8c5cd88e8648492a809c",
+        "F2.png": "82fda97eb88be7972be43bd2359176180396b8fd5504fa035c305e43d91c4956"
+      },
+      "frame_dct63": {
+        "F0.png": "d3dca84a93a3952c",
+        "F1.png": "d3dca85a91a3952c",
+        "F2.png": "d3dca85a91a3952c"
+      },
+      "prediction_sha256": "92adfd9ba2792625df3766c2dfd0ccac18f00b55ca0ad60d104d9cf1c4b29ef2",
+      "scores": {
+        "psnr": 38.595550537109375,
+        "ssim": 0.974124014377594,
+        "motion_roi_psnr": 29.427377700805664
+      },
+      "visual_review": "Later broad view shows a separate equipment location and different shadow/field geometry without obvious ghosting.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery",
+      "reconstruction": "input_PNG_sha256_and_DCT63_match",
+      "replay": {
+        "prediction_matches_historical_sha256": false,
+        "prediction_sha256_new": "7e71d2cea90791ffec17ae04f002caf8b370a162c9c575563d014c8ad10611fc",
+        "inference_s": 1.3417684239999517,
+        "score_absolute_deltas": {
+          "psnr": 0,
+          "ssim": 1.7881393432617188e-7,
+          "roi": 0
+        },
+        "numeric_pass": true
+      },
+      "last_candidate_audit": "real_motion_0443_inventory_pending"
+    },
+    {
+      "source_batch": "real_motion_0613_inventory_pending",
+      "last_candidate_audit": "real_motion_0613_inventory_pending",
+      "sample_id": "ladybird/0060",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3ALadybird+in+a+container.webm&oldid=1302321800",
+      "source_author": "Andy Li",
+      "license": "CC0-1.0",
+      "source_sha1": "d3d831d907e7ec57f047d998ca3e18834feb143f",
+      "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        60,
+        62,
+        64
+      ],
+      "frame_sha256": {
+        "F0.png": "deb73f12a3172407d9218a73c030ac466387d2e870ecd774c7d671c435243e0f",
+        "F1.png": "a1e0f23359f4c64aab1ccb83527c2798183949c515a0918a23954289a3515a14",
+        "F2.png": "5a77140f1f69ec879ee306d7d2cd44068b6c22014712d08aa0c38ac42797839a"
+      },
+      "frame_dct63": {
+        "F0.png": "03ccbd80eeaf00f6",
+        "F1.png": "01c8bd88eebf00f6",
+        "F2.png": "01c8bd88eebf00f6"
+      },
+      "prediction_sha256": "132745095566a3160ffbd37435cf174f1419fc39f8c31bc468af0e77f588bc42",
+      "teacher_cache_key": "e4210b3895699c1610631f7d1d2c31c56a604ab5e7956cd012f4dff37d2307a1",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 34.84946823120117,
+        "ssim": 0.9629027843475342,
+        "motion_roi_psnr": 25.151844024658203
+      },
+      "visual_review": "Single insect remains distinct against the floor-wall junction and prediction preserves its small displacement.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    },
+    {
+      "source_batch": "real_motion_0613_inventory_pending",
+      "last_candidate_audit": "real_motion_0613_inventory_pending",
+      "sample_id": "ladybird/0144",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3ALadybird+in+a+container.webm&oldid=1302321800",
+      "source_author": "Andy Li",
+      "license": "CC0-1.0",
+      "source_sha1": "d3d831d907e7ec57f047d998ca3e18834feb143f",
+      "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        144,
+        146,
+        148
+      ],
+      "frame_sha256": {
+        "F0.png": "34eaad706591cbe8776fdedaf595221c58e86d00dec4720edcaa80714fe4ea07",
+        "F1.png": "bd1aa48252ac9516668f22dccc5654d8f4ea7ac1d35731761285dd7fa5753e47",
+        "F2.png": "6f728f70023637955bfff986e943f8a0f3e759e88de0d47eeef801caea09d316"
+      },
+      "frame_dct63": {
+        "F0.png": "0188bd8aee9dc0f6",
+        "F1.png": "01ccbd88fa9dc0d6",
+        "F2.png": "01ccbd88ea9fc0d6"
+      },
+      "prediction_sha256": "510efe4b877edae1caed968ca01807c614532e1c61ceb312eac1cd0b1cb58e84",
+      "teacher_cache_key": "7f633f89e2e163f76f6e05f2340afb509836e5a87bc427d1489c2c0e5a50fa03",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 35.44281768798828,
+        "ssim": 0.9607998132705688,
+        "motion_roi_psnr": 22.032543182373047
+      },
+      "visual_review": "Insect continues along the left groove; no obvious duplicate edge and no readable third-party mark.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    },
+    {
+      "source_batch": "real_motion_0613_inventory_pending",
+      "last_candidate_audit": "real_motion_0613_inventory_pending",
+      "sample_id": "ladybird/0252",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3ALadybird+in+a+container.webm&oldid=1302321800",
+      "source_author": "Andy Li",
+      "license": "CC0-1.0",
+      "source_sha1": "d3d831d907e7ec57f047d998ca3e18834feb143f",
+      "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        252,
+        254,
+        256
+      ],
+      "frame_sha256": {
+        "F0.png": "2449260f363ce8e0ca1e11fe7c8f9169bf0018311e34c7fe0586f988fe9c39a9",
+        "F1.png": "db8515bce129ca6dad5a71363d653602a46a8ee633e3b7bf3a6dc4c94541a527",
+        "F2.png": "bb9acf9efe11c80d73210729fec52437b4cced3eca3fce5ababbbab7a69dfd5f"
+      },
+      "frame_dct63": {
+        "F0.png": "0188bd88fea7d09e",
+        "F1.png": "0188bd88fea7d09e",
+        "F2.png": "8b8abd80fe83509e"
+      },
+      "prediction_sha256": "0214c4977880d36c164b74fa739697700cde79607f8c379a83118baf69a75d19",
+      "teacher_cache_key": "6a43b6ba4d86b39264d312f1c1c25e1a3346e88b43ba0238dada0a073b05e898",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 33.486507415771484,
+        "ssim": 0.9584732055664062,
+        "motion_roi_psnr": 21.157249450683594
+      },
+      "visual_review": "Unobscured insect at a different height on the clear wall, one continuous position and no duplicated silhouette.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    },
+    {
+      "source_batch": "real_motion_0613_inventory_pending",
+      "last_candidate_audit": "real_motion_0613_inventory_pending",
+      "sample_id": "ladybird/0048_half",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3ALadybird+in+a+container.webm&oldid=1302321800",
+      "source_author": "Andy Li",
+      "license": "CC0-1.0",
+      "source_sha1": "d3d831d907e7ec57f047d998ca3e18834feb143f",
+      "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        49,
+        50,
+        51
+      ],
+      "frame_sha256": {
+        "F0.png": "201b3be11980dcdc288e09a4be83830f946d0937a094c72b66dc24502957a693",
+        "F1.png": "d31d64dce297f5fd616a808642505bf69c49fa58796a7ed7aafeebd166e833a7",
+        "F2.png": "0504b05ebbb417bda27312577a776063e18fb00df5f3f23606c001c9bf512f80"
+      },
+      "frame_dct63": {
+        "F0.png": "09ccb788eaaf80dc",
+        "F1.png": "09ccb788eaaf80dc",
+        "F2.png": "09ccb788eaaf80dc"
+      },
+      "prediction_sha256": "3cad1d32000533234901b8bec2272f0b1b21a7ec2a239e92573cc53abf215764",
+      "teacher_cache_key": "faacfe483140a768cd9d5a1c76af8b3b9c089183fe89b589b2e45ceb1cea1b30",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 36.57391357421875,
+        "ssim": 0.9690695405006409,
+        "motion_roi_psnr": 22.490510940551758
+      },
+      "visual_review": "Distinct wing extension at center differs from walking windows; predicted center silhouette remains single and follows real middle frame.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    },
+    {
+      "source_batch": "real_motion_0643_inventory_pending",
+      "last_candidate_audit": "real_motion_0643_inventory_pending",
+      "sample_id": "combjelly/0036",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AVIDEO+Warty+comb+jelly+Aquarium+of+the+Pacific+%28July+2023%29.webm&oldid=918868672",
+      "source_author": "Benoît Prieur",
+      "license": "CC0-1.0",
+      "source_sha1": "21b4fc5529b7dcc0e25dc10d2c101937fc22d237",
+      "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        36,
+        38,
+        40
+      ],
+      "frame_sha256": {
+        "F0.png": "9ea315e3fccc3bf13c36f03aabb386e666d5b2f55c95b7ee5f703e72f079b0b2",
+        "F1.png": "5319c73876267d8e109a4318dcb08b158fdc22dc36702de2e0dba8f9fb15ad29",
+        "F2.png": "59986e0b148b8cb16a763a6922c5a3183150bd76bbeb5ff3b6afc5672b8bcd62"
+      },
+      "frame_dct63": {
+        "F0.png": "9cbb191e3a03c6e4",
+        "F1.png": "9cb3191e3a43cee0",
+        "F2.png": "9c31191e3e47cee0"
+      },
+      "prediction_sha256": "54f0130b7e85482b1d85741ea3ca3f85f3e0a826818e783bc4bee01033d887f9",
+      "teacher_cache_key": "1c156cfbdf965c52dc97a5081b91deb41309d00fb9c1644a17c1310440050dd3",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 35.51082992553711,
+        "ssim": 0.9531645774841309,
+        "motion_roi_psnr": 28.701765060424805
+      },
+      "visual_review": "Wide, spaced animals at the left edge and lower center; no obvious added lobes or ghost contours.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    },
+    {
+      "source_batch": "real_motion_0643_inventory_pending",
+      "last_candidate_audit": "real_motion_0643_inventory_pending",
+      "sample_id": "combjelly/0120",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AVIDEO+Warty+comb+jelly+Aquarium+of+the+Pacific+%28July+2023%29.webm&oldid=918868672",
+      "source_author": "Benoît Prieur",
+      "license": "CC0-1.0",
+      "source_sha1": "21b4fc5529b7dcc0e25dc10d2c101937fc22d237",
+      "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        120,
+        122,
+        124
+      ],
+      "frame_sha256": {
+        "F0.png": "9adb07d75e2e63849e7fb855e9a4d17f72ee81bde3905f817dfb08293170b403",
+        "F1.png": "373ae41de9b8a1411e40217cdc1feac14817c24fc80227eba084246a48de37a4",
+        "F2.png": "c75096756373f5ae7c906453665243a8f315167ec63a3c08bdb006d7cd63a75f"
+      },
+      "frame_dct63": {
+        "F0.png": "b2667f84c0926c3e",
+        "F1.png": "b2667f84c0926c3e",
+        "F2.png": "b2667f84c0926c3e"
+      },
+      "prediction_sha256": "7b87bf8e62fdb3c5cbaad3b9d21d7f98fd18b1ae5a76d588cc3a0b07770f50e9",
+      "teacher_cache_key": "ab877b760aa124742f4f3e34aaefd028cb605d6accf7050282a3c9605661445b",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 36.086673736572266,
+        "ssim": 0.9589877724647522,
+        "motion_roi_psnr": 28.840145111083984
+      },
+      "visual_review": "Three separately traceable contours preserve relative positions; no duplicate edges beyond genuine overlapping animals.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    },
+    {
+      "source_batch": "real_motion_0643_inventory_pending",
+      "last_candidate_audit": "real_motion_0643_inventory_pending",
+      "sample_id": "combjelly/0204",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AVIDEO+Warty+comb+jelly+Aquarium+of+the+Pacific+%28July+2023%29.webm&oldid=918868672",
+      "source_author": "Benoît Prieur",
+      "license": "CC0-1.0",
+      "source_sha1": "21b4fc5529b7dcc0e25dc10d2c101937fc22d237",
+      "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        204,
+        206,
+        208
+      ],
+      "frame_sha256": {
+        "F0.png": "8beb28b72726eb86854991b618f99abd03eb181244b45ac86d1dbd113e076cb3",
+        "F1.png": "ace71ac2ff34fc2217a677629d7e793bd04c8b38c7019d2683e27271cd0326c8",
+        "F2.png": "0547198c252cad621ef534a87e00ca3e6f390b1aff58804b8c6a58448e1a513a"
+      },
+      "frame_dct63": {
+        "F0.png": "b6788a2a75c6c8ac",
+        "F1.png": "b258c82a57c6cdac",
+        "F2.png": "b258c82a57c6cdac"
+      },
+      "prediction_sha256": "41a22ec1855742dcb946547760edc8b2448f3fa57a8ce095106f8241dc5b512b",
+      "teacher_cache_key": "159d97f6f9a5dcd369731d4081d51b24e99f67f7a7bb6f4d84d9012b3d4a4fae",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 35.27410125732422,
+        "ssim": 0.9595447182655334,
+        "motion_roi_psnr": 29.95668601989746
+      },
+      "visual_review": "Upper-left elongated body and central ribbed silhouette remain distinct during overlap; no readable marks or people.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    },
+    {
+      "source_batch": "real_motion_0713_inventory_pending",
+      "last_candidate_audit": "real_motion_0713_inventory_pending",
+      "sample_id": "candleblue/0252",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3ABlue+candle+burning.webm&oldid=1161735083",
+      "source_author": "Jahobr",
+      "license": "CC0-1.0",
+      "source_sha1": "512b5434370414e8458e5b9ecdc1153b0dd2d80a",
+      "source_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        252,
+        254,
+        256
+      ],
+      "frame_sha256": {
+        "F0.png": "f1f7707ef0c6e9b11562d7b4d27c2cf9c753b5315f31055c96f1addc0fb5ab78",
+        "F1.png": "3e011a73837c7c2d4e0091eac1e0c1bbba6f636b50beaaaf14c6771abb1638f0",
+        "F2.png": "9e1551583ac8d86ee3a0a75b53613009d11f9a423922a2a0bbfbd421c2d0b51b"
+      },
+      "frame_dct63": {
+        "F0.png": "327ccd033ab6e458",
+        "F1.png": "327ccd013ab6e4d8",
+        "F2.png": "3274cd093ab6e4d8"
+      },
+      "prediction_sha256": "59f85fbc70de994b98d9aa48c46cfaab33cf679fa378b9da67cbe5e7f95c2468",
+      "teacher_cache_key": "329469f498fba478a86de2c4b738c6fd3396b9a381c8b2f8e6bae2504e06cd8b",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 37.981666564941406,
+        "ssim": 0.9859206676483154,
+        "motion_roi_psnr": 22.532785415649414
+      },
+      "visual_review": "Stable bowl rim and visible narrow moving flame; no duplicate bright contour or legible marks.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    },
+    {
+      "source_batch": "real_motion_0713_inventory_pending",
+      "last_candidate_audit": "real_motion_0713_inventory_pending",
+      "sample_id": "stadler/0000",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AStadler+FLIRT+train+C13+on+the+Trillium+Line.webm&oldid=1007968301",
+      "source_author": "Ahunt",
+      "license": "CC0-1.0",
+      "source_sha1": "27d7306b52a86e3764274abc7ff8334de68888ab",
+      "source_sha256": "b4d6f00d33796ce9edd9b6229071edb01bd056448fe73e029490caaf1d03f7dc",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        0,
+        2,
+        4
+      ],
+      "frame_sha256": {
+        "F0.png": "9e88337fb2f12095ce7865ddf993814b9f68d09ce1e8e1e4a14e634898305659",
+        "F1.png": "1f585d077117897bf80ad6910ab0bf57a6c72324c4069819d65d476a9b3f0b94",
+        "F2.png": "09ac7e268213f98fb3c76f4192271e911f599540cedeb46fe6bf2f67f5dc4050"
+      },
+      "frame_dct63": {
+        "F0.png": "962cdbb448664b36",
+        "F1.png": "962cdbb4c8464b36",
+        "F2.png": "962cdbb4c8644b36"
+      },
+      "prediction_sha256": "4021402c0b33aa63eccc9954251e7412634037375c0cd901c6b597fa91fd6962",
+      "teacher_cache_key": "7d9de3bf0231cde7c3abc09fd3480957483c82cbbd8d3f78ab18f5318d296fbc",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 28.458616256713867,
+        "ssim": 0.9091987013816833,
+        "motion_roi_psnr": 22.679058074951172
+      },
+      "visual_review": "Distant moving train, rail and fence geometry remain coherent; no readable marks or faces.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    },
+    {
+      "source_batch": "real_motion_0713_inventory_pending",
+      "last_candidate_audit": "real_motion_0713_inventory_pending",
+      "sample_id": "cloudybeach/0192",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3ACloudy+Beach.webm&oldid=1128586786",
+      "source_author": "Dgao0204",
+      "license": "CC0-1.0",
+      "source_sha1": "65cf4faf6796ecc3eaa4f4bd13560bcb1d9d6337",
+      "source_sha256": "c1acd0d44af2186bfe03fa5340c271b126b1ae10858271aec5c84a510c194827",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        192,
+        194,
+        196
+      ],
+      "frame_sha256": {
+        "F0.png": "4e9db8e70bac803ed68ff03b0b6de82a17e14861dc83c4a1f8e7ab863200a761",
+        "F1.png": "4ccf63b0f0591eab10027bf954b5da7a19ccf67a7aac63ff263881d7c76afee0",
+        "F2.png": "42fc87c81da59fea638d8089dfa1901a257b2e378ef9525adfb18fbb5103e59a"
+      },
+      "frame_dct63": {
+        "F0.png": "49f70c18a7515f8c",
+        "F1.png": "4df7081aa7515f84",
+        "F2.png": "4df7081ca7515f90"
+      },
+      "prediction_sha256": "bde289fb323e1334bd6ad6ad229a9d2027e9e94d6ef14e5d797f6cfde9bb1273",
+      "teacher_cache_key": "b8b0266d5c61b939cfdecb9dbdba6489b68ec6d90c05cd6d90eb92072abd0404",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 36.134918212890625,
+        "ssim": 0.9707126617431641,
+        "motion_roi_psnr": 31.647445678710938
+      },
+      "visual_review": "Wave profile advances consistently without edge duplication on an unmarked shore, fixed viewpoint.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    },
+    {
+      "source_batch": "real_motion_0713_inventory_pending",
+      "last_candidate_audit": "real_motion_0713_inventory_pending",
+      "sample_id": "stadler/0036",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3AStadler+FLIRT+train+C13+on+the+Trillium+Line.webm&oldid=1007968301",
+      "source_author": "Ahunt",
+      "license": "CC0-1.0",
+      "source_sha1": "27d7306b52a86e3764274abc7ff8334de68888ab",
+      "source_sha256": "b4d6f00d33796ce9edd9b6229071edb01bd056448fe73e029490caaf1d03f7dc",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        36,
+        38,
+        40
+      ],
+      "frame_sha256": {
+        "F0.png": "bc8cb8183e19b8faff77ea69cdaff0a5ddd6c9a288b1ab26dea811b853e784d5",
+        "F1.png": "8c14d69a2c226b9a6ae983075e1c4e1d727ed1e00f13ba9613d4e5a4c85b8bd2",
+        "F2.png": "68b756d4922aa674b1992e48a4ec0bde3eb96a81b67554b3a4ccdba8d686063f"
+      },
+      "frame_dct63": {
+        "F0.png": "ac5ab4aa4c49b3a6",
+        "F1.png": "a85ab4aa4c49b3b6",
+        "F2.png": "a852b4aa4c79b3a6"
+      },
+      "prediction_sha256": "292458aa471f997506dd556e6b41c1fe619c2ac9179c124ee2bdbd44587cd4fb",
+      "teacher_cache_key": "7979c37d4db6d20dc34c7351b322e5ae49b4fedd389a78537678a2367a419ec1",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 36.57940673828125,
+        "ssim": 0.9720340967178345,
+        "motion_roi_psnr": 31.054296493530273
+      },
+      "visual_review": "Nearer red train while still no readable markings, coherent rail and snow geometry in prediction.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    },
+    {
+      "source_batch": "real_motion_0713_inventory_pending",
+      "last_candidate_audit": "real_motion_0713_inventory_pending",
+      "sample_id": "candleblue/0408",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File%3ABlue+candle+burning.webm&oldid=1161735083",
+      "source_author": "Jahobr",
+      "license": "CC0-1.0",
+      "source_sha1": "512b5434370414e8458e5b9ecdc1153b0dd2d80a",
+      "source_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+      "preprocessing_note": "cropped/resampled without audio",
+      "frame_indices": [
+        408,
+        410,
+        412
+      ],
+      "frame_sha256": {
+        "F0.png": "8fc51e6f3d0590c55adcde7cd1097b47daa33be03896e4c6f09835e1283863a1",
+        "F1.png": "380cc709cc5e89d73c2608855deea4ed563ae712b74c08ade761daa7f4bf325f",
+        "F2.png": "5ad73de36d160c350b615b844726ab09fe7409f19360a295cfe382c36d4d7d27"
+      },
+      "frame_dct63": {
+        "F0.png": "986c67933878c4e6",
+        "F1.png": "327ccd833a7ac4c4",
+        "F2.png": "327ecd893272c4cc"
+      },
+      "prediction_sha256": "82a785df30d496524bc32e8ac79997d090a82175530afb4ae44478b066e67015",
+      "teacher_cache_key": "f004a7c713c526069cb30b6ceb4e003e6a5f2b660c9da05a43e5395f919331dd",
+      "teacher_cache_recipe": "leonvideo.film.cpu.cache.v2.batch",
+      "scores": {
+        "psnr": 36.49029541015625,
+        "ssim": 0.9838165044784546,
+        "motion_roi_psnr": 27.685340881347656
+      },
+      "visual_review": "Later exposure and leaning flicker differ from 0252, and the prediction preserves one flame without duplicate edges.",
+      "status": "pending_full_historical_dedup_and_pixel_recovery"
+    }
+  ],
+  "evidence_summary": {
+    "pending_rows": 27,
+    "unique_originals": 13,
+    "with_exact_three_frame_hashes": 25,
+    "legacy_missing_frame_hashes": 2,
+    "unique_frame_hashes": 75,
+    "duplicate_prediction_hashes": 0,
+    "known_prior_teacher_output_hashes_compared": 28,
+    "known_prior_teacher_original_hashed_sources": 12,
+    "pending_matches_prior_teacher_output": [],
+    "pending_reuses_known_prior_teacher_source": [],
+    "candidate_pairs_compared": 300,
+    "candidate_pairs_flagged": [],
+    "admitted_historical_comparison_complete": false
+  },
+  "audit_jst": "2026-12-10T07:45:00+09:00"
+}
