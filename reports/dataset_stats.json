@@ -213,7 +213,7 @@
     }
   ],
   "new_gear_real_supervision_groups": 1,
-  "latest_checked_jst": "2026-12-09T19:43:00+09:00",
+  "latest_checked_jst": "2026-12-09T20:13:00+09:00",
   "new_independent_originals_this_period": 1,
   "latest_train_source": {
     "author": "AdamLynnMcGill007",
@@ -288,7 +288,7 @@
     ]
   },
   "continuation_real_supervision_groups": 3,
-  "cumulative_admitted_real_supervised_groups": 6,
+  "cumulative_admitted_real_supervised_groups": 9,
   "commercial_teacher_groups_new": 0,
   "film_holdout_only_verified": 100,
   "film_holdout_visual_pass": 23,
@@ -319,5 +319,103 @@
     "near_duplicate_windows": 20,
     "admitted_windows": 1,
     "in_preexisting_gpu_input_zip": false
+  },
+  "current_admitted_supervised_sources": 5,
+  "flip_dot_2013_audit": {
+    "verified_source_files": 2,
+    "decoded_frames": 1200,
+    "nonoverlapping_candidate_windows": 74,
+    "auto_rejected": 64,
+    "visual_reviewed": 10,
+    "visual_rejected": 7,
+    "supervision_admitted": 3,
+    "sources": [
+      {
+        "id": "newton",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File:Pendolo_di_Newton_a_3_sferette_rallentato.webm&oldid=1084983486",
+        "author": "Riccardo Ottanta",
+        "license": "CC0-1.0",
+        "sha1": "f262ca8e15433d6822fa4a4ac09a4345f6913c3a",
+        "sha256": "e479935d838a8f1fec227beac1f672ab8639734d23477f0a63b0d7cb77945c7f",
+        "frames_decoded": 600,
+        "candidate_windows": 37,
+        "screen_summary": {
+          "perceptual_near_duplicate": 31,
+          "low_motion": 4
+        },
+        "pipeline_seconds": 8.09250282299999,
+        "admitted_groups": [],
+        "visual_rejected": 2
+      },
+      {
+        "id": "flipdot",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File:Flip-dot-display_Slowmotion_video.webm&oldid=1249889002",
+        "author": "Ubahnverleih",
+        "license": "CC0-1.0",
+        "sha1": "348537ddd1a7fd225f1e5b6804f03a8b21a3e9b2",
+        "sha256": "e197813cec96bc41190c351810fc976aca485148cad962d0ec48961b21e157f3",
+        "frames_decoded": 600,
+        "candidate_windows": 37,
+        "screen_summary": {
+          "low_motion": 29
+        },
+        "pipeline_seconds": 7.069991271999996,
+        "admitted_groups": [
+          {
+            "frames": [
+              128,
+              132,
+              136
+            ],
+            "status": "admitted",
+            "group": "0128",
+            "files": {
+              "F0.png": "71352d06698af44a1b947145b02ce83b7f16fd9daf5aab584a54474f2a95dadc",
+              "F1.png": "1fea1ad22849230c36ca0e1ebc40617ab3ea0f6934d419161aed69cbabffeaa4",
+              "F2.png": "130fa0a81a5a03c6b640c95296720527b6a35b8202951ba54e3d4b5001a089e0"
+            },
+            "motion": 0.0823822021484375,
+            "cut": 5.1034596761067705,
+            "reason": "continuous independently sourced flip-dot panel rotation; different panel phase/view; no face, plate, logo or readable signage in crop"
+          },
+          {
+            "frames": [
+              304,
+              308,
+              312
+            ],
+            "status": "admitted",
+            "group": "0304",
+            "files": {
+              "F0.png": "b71c6cccaf522509422a08c0e7e270926dcd402653850121f0fc2d0392824a99",
+              "F1.png": "e60607ea1242292894b60036cbb786a1a9aa4cc9d834fbe9eb668bf48e330954",
+              "F2.png": "f53fffaa91b0dddeb48743ecdad3e32da1853ec84a045011cd29a01101baa8d6"
+            },
+            "motion": 0.024932861328125,
+            "cut": 3.2210235595703125,
+            "reason": "continuous independently sourced flip-dot panel rotation; different panel phase/view; no face, plate, logo or readable signage in crop"
+          },
+          {
+            "frames": [
+              464,
+              468,
+              472
+            ],
+            "status": "admitted",
+            "group": "0464",
+            "files": {
+              "F0.png": "a114b6b389d51b6498d3ab45b1f347e3247226cb6e3eafd6046c4c3f2ae4a1e3",
+              "F1.png": "2d8a07ce3b877dd1faa1ac17421f3f3fbe2f489186addd25c14ed59147b98e5b",
+              "F2.png": "b47d2cdeb4328aca1b185c394628b6aae7ab242b567cec368a2e940c4c0adafe"
+            },
+            "motion": 0.0702972412109375,
+            "cut": 4.4714304606119795,
+            "reason": "continuous independently sourced flip-dot panel rotation; different panel phase/view; no face, plate, logo or readable signage in crop"
+          }
+        ],
+        "visual_rejected": 5
+      }
+    ],
+    "untouched_original_gpu_payload": true
   }
 }
