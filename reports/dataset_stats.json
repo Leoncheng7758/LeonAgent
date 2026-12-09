@@ -2835,5 +2835,264 @@
         "teacher_sha256": "30d6b33e56807875e5220309541f82da921d6aae17d06cd1cd9eb7952f12a1f2"
       }
     ]
+  },
+  "real_motion_0213_recovery": {
+    "jst": "2026-12-10T02:18:33+09:00",
+    "candidate_windows": 69,
+    "screen_cpu_s": 8.75306257200009,
+    "observed_admission_candidate_wall_s": 170.46628260612488,
+    "acquisition": {
+      "verified": 4,
+      "intended": [
+        "ferris",
+        "gearbox",
+        "turntable",
+        "villagepump",
+        "cable",
+        "lamp",
+        "steamcity"
+      ],
+      "issues": [
+        {
+          "source": "turntable",
+          "error": "AssertionError",
+          "reason": "no verified own-work declaration"
+        },
+        {
+          "source": "lamp",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "steamcity",
+          "error": "AssertionError",
+          "reason": "no verified own-work declaration"
+        }
+      ],
+      "rate_limit": null
+    },
+    "candidate_disposition": {
+      "visual_rejected": 45,
+      "near_duplicate": 14,
+      "admitted": 6,
+      "cut_or_excess_motion": 4
+    },
+    "rights_screened_supervised_candidates_pending": 6,
+    "new_supervised_source_candidates_pending": 2,
+    "official_film_cpu_calls": 10,
+    "official_film_average_s": 2.0501620886000183,
+    "official_film_qc_cache_s": 0.0698530852000431,
+    "official_film_failures_overlapping": {
+      "psnr_below_28": 8,
+      "ssim_below_0.90": 5,
+      "motion_roi_psnr_below_21": 5
+    },
+    "official_film_numeric_pass": 2,
+    "official_film_visual_pass_pending": 2,
+    "new_final_accepted_supervised": 0,
+    "new_final_accepted_kd": 0,
+    "cumulative_last_confirmed_supervised": 103,
+    "cumulative_last_confirmed_independent_sources": 42,
+    "cumulative_last_confirmed_kd_admitted_and_trained": 33,
+    "new_cpu_student_steps": 0,
+    "new_gpu_student_steps": 0,
+    "gpu_run_seconds": 0,
+    "latest_historically_validated_step": 64,
+    "latest_step_accessible_in_this_workspace": false,
+    "latest_previously_confirmed_library_step": 56,
+    "library_checkpoint_recovery_this_run": "blocked_by_selected_folder_scope",
+    "prior_full_perceptual_compare_available": false,
+    "added_fees": 0,
+    "commercial_release_approved": false,
+    "source_audit": [
+      {
+        "id": "gearbox",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AVerne-Sch%C3%A4fermeiers+M%C3%BChle+-+Getriebe.webm&oldid=1311413152",
+        "author": "Ath",
+        "license": "CC0-1.0",
+        "original_sha1": "c85ed2416b0b73f9608bd1cf58722d9e9ea8be17",
+        "original_sha256": "d9d36281605485fe6073824e76eba304d7d71b4e817b2c0eaef14e4af3d53779",
+        "isolated": null
+      },
+      {
+        "id": "villagepump",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ACEE+Technical+Village+Pump.webm&oldid=1297707986",
+        "author": "MHeidarzadeh-CEEhub",
+        "license": "CC0-1.0",
+        "original_sha1": "2d9fd193c57b1279dfd5f3d66c52df9a4e915455",
+        "original_sha256": "cf5009a365a62224859b7d84a2ccbc0c26e5c900d579069d38c93f17cadb0bc6",
+        "isolated": null
+      },
+      {
+        "id": "cable",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ASchlossbergbahn.webm&oldid=1302186723",
+        "author": "Tokfo",
+        "license": "CC0-1.0",
+        "original_sha1": "e2d683c9781df56f54cb9b5482e62847cd20b7a5",
+        "original_sha256": "a105e0cf59fb2b10d87778b273cd83bdd8afe3a45ad455c869d2fbd9e0db8927",
+        "isolated": null
+      },
+      {
+        "id": "ferris",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AFerrisWheel.webm&oldid=1177121960",
+        "author": "TheMonkeyEatsBananas",
+        "license": "CC0-1.0",
+        "original_sha1": "8c4a3cb94059d4b903683daf64a3b7fc85d6e510",
+        "original_sha256": "1e85100df4e0490138e448ccfbdecd6978be04270ed4a2638d20058f6baccc12",
+        "isolated": "file description identifies third-party multiplayer game footage; not a real video training source"
+      }
+    ],
+    "teacher_candidate_audit": [
+      {
+        "id": "cable/0132",
+        "source_sha256": "a105e0cf59fb2b10d87778b273cd83bdd8afe3a45ad455c869d2fbd9e0db8927",
+        "prediction_sha256": "16217ae52777cf369785da15491a03bbbabe146b5a9d1efcedc6eb3e91556d21",
+        "psnr": 20.832101821899414,
+        "ssim": 0.7264240384101868,
+        "roi": 19.232654571533203,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 4.42224175399997,
+        "sampling_span": "0.20s"
+      },
+      {
+        "id": "gearbox/0060",
+        "source_sha256": "d9d36281605485fe6073824e76eba304d7d71b4e817b2c0eaef14e4af3d53779",
+        "prediction_sha256": "dabd823def49736fadf70bf9e339f0b8fbefc6c92ddb3c5b5e85b6981f07668a",
+        "psnr": 28.81852149963379,
+        "ssim": 0.9008870124816895,
+        "roi": 25.920495986938477,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.8747034400000757,
+        "sampling_span": "0.20s",
+        "qualitative_review": "visual_pass_pending_cross_round",
+        "qualitative_reason": "The dark drive and visible left rim are distinct without a disruptive doubled edge; image is unbranded, no persons."
+      },
+      {
+        "id": "cable/0156",
+        "source_sha256": "a105e0cf59fb2b10d87778b273cd83bdd8afe3a45ad455c869d2fbd9e0db8927",
+        "prediction_sha256": "fe1cbc440c5e8cdaff3ca9f047dc8b248d6ce6c77dc3921f6efd787df7e9a1d0",
+        "psnr": 27.23050880432129,
+        "ssim": 0.9185966849327087,
+        "roi": 24.364303588867188,
+        "reasons": [
+          "psnr_below_28"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.3437920940000367,
+        "sampling_span": "0.20s"
+      },
+      {
+        "id": "gearbox/0096",
+        "source_sha256": "d9d36281605485fe6073824e76eba304d7d71b4e817b2c0eaef14e4af3d53779",
+        "prediction_sha256": "e8043548d6c629ab326c014435c22faf1d94ad8832fecd2bbe61ede962b29479",
+        "psnr": 22.424165725708008,
+        "ssim": 0.7864462733268738,
+        "roi": 19.367801666259766,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.3116391529999873,
+        "sampling_span": "0.20s"
+      },
+      {
+        "id": "cable/0192",
+        "source_sha256": "a105e0cf59fb2b10d87778b273cd83bdd8afe3a45ad455c869d2fbd9e0db8927",
+        "prediction_sha256": "4213cfe18959e03a91c8a7349dc3de2b98f157dd9dba369a1d44355688b13d18",
+        "psnr": 29.24935531616211,
+        "ssim": 0.9523894786834717,
+        "roi": 24.919946670532227,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.4143192369999724,
+        "sampling_span": "0.20s",
+        "qualitative_review": "visual_pass_pending_cross_round",
+        "qualitative_reason": "Distant red carriage retains the real apparent edge at the wall and the rails remain continuous; no readable text or identifiable faces."
+      },
+      {
+        "id": "gearbox/0120",
+        "source_sha256": "d9d36281605485fe6073824e76eba304d7d71b4e817b2c0eaef14e4af3d53779",
+        "prediction_sha256": "79c92da30738e7c57c377429cfee3344d120e106f2466979cd4a6f9f0bc61c1c",
+        "psnr": 24.714345932006836,
+        "ssim": 0.9001963138580322,
+        "roi": 16.59789276123047,
+        "reasons": [
+          "psnr_below_28",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.6777563310001824,
+        "sampling_span": "0.20s"
+      },
+      {
+        "id": "cable/0132_half",
+        "source_sha256": "a105e0cf59fb2b10d87778b273cd83bdd8afe3a45ad455c869d2fbd9e0db8927",
+        "prediction_sha256": "d356744f690618153e0850473ccc25914fd0652d508d1fec51609d4e58beab37",
+        "psnr": 24.85540199279785,
+        "ssim": 0.8687060475349426,
+        "roi": 22.033519744873047,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 4.4399722680000195,
+        "sampling_span": "0.10s"
+      },
+      {
+        "id": "gearbox/0096_half",
+        "source_sha256": "d9d36281605485fe6073824e76eba304d7d71b4e817b2c0eaef14e4af3d53779",
+        "prediction_sha256": "24662371fb9737cc48b9a7cf793eb1ebba3cd48805feb1e30f06a6a4e62d206e",
+        "psnr": 21.327974319458008,
+        "ssim": 0.816534161567688,
+        "roi": 16.915603637695312,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.439218406000009,
+        "sampling_span": "0.10s"
+      },
+      {
+        "id": "cable/0156_half",
+        "source_sha256": "a105e0cf59fb2b10d87778b273cd83bdd8afe3a45ad455c869d2fbd9e0db8927",
+        "prediction_sha256": "df28c147043e52f79c345c14cade6d1606cfcdef27d29be2caa21d3fbf52eba5",
+        "psnr": 26.78266716003418,
+        "ssim": 0.9228953123092651,
+        "roi": 22.97689437866211,
+        "reasons": [
+          "psnr_below_28"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.2563964759999635,
+        "sampling_span": "0.10s"
+      },
+      {
+        "id": "gearbox/0120_half",
+        "source_sha256": "d9d36281605485fe6073824e76eba304d7d71b4e817b2c0eaef14e4af3d53779",
+        "prediction_sha256": "22c3a833e825085b9e16478bf97049a85782e1106b40dd6a9998e784531baad5",
+        "psnr": 21.75926971435547,
+        "ssim": 0.8991666436195374,
+        "roi": 14.495820999145508,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.3215817269999661,
+        "sampling_span": "0.10s"
+      }
+    ]
   }
 }

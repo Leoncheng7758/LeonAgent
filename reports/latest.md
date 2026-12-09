@@ -1,3 +1,10 @@
+# LeonVideo 57M 插帧研发｜2026-12-10T02:18:33+09:00
+- 云工作环境已连接，但此前 Step 64 的私有检查点不在本轮环境，Library 档案恢复返回 403（当前范围不包含目标文件）。Step 64 是历史最后实测，不是当前可恢复版本；之前库内确认的最近版本是 Step 56，含完整训练清单的配对档案是 Step 52。本次没有回退或启动未经核验的续训。
+- 官方 FILM v1 权重与原有 SHA256 相符，CPU 推理恢复。7 标题核验、4 份原片通过文件许可和校验，游戏素材在推理前隔离。筛选 69 窗，{'visual_rejected': 45, 'near_duplicate': 14, 'admitted': 6, 'cut_or_excess_motion': 4}，得到 6 组通过本批视频和文件级核验的监督候选，待历史感知去重。
+- 真实 FILM CPU 推理 10 次，均值 2.0502 秒；2 数值过线，2 也通过本批目视，在补齐历史感知去重和检查点前隔离，未计正式入训。拒绝原因可重叠：{'psnr_below_28': 8, 'ssim_below_0.90': 5, 'motion_roi_psnr_below_21': 5}。从片源请求到候选审查 170.5 秒。本轮无新增正式合格组、CPU/GPU 学生 optimizer 步数均为 0、无新 Loss 或评分、新增费用 0。
+- 历史 Step 64 的固定 15 窗结果仍是 24.98 dB（纯监督 25.00、传统光流 28.53），不是本轮新测试。12 月 18 日维持为目标，续训恢复时间未确认。Step 36 SDK 不变。
+
+## Previous verified record
 # LeonVideo internal interpolation (LeonFrame 57M) | 2026-12-10T01:50:02+09:00
 - 5 source files verified. 4 genuine originals proceeded through final training-data screening. Source preflight used the media-level CC0 allowlist and source hash isolation; manual exclusions are included in the source audit. 91 real candidate windows: {'visual_rejected': 69, 'near_duplicate': 6, 'admitted': 12, 'cut_or_excess_motion': 4}. 12 newly admitted supervision groups from 3 independent originals, cumulative 103 / 42. Screen 9.29s; end-to-end batch 220.4s including acquisition and manual review.
 - Official FILM v1 on CPU: 19 predictions (0.7504811278947607s average). {'admit': 6, 'auto_reject': 12, 'visual_reject': 1}; overlapping failures {'psnr_below_28': 7, 'ssim_below_0.90': 7, 'motion_roi_psnr_below_21': 11}. +6 actual teacher groups from 3 originals, cumulative 33/100. Original span 0.20 s; only failed windows were tried at 0.10 s. No double counting or lowered gates, no held-out samples in training.

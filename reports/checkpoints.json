@@ -368,5 +368,13 @@
     },
     "parent_weights_sha256": "4ad5be17d5aa150da167af320a8413dcd4b199f8a0aec655901da770f44af75d",
     "reloaded_identical": true
+  },
+  {
+    "profile": "step64_workspace_checkpoint_recovery_0213",
+    "step_attempted": 64,
+    "verified_available": false,
+    "prior_library_checkpoint_step": 56,
+    "available_in_current_scope": false,
+    "new_checkpoint_written": false
   }
 ]

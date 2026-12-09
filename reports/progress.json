@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-10T01:50:02+09:00",
-  "phase": "Real-source paired FILM continuation",
+  "jst": "2026-12-10T02:18:33+09:00",
+  "phase": "Restored teacher CPU; student checkpoint recovery blocked",
   "stats": {
     "by_scene": {
       "insect": {
@@ -3038,6 +3038,75 @@
       }
     },
     "gpu_steps": 0,
+    "added_fees": 0,
+    "commercial_release_approved": false
+  },
+  "real_motion_0213_recovery": {
+    "jst": "2026-12-10T02:18:33+09:00",
+    "candidate_windows": 69,
+    "screen_cpu_s": 8.75306257200009,
+    "observed_admission_candidate_wall_s": 170.46628260612488,
+    "acquisition": {
+      "verified": 4,
+      "intended": [
+        "ferris",
+        "gearbox",
+        "turntable",
+        "villagepump",
+        "cable",
+        "lamp",
+        "steamcity"
+      ],
+      "issues": [
+        {
+          "source": "turntable",
+          "error": "AssertionError",
+          "reason": "no verified own-work declaration"
+        },
+        {
+          "source": "lamp",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "steamcity",
+          "error": "AssertionError",
+          "reason": "no verified own-work declaration"
+        }
+      ],
+      "rate_limit": null
+    },
+    "candidate_disposition": {
+      "visual_rejected": 45,
+      "near_duplicate": 14,
+      "admitted": 6,
+      "cut_or_excess_motion": 4
+    },
+    "rights_screened_supervised_candidates_pending": 6,
+    "new_supervised_source_candidates_pending": 2,
+    "official_film_cpu_calls": 10,
+    "official_film_average_s": 2.0501620886000183,
+    "official_film_qc_cache_s": 0.0698530852000431,
+    "official_film_failures_overlapping": {
+      "psnr_below_28": 8,
+      "ssim_below_0.90": 5,
+      "motion_roi_psnr_below_21": 5
+    },
+    "official_film_numeric_pass": 2,
+    "official_film_visual_pass_pending": 2,
+    "new_final_accepted_supervised": 0,
+    "new_final_accepted_kd": 0,
+    "cumulative_last_confirmed_supervised": 103,
+    "cumulative_last_confirmed_independent_sources": 42,
+    "cumulative_last_confirmed_kd_admitted_and_trained": 33,
+    "new_cpu_student_steps": 0,
+    "new_gpu_student_steps": 0,
+    "gpu_run_seconds": 0,
+    "latest_historically_validated_step": 64,
+    "latest_step_accessible_in_this_workspace": false,
+    "latest_previously_confirmed_library_step": 56,
+    "library_checkpoint_recovery_this_run": "blocked_by_selected_folder_scope",
+    "prior_full_perceptual_compare_available": false,
     "added_fees": 0,
     "commercial_release_approved": false
   }
