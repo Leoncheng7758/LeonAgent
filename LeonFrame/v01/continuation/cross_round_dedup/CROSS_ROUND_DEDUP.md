@@ -1,0 +1,4 @@
+# Recoverable candidate de-duplication
+`admit_real.py` checks the public source-ledger frame SHA-256 values and all archived 63-bit triplet fingerprints, as well as intra-batch candidates. Invoke it from the batch root with the existing `screen.py`, `review.json` and `git_v01/reports/dataset_stats.json` present. The threshold is unchanged at 0.085 averaged over the three grayscale-DCT frame signatures (using the unchanged `screen.ph`). It is a duplicate signal, not a substitute for rights review or missing full historical images.
+ 
+`measure_dedup.py` is the regression check for the 02:43 candidate manifest; it tests exact-signature replay and measures the distance to each usable current crop. The replay controls do not imply recall on unknown edited videos. No frame images, private caches or model checkpoints belong in this directory or in public reports.

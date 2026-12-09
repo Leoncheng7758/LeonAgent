@@ -3751,5 +3751,673 @@
       "teacher_framework": "tensorflow-cpu 2.19.1",
       "release_clearance": false
     }
+  },
+  "real_motion_0313_inventory_pending": {
+    "jst": "2026-12-10T03:17:17+09:00",
+    "acquisition": {
+      "verified": 5,
+      "intended": [
+        "kiteaug",
+        "boattrip",
+        "streamflow",
+        "streamtake",
+        "runningwater",
+        "shipwheel",
+        "cloudflight",
+        "carousel",
+        "swingpoi",
+        "printercar",
+        "closebank",
+        "mistyriver"
+      ],
+      "issues": [
+        {
+          "source": "kiteaug",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "boattrip",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "streamflow",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "shipwheel",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "cloudflight",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "carousel",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        },
+        {
+          "source": "mistyriver",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        }
+      ],
+      "rate_limit": null,
+      "metadata_requests": 2
+    },
+    "screen_cpu_s": 18.697705352999947,
+    "observed_end_to_end_s": 175.0706331729889,
+    "screen_counters": {
+      "admitted": 7,
+      "near_duplicate": 27,
+      "visual_rejected": 67,
+      "cut_or_excess_motion": 15,
+      "low_motion": 8
+    },
+    "screened": 124,
+    "new_supervised_pending": 7,
+    "independent_candidate_sources": 3,
+    "official_film_cpu_inferences": 13,
+    "official_film_average_cpu_s": 2.7607880788461374,
+    "official_film_validation_cache_s": 0.05477331599997971,
+    "overlapping_rejection_reasons": {
+      "psnr_below_28": 10,
+      "ssim_below_0.90": 12,
+      "motion_roi_psnr_below_21": 4
+    },
+    "teacher_numeric_pass": 1,
+    "teacher_visual_pass_pending": 1,
+    "pending_teacher_inventory_previously_recorded": 7,
+    "official_new_kd_admissions": 0,
+    "official_new_supervision_admissions": 0,
+    "total_historical_supervised": 103,
+    "total_historical_originals": 42,
+    "total_historical_true_kd": 33,
+    "new_cpu_student_optimizer_steps": 0,
+    "new_gpu_student_optimizer_steps": 0,
+    "new_loss": null,
+    "new_regression": null,
+    "latest_historically_validated_step": 64,
+    "checkpoint_readable": false,
+    "additional_fees": 0,
+    "deduplication": {
+      "historical_compared_signatures": 11,
+      "known_replayed_duplicate_positive_controls_detected": 11,
+      "validated_against_historical_inventory_key": "real_motion_0243_inventory_pending",
+      "candidate_distance": [
+        {
+          "id": "closebank/0000",
+          "min_distance_from_previous_pending": 0.455026455026455
+        },
+        {
+          "id": "closebank/0132",
+          "min_distance_from_previous_pending": 0.42328042328042326
+        },
+        {
+          "id": "closebank/0216",
+          "min_distance_from_previous_pending": 0.4444444444444444
+        },
+        {
+          "id": "runningwater/0000",
+          "min_distance_from_previous_pending": 0.37037037037037035
+        },
+        {
+          "id": "runningwater/0048",
+          "min_distance_from_previous_pending": 0.42328042328042326
+        },
+        {
+          "id": "streamtake/0048",
+          "min_distance_from_previous_pending": 0.4444444444444444
+        },
+        {
+          "id": "streamtake/0132",
+          "min_distance_from_previous_pending": 0.455026455026455
+        }
+      ],
+      "not_full_33_group_history": true
+    },
+    "source_manifest": [
+      {
+        "id": "streamtake",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWater+flowing+strem.webm&oldid=1090172650",
+        "author": "BhotaRohit",
+        "license": "CC0-1.0",
+        "original_sha1": "a9c73dc257ba26518e41dbeecda672869dbc145e",
+        "original_sha256": "5652e6490bea85dfb7a1da05e00fc7f3d8cc2cbd54790c03a48223f2256bc3d1",
+        "isolation_reason": null
+      },
+      {
+        "id": "runningwater",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ARunningWater.webm&oldid=1027598798",
+        "author": "Patjos.scot",
+        "license": "CC0-1.0",
+        "original_sha1": "b3472c68fbee4c8c30dbbc75aafde98d3b01f9fa",
+        "original_sha256": "fe4cc8943c62f7750c3e2634267ca29e8485ed5c1a9daef8cb4f46f186d9e383",
+        "isolation_reason": null
+      },
+      {
+        "id": "swingpoi",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AJuggling+with+swing+poi.webm&oldid=1298471843",
+        "author": "Visualfracto",
+        "license": "CC0-1.0",
+        "original_sha1": "05d8d7b96896c6ccd130e8bee5cc21159d11a2ec",
+        "original_sha256": "b393739522bc1812493ace71f06a9ef56f94ac87547b0b4aefb2ca367a657087",
+        "isolation_reason": null
+      },
+      {
+        "id": "printercar",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ALocal+Motors+3D-Printed+Car.webm&oldid=1084996947",
+        "author": "PedroMayo",
+        "license": "CC0-1.0",
+        "original_sha1": "b6c2d77c9f317a07e7f22acf4833bfceb72dd53a",
+        "original_sha256": "38d13df42b39b3fc8275ce812a7be3a93a9e6881201c3a2df0a9ddfddf3b297f",
+        "isolation_reason": null
+      },
+      {
+        "id": "closebank",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ARiver+Bank-Closeup.webm&oldid=1204104561",
+        "author": "Chazzie1769",
+        "license": "CC0-1.0",
+        "original_sha1": "df19b4eb167d6a628c5bb5f613c675871fc7fe0d",
+        "original_sha256": "8e54de109cd68404f3cceab59a2cdd842d7916f53a164641dced6aee12ed2381",
+        "isolation_reason": null
+      }
+    ],
+    "supervision_candidates": [
+      {
+        "id": "closebank/0000",
+        "source_sha256": "8e54de109cd68404f3cceab59a2cdd842d7916f53a164641dced6aee12ed2381",
+        "files": {
+          "F0.png": "fa95030ce0dceb0478122d235aed9f5ad122d846e9e0af76fd77f32f0538a519",
+          "F1.png": "1bec7cd2d387fa101519dd79d5411f26c0bd8abebc588055df93fbe25cccbf65",
+          "F2.png": "e380bffc4e2a20dcf48c88028e1e351834556b850598921cd7aeca1a274a908e"
+        },
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "dct63bits": {
+          "F0.png": "4347a78c65b79a48",
+          "F1.png": "4306ef0c67b79a48",
+          "F2.png": "4347a78c63b71ac8"
+        }
+      },
+      {
+        "id": "closebank/0132",
+        "source_sha256": "8e54de109cd68404f3cceab59a2cdd842d7916f53a164641dced6aee12ed2381",
+        "files": {
+          "F0.png": "4ba9cf44dec17c9159668a0cd13da17b5510101cbb484f1cdb4af4d1bbd0733c",
+          "F1.png": "8ecda5cfdb128c690415a49d80c23c8151574e304e08e023ebca6865fd83d526",
+          "F2.png": "dd2d4caa5b2d7a928ad1bd49da7c76c35f22a64e8e577ff5ef8f2f088b5269bf"
+        },
+        "frames_time": [
+          132,
+          134,
+          136
+        ],
+        "dct63bits": {
+          "F0.png": "4743a74cf7924a64",
+          "F1.png": "4747a70c77925a64",
+          "F2.png": "4343a76877b258e4"
+        }
+      },
+      {
+        "id": "closebank/0216",
+        "source_sha256": "8e54de109cd68404f3cceab59a2cdd842d7916f53a164641dced6aee12ed2381",
+        "files": {
+          "F0.png": "8b08e7eaf296e0a4a39440431842ca50cfdc463f9ff0ccb268719bd54d97c879",
+          "F1.png": "2d61d4d94479e96fdcfa6f988cbde45e6ab694a872c868d07e241e7309decd25",
+          "F2.png": "0d205b1a995cdbc9f21f712f4c84d88a938275e662d8e3d41b1c8611bf8679b4"
+        },
+        "frames_time": [
+          216,
+          218,
+          220
+        ],
+        "dct63bits": {
+          "F0.png": "4347a768779a5924",
+          "F1.png": "4247e362f39a59a4",
+          "F2.png": "4343a76af39a49a4"
+        }
+      },
+      {
+        "id": "runningwater/0000",
+        "source_sha256": "fe4cc8943c62f7750c3e2634267ca29e8485ed5c1a9daef8cb4f46f186d9e383",
+        "files": {
+          "F0.png": "fde93e3aa09aeed3058cd306dd0da9ac48c5c2dcb52621a730ef0dfbe5d07204",
+          "F1.png": "9834b1e33906552ec0adb7e6c1547245b29ff1cc1e63dfc6977fc6f876960ce4",
+          "F2.png": "5e173f0e4c9a4cf0178163a317bf91925ab5b9a3033bbc15e5f7a2032ad93eb3"
+        },
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "dct63bits": {
+          "F0.png": "127164cd1cf3f072",
+          "F1.png": "126564cd1cf3e370",
+          "F2.png": "1e6164cd14f3f270"
+        }
+      },
+      {
+        "id": "runningwater/0048",
+        "source_sha256": "fe4cc8943c62f7750c3e2634267ca29e8485ed5c1a9daef8cb4f46f186d9e383",
+        "files": {
+          "F0.png": "33e2afe63c31c3fa394a8253395fb5451a0c4b43ec5ffdbfe7e184535aa7345d",
+          "F1.png": "733c4eb78154238ba7512979482e25c74ec29e41528e5ad36dbf18acc5ae194d",
+          "F2.png": "2d12b73886c8869af1b14526f85983add139830625a195c805dcb05ba8820fe6"
+        },
+        "frames_time": [
+          48,
+          50,
+          52
+        ],
+        "dct63bits": {
+          "F0.png": "507d64c51cd3f270",
+          "F1.png": "126164cdd4f3f270",
+          "F2.png": "126164cd9cf3f072"
+        }
+      },
+      {
+        "id": "streamtake/0048",
+        "source_sha256": "5652e6490bea85dfb7a1da05e00fc7f3d8cc2cbd54790c03a48223f2256bc3d1",
+        "files": {
+          "F0.png": "c751b448fe197099c6705df58a47a061199e10206dd6a529ffd9144fddfdaabe",
+          "F1.png": "a0c0fabbf206f0d325cf8013a813a9cdf4f4936c851b1a06a8054a980142c44e",
+          "F2.png": "f3ecb51b190be7d162dc8aa9ca911abc9a36b7073063f443d1de9bf88b6bed9c"
+        },
+        "frames_time": [
+          48,
+          50,
+          52
+        ],
+        "dct63bits": {
+          "F0.png": "b167e70de311b902",
+          "F1.png": "b377e509c9053dc0",
+          "F2.png": "b367ed09d98439c0"
+        }
+      },
+      {
+        "id": "streamtake/0132",
+        "source_sha256": "5652e6490bea85dfb7a1da05e00fc7f3d8cc2cbd54790c03a48223f2256bc3d1",
+        "files": {
+          "F0.png": "05a912edbfb2f1d3b431fa0405a64f444b3e99dff38ff155b045a92713d9a605",
+          "F1.png": "18119c6d7acb7838a8e6a3dc1c827f4c49658ba17a746fd61ec29bba983558e0",
+          "F2.png": "40c114cec082db100ff000f1002e5c542e398a1e63dd4c9b6bc754622403fc15"
+        },
+        "frames_time": [
+          132,
+          134,
+          136
+        ],
+        "dct63bits": {
+          "F0.png": "b367ed08d9803be0",
+          "F1.png": "b137e70dc9803de0",
+          "F2.png": "b933e70de9003de0"
+        }
+      }
+    ],
+    "teacher_candidates": [
+      {
+        "id": "closebank/0000",
+        "source_sha256": "8e54de109cd68404f3cceab59a2cdd842d7916f53a164641dced6aee12ed2381",
+        "prediction_sha256": "0d46eb35b504cf00b43af0a28e21edd8b8c0d92a6190c0f64068580fd28d5823",
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "files": {
+          "F0.png": "fa95030ce0dceb0478122d235aed9f5ad122d846e9e0af76fd77f32f0538a519",
+          "F1.png": "1bec7cd2d387fa101519dd79d5411f26c0bd8abebc588055df93fbe25cccbf65",
+          "F2.png": "e380bffc4e2a20dcf48c88028e1e351834556b850598921cd7aeca1a274a908e"
+        },
+        "psnr": 22.639944076538086,
+        "ssim": 0.3955415189266205,
+        "roi": 21.463531494140625,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 6.068849524999905,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "runningwater/0000",
+        "source_sha256": "fe4cc8943c62f7750c3e2634267ca29e8485ed5c1a9daef8cb4f46f186d9e383",
+        "prediction_sha256": "b3b2e8167a8dd78103e1adb410d52da91021e08f4f27b1009ca5402e252d6bfd",
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "files": {
+          "F0.png": "fde93e3aa09aeed3058cd306dd0da9ac48c5c2dcb52621a730ef0dfbe5d07204",
+          "F1.png": "9834b1e33906552ec0adb7e6c1547245b29ff1cc1e63dfc6977fc6f876960ce4",
+          "F2.png": "5e173f0e4c9a4cf0178163a317bf91925ab5b9a3033bbc15e5f7a2032ad93eb3"
+        },
+        "psnr": 21.313400268554688,
+        "ssim": 0.7805253863334656,
+        "roi": 16.732208251953125,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.2098568920000616,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "streamtake/0048",
+        "source_sha256": "5652e6490bea85dfb7a1da05e00fc7f3d8cc2cbd54790c03a48223f2256bc3d1",
+        "prediction_sha256": "18fdeb83509f4849f2753631c7630eeecb1d3a0acddcbf7b7b0604cfd886f1bf",
+        "frames_time": [
+          48,
+          50,
+          52
+        ],
+        "files": {
+          "F0.png": "c751b448fe197099c6705df58a47a061199e10206dd6a529ffd9144fddfdaabe",
+          "F1.png": "a0c0fabbf206f0d325cf8013a813a9cdf4f4936c851b1a06a8054a980142c44e",
+          "F2.png": "f3ecb51b190be7d162dc8aa9ca911abc9a36b7073063f443d1de9bf88b6bed9c"
+        },
+        "psnr": 35.82398986816406,
+        "ssim": 0.9078073501586914,
+        "roi": 31.198312759399414,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.384979553999983,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Continuous water texture and flow boundary near the true midpoint are visible, with no obvious doubled waterfall boundary or recognizable person; historical near-duplicate audit still pending."
+        },
+        "dct63bits": {
+          "F0.png": "b167e70de311b902",
+          "F1.png": "b377e509c9053dc0",
+          "F2.png": "b367ed09d98439c0"
+        }
+      },
+      {
+        "id": "closebank/0132",
+        "source_sha256": "8e54de109cd68404f3cceab59a2cdd842d7916f53a164641dced6aee12ed2381",
+        "prediction_sha256": "3c4bfe437fde12e157f0a1eec8ed39bff978d456adb094a790dc9b1f284c39bc",
+        "frames_time": [
+          132,
+          134,
+          136
+        ],
+        "files": {
+          "F0.png": "4ba9cf44dec17c9159668a0cd13da17b5510101cbb484f1cdb4af4d1bbd0733c",
+          "F1.png": "8ecda5cfdb128c690415a49d80c23c8151574e304e08e023ebca6865fd83d526",
+          "F2.png": "dd2d4caa5b2d7a928ad1bd49da7c76c35f22a64e8e577ff5ef8f2f088b5269bf"
+        },
+        "psnr": 23.70682716369629,
+        "ssim": 0.40997612476348877,
+        "roi": 22.191822052001953,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.1669087620000482,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "runningwater/0048",
+        "source_sha256": "fe4cc8943c62f7750c3e2634267ca29e8485ed5c1a9daef8cb4f46f186d9e383",
+        "prediction_sha256": "6f30fc4e327a166d68496aeffa2525ebd1ff6c72718fc50d7677f4a6d68bf4ca",
+        "frames_time": [
+          48,
+          50,
+          52
+        ],
+        "files": {
+          "F0.png": "33e2afe63c31c3fa394a8253395fb5451a0c4b43ec5ffdbfe7e184535aa7345d",
+          "F1.png": "733c4eb78154238ba7512979482e25c74ec29e41528e5ad36dbf18acc5ae194d",
+          "F2.png": "2d12b73886c8869af1b14526f85983add139830625a195c805dcb05ba8820fe6"
+        },
+        "psnr": 23.965213775634766,
+        "ssim": 0.8090090155601501,
+        "roi": 16.778993606567383,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.291765372999862,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "streamtake/0132",
+        "source_sha256": "5652e6490bea85dfb7a1da05e00fc7f3d8cc2cbd54790c03a48223f2256bc3d1",
+        "prediction_sha256": "1f60d35bf07c4da5f214e09e68feca4cb5cbd3949077799670131e022aa78e55",
+        "frames_time": [
+          132,
+          134,
+          136
+        ],
+        "files": {
+          "F0.png": "05a912edbfb2f1d3b431fa0405a64f444b3e99dff38ff155b045a92713d9a605",
+          "F1.png": "18119c6d7acb7838a8e6a3dc1c827f4c49658ba17a746fd61ec29bba983558e0",
+          "F2.png": "40c114cec082db100ff000f1002e5c542e398a1e63dd4c9b6bc754622403fc15"
+        },
+        "psnr": 30.73286247253418,
+        "ssim": 0.8049882054328918,
+        "roi": 24.880895614624023,
+        "reasons": [
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 3.061110355999972,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "closebank/0216",
+        "source_sha256": "8e54de109cd68404f3cceab59a2cdd842d7916f53a164641dced6aee12ed2381",
+        "prediction_sha256": "c1619a223b2f09b4da4461be9984b21af8d92fd520c4fc7ae9a11d0d0f31d3c0",
+        "frames_time": [
+          216,
+          218,
+          220
+        ],
+        "files": {
+          "F0.png": "8b08e7eaf296e0a4a39440431842ca50cfdc463f9ff0ccb268719bd54d97c879",
+          "F1.png": "2d61d4d94479e96fdcfa6f988cbde45e6ab694a872c868d07e241e7309decd25",
+          "F2.png": "0d205b1a995cdbc9f21f712f4c84d88a938275e662d8e3d41b1c8611bf8679b4"
+        },
+        "psnr": 23.876420974731445,
+        "ssim": 0.4301062822341919,
+        "roi": 22.458728790283203,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 3.2276812659999905,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "closebank/0000_half",
+        "source_sha256": "8e54de109cd68404f3cceab59a2cdd842d7916f53a164641dced6aee12ed2381",
+        "prediction_sha256": "0ae2c00de284ad88e5d66e32ef3a8825616143e586234343adb4ec58128d2081",
+        "frames_time": [
+          1,
+          2,
+          3
+        ],
+        "files": {
+          "F0.png": "ded3791da0c8d323037f2fe29c5f1160d03d59b3ae1bf6e0632ffb0d4639dd10",
+          "F1.png": "1bec7cd2d387fa101519dd79d5411f26c0bd8abebc588055df93fbe25cccbf65",
+          "F2.png": "8bab8a23249efc12a0c9e11d74608627ba442bc00b32a5d0a595d28cea246007"
+        },
+        "psnr": 25.15291404724121,
+        "ssim": 0.5883404612541199,
+        "roi": 23.412687301635742,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 3.8602793100001236,
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "runningwater/0000_half",
+        "source_sha256": "fe4cc8943c62f7750c3e2634267ca29e8485ed5c1a9daef8cb4f46f186d9e383",
+        "prediction_sha256": "c09691d6d741286ceeb918cb9d3ec3477dfef3c1a82e36b449f06f9661607c49",
+        "frames_time": [
+          1,
+          2,
+          3
+        ],
+        "files": {
+          "F0.png": "b6d4cf46a8c52346fa7359db8e8f3587a1d57e3a42af90e6a73015eaa690e2a4",
+          "F1.png": "9834b1e33906552ec0adb7e6c1547245b29ff1cc1e63dfc6977fc6f876960ce4",
+          "F2.png": "fd3cc366c0bde41daba027647603e66267c8cafb5fccbeb0c1b2d0fffe075a49"
+        },
+        "psnr": 22.8493595123291,
+        "ssim": 0.8375458121299744,
+        "roi": 15.254631042480469,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.3671118140000544,
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "streamtake/0132_half",
+        "source_sha256": "5652e6490bea85dfb7a1da05e00fc7f3d8cc2cbd54790c03a48223f2256bc3d1",
+        "prediction_sha256": "9f70b693a0f0934bbdbeb5ac926064491eae38f2e4457c9a7461eac851d8f178",
+        "frames_time": [
+          133,
+          134,
+          135
+        ],
+        "files": {
+          "F0.png": "9f3e269f7d42deaf018149d53d4f575c7ecb2ec8358686f0f46216d4d147653d",
+          "F1.png": "18119c6d7acb7838a8e6a3dc1c827f4c49658ba17a746fd61ec29bba983558e0",
+          "F2.png": "e77ca948a5387d940f9dab14a3f15e8ab99f65c2fc1a72a01acdbd1351b12f55"
+        },
+        "psnr": 31.164287567138672,
+        "ssim": 0.8123173117637634,
+        "roi": 24.392353057861328,
+        "reasons": [
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.0789078269999663,
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "closebank/0132_half",
+        "source_sha256": "8e54de109cd68404f3cceab59a2cdd842d7916f53a164641dced6aee12ed2381",
+        "prediction_sha256": "d934eb4cf53f790f63ce0bda54af8b3e321634a9b88c51e4d3fa9a4be7d78ff0",
+        "frames_time": [
+          133,
+          134,
+          135
+        ],
+        "files": {
+          "F0.png": "ad0d3b3a48508ae3004b90fa288f4d9e43800dd0cfffee49e14ce39d0b861a28",
+          "F1.png": "8ecda5cfdb128c690415a49d80c23c8151574e304e08e023ebca6865fd83d526",
+          "F2.png": "e2b8f697e5a09998547c69e91e5c40ade46418f67c56421dba38e456c33a1d75"
+        },
+        "psnr": 26.039094924926758,
+        "ssim": 0.6029532551765442,
+        "roi": 24.00412368774414,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.9963910670001042,
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "runningwater/0048_half",
+        "source_sha256": "fe4cc8943c62f7750c3e2634267ca29e8485ed5c1a9daef8cb4f46f186d9e383",
+        "prediction_sha256": "c7a69138b9d752271ba57703dcaa240f9c77b5fe72f021abf022fb0dddc49276",
+        "frames_time": [
+          49,
+          50,
+          51
+        ],
+        "files": {
+          "F0.png": "cb96524d6f553a9a23fc99a67256b79c564b2a4106f95cd86f9daf8d7a70537d",
+          "F1.png": "733c4eb78154238ba7512979482e25c74ec29e41528e5ad36dbf18acc5ae194d",
+          "F2.png": "5d29f6fa4ebeb7d615f8927ca48f4a37b522f96d8e727c5d32107dd46f23aa5d"
+        },
+        "psnr": 24.837322235107422,
+        "ssim": 0.8296953439712524,
+        "roi": 17.576332092285156,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.1096064169998954,
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "closebank/0216_half",
+        "source_sha256": "8e54de109cd68404f3cceab59a2cdd842d7916f53a164641dced6aee12ed2381",
+        "prediction_sha256": "c9b56cee6c76b7d276959ec26ba3d2693848f880185f2b1cae6aef48fa45112f",
+        "frames_time": [
+          217,
+          218,
+          219
+        ],
+        "files": {
+          "F0.png": "0c7b7d42e5caf8b8c594fe1fa2818aa3fdf3ef2fa65bcd39cebe44cc06d6fab7",
+          "F1.png": "2d61d4d94479e96fdcfa6f988cbde45e6ab694a872c868d07e241e7309decd25",
+          "F2.png": "e742f4563484df8f3692e26acb483e927ae7a2c4e9fe6da009d3baf2ef3b4dda"
+        },
+        "psnr": 26.148683547973633,
+        "ssim": 0.5948240160942078,
+        "roi": 24.08980369567871,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.066796861999819,
+        "span_s": 0.1,
+        "visual_review": null
+      }
+    ],
+    "reproduction": {
+      "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+      "opencv": "4.12.0",
+      "pillow": "13.0.0",
+      "video_frame_rate": 20,
+      "rgb_crop": "center square then 256x256 area",
+      "tensor": "RGB uint8",
+      "teacher": "google/film/TensorFlow2/film/1;Kaggle:1049"
+    }
   }
 }

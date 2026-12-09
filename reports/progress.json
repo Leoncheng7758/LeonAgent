@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-10T02:49:34+09:00",
-  "phase": "CPU data screening and durable candidate fingerprints; student restore still blocked",
+  "jst": "2026-12-10T03:17:17+09:00",
+  "phase": "Cross-run pending fingerprint verification; student checkpoint still unavailable",
   "stats": {
     "by_scene": {
       "insect": {
@@ -3169,5 +3169,135 @@
     "prior_workspace_restored": false,
     "library_access_retried": false,
     "additional_fees": 0
+  },
+  "real_motion_0313_inventory_pending": {
+    "jst": "2026-12-10T03:17:17+09:00",
+    "acquisition": {
+      "verified": 5,
+      "intended": [
+        "kiteaug",
+        "boattrip",
+        "streamflow",
+        "streamtake",
+        "runningwater",
+        "shipwheel",
+        "cloudflight",
+        "carousel",
+        "swingpoi",
+        "printercar",
+        "closebank",
+        "mistyriver"
+      ],
+      "issues": [
+        {
+          "source": "kiteaug",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "boattrip",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "streamflow",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "shipwheel",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "cloudflight",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "carousel",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        },
+        {
+          "source": "mistyriver",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        }
+      ],
+      "rate_limit": null,
+      "metadata_requests": 2
+    },
+    "screen_cpu_s": 18.697705352999947,
+    "observed_end_to_end_s": 175.0706331729889,
+    "screen_counters": {
+      "admitted": 7,
+      "near_duplicate": 27,
+      "visual_rejected": 67,
+      "cut_or_excess_motion": 15,
+      "low_motion": 8
+    },
+    "screened": 124,
+    "new_supervised_pending": 7,
+    "independent_candidate_sources": 3,
+    "official_film_cpu_inferences": 13,
+    "official_film_average_cpu_s": 2.7607880788461374,
+    "official_film_validation_cache_s": 0.05477331599997971,
+    "overlapping_rejection_reasons": {
+      "psnr_below_28": 10,
+      "ssim_below_0.90": 12,
+      "motion_roi_psnr_below_21": 4
+    },
+    "teacher_numeric_pass": 1,
+    "teacher_visual_pass_pending": 1,
+    "pending_teacher_inventory_previously_recorded": 7,
+    "official_new_kd_admissions": 0,
+    "official_new_supervision_admissions": 0,
+    "total_historical_supervised": 103,
+    "total_historical_originals": 42,
+    "total_historical_true_kd": 33,
+    "new_cpu_student_optimizer_steps": 0,
+    "new_gpu_student_optimizer_steps": 0,
+    "new_loss": null,
+    "new_regression": null,
+    "latest_historically_validated_step": 64,
+    "checkpoint_readable": false,
+    "additional_fees": 0,
+    "deduplication": {
+      "historical_compared_signatures": 11,
+      "known_replayed_duplicate_positive_controls_detected": 11,
+      "validated_against_historical_inventory_key": "real_motion_0243_inventory_pending",
+      "candidate_distance": [
+        {
+          "id": "closebank/0000",
+          "min_distance_from_previous_pending": 0.455026455026455
+        },
+        {
+          "id": "closebank/0132",
+          "min_distance_from_previous_pending": 0.42328042328042326
+        },
+        {
+          "id": "closebank/0216",
+          "min_distance_from_previous_pending": 0.4444444444444444
+        },
+        {
+          "id": "runningwater/0000",
+          "min_distance_from_previous_pending": 0.37037037037037035
+        },
+        {
+          "id": "runningwater/0048",
+          "min_distance_from_previous_pending": 0.42328042328042326
+        },
+        {
+          "id": "streamtake/0048",
+          "min_distance_from_previous_pending": 0.4444444444444444
+        },
+        {
+          "id": "streamtake/0132",
+          "min_distance_from_previous_pending": 0.455026455026455
+        }
+      ],
+      "not_full_33_group_history": true
+    }
   }
 }
