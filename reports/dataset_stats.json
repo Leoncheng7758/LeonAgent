@@ -5363,5 +5363,452 @@
         }
       }
     ]
+  },
+  "real_motion_0443_inventory_pending": {
+    "jst": "2026-12-10T04:46:14+09:00",
+    "acquisition": {
+      "verified": 8,
+      "intended": [
+        "cameraes",
+        "secuencia",
+        "rawvideo",
+        "lack",
+        "items",
+        "factory",
+        "scraper",
+        "stirrice",
+        "gorge"
+      ],
+      "issues": [
+        {
+          "source": "secuencia",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        }
+      ],
+      "rate_limit": null,
+      "metadata_requests": 2
+    },
+    "screened_candidate_count": 233,
+    "screen_disposition": {
+      "visual_rejected": 112,
+      "low_motion": 70,
+      "near_duplicate": 42,
+      "cut_or_excess_motion": 4,
+      "admitted": 4,
+      "blur": 1
+    },
+    "screen_wall_seconds": 15.116377750000083,
+    "recomputed_same_original_with_privacy_crop": false,
+    "redo_counted_as_additional_source_or_candidate": false,
+    "acquisition_to_review_elapsed_s": 170.4850616455078,
+    "new_supervised_pending": 4,
+    "new_supervised_sources_pending": 1,
+    "teacher_cpu_calls": 5,
+    "teacher_cpu_mean_s": 2.4740336330000448,
+    "teacher_qc_mean_s": 0.057649105999962556,
+    "teacher_numeric_pass": 3,
+    "teacher_visual_pass_pending": 3,
+    "teacher_overlapping_rejection_reasons": {
+      "ssim_below_0.90": 2
+    },
+    "pending_cumulative_records": 15,
+    "historical_trained_true_KD": 33,
+    "historical_supervised_groups": 103,
+    "historical_independent_sources": 42,
+    "historical_latest_step": 64,
+    "new_formal_teacher_admission": 0,
+    "new_GPU_student_steps": 0,
+    "new_CPU_student_steps": 0,
+    "new_loss": null,
+    "new_regression": null,
+    "historical_checkpoint_readable": false,
+    "additional_fees": 0,
+    "cross_batch_dedup_audit": {
+      "historical_unique_triplet_fingerprints": 30,
+      "exact_signature_replay_controls_identified": 30,
+      "supports_source_sections": [
+        "real_motion_0243_inventory_pending",
+        "real_motion_0313_inventory_pending",
+        "real_motion_0343_inventory_pending",
+        "real_motion_0413_inventory_pending"
+      ],
+      "does_not_represent_complete_training_archive": true
+    },
+    "teacher_temporal_span_diagnostic": {
+      "sampling_by_span": {
+        "0.10": {
+          "psnr": 29.54545021057129,
+          "ssim": 0.8943895697593689,
+          "roi": 24.351289749145508,
+          "calls": 1,
+          "numeric_pass": 0
+        },
+        "0.20": {
+          "psnr": 33.11898994445801,
+          "ssim": 0.9262036979198456,
+          "roi": 26.730345726013184,
+          "calls": 4,
+          "numeric_pass": 3
+        }
+      },
+      "paired_failed_fullspan_shortspan_comparisons": [
+        {
+          "id": "scraper/0156",
+          "psnr_delta_db": 0.517608642578125,
+          "ssim_delta": 0.016702234745025635,
+          "motion_roi_delta_db": -0.40621376037597656
+        }
+      ],
+      "pair_mean_psnr_delta_db": 0.517608642578125,
+      "does_not_override_acceptance_thresholds": true
+    },
+    "source_manifest": [
+      {
+        "id": "cameraes",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AMovimientos+de+c%C3%A1mara.webm&oldid=1299285438",
+        "author": "Blackkairi",
+        "license": "CC0-1.0",
+        "original_sha1": "f96e6237da5639b588e2c4eec03bc1c7d96a2c36",
+        "original_sha256": "d1a3be5d4fc796cfe948f1ae3d1da9c60b9e6fa6c1b34c82f7c7d0d34e86e654",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "rawvideo",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ARaw+Video.webm&oldid=1064465187",
+        "author": "Msahique",
+        "license": "CC0-1.0",
+        "original_sha1": "ae5b382c315d24b0bc6f99f77e20d9f8e27c12c1",
+        "original_sha256": "f2fc559e239e946065a80890e79b0820c53d074f48986f58cc27034902ab7af9",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "lack",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ALackOfComfort.webm&oldid=1177121589",
+        "author": "TheMonkeyEatsBananas",
+        "license": "CC0-1.0",
+        "original_sha1": "a3264ef8d189ed152008310decc91f50877db140",
+        "original_sha256": "ad9f4e9991b65264537ea1893e6347771aba2341098926d80c46a844a6d8b757",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "items",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AItem+Creation.webm&oldid=988543530",
+        "author": "ONyerhovwo",
+        "license": "CC0-1.0",
+        "original_sha1": "8949448351d317d427d06e634407cb1e96ad10dc",
+        "original_sha256": "fbd2fccf63e72a63c2635252a8f9e02c45869763193f935d5551a78b48da2f0d",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "factory",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ACopyMapFactory.webm&oldid=1177121584",
+        "author": "TheMonkeyEatsBananas",
+        "license": "CC0-1.0",
+        "original_sha1": "e61c82bd29740dcfde9e8babccc7c3dc2b92524c",
+        "original_sha256": "4042d73d8a990827e9eb1450d12f263333ce7daea4414e3f42ea1e182dce4861",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "scraper",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AScraper+pan+pickup+and+dropoff.webm&oldid=1074531467",
+        "author": "Wikideas1",
+        "license": "CC0-1.0",
+        "original_sha1": "6c4b279aed408f58434bbf70578e2c1d51abe3ef",
+        "original_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "stirrice",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AStirring+Fried+Rice+in+a+Pan.webm&oldid=1301652412",
+        "author": "Uthman salma",
+        "license": "CC0-1.0",
+        "original_sha1": "ce6c7ada3d92c7a9ab8ec5b0ab7f55a57272ad46",
+        "original_sha256": "5184fbbf3db6590fb481c49e1b075a90d9e76b1b576902996df991af9ffdac0e",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "gorge",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ACarnarvon+Gorge+Pan+-+Grant+Lawrie+2026+IMG+3321.webm&oldid=1297684687",
+        "author": "John Robert McPherson",
+        "license": "CC0-1.0",
+        "original_sha1": "a3028e8b0379eec1ba553239bdb51df483e155f3",
+        "original_sha256": "13ed9a9da2f94fa1a590324038b9de35369347cf7b779a203545c49a2d6f2b1e",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      }
+    ],
+    "supervision_candidates": [
+      {
+        "id": "scraper/0024",
+        "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+        "files": {
+          "F0.png": "09e0048679b275af56bfc596d793cf65c110d65e457ee9ce74204ce774e089b9",
+          "F1.png": "c42429304b569576874870b4584ecc89bda65b835dcfe35e3c05288b04cf03a1",
+          "F2.png": "8b94259dbb1008a8024e4b081cd8e63113b00e3e2a15064ba0e800e63b356a20"
+        },
+        "frames_time": [
+          24,
+          26,
+          28
+        ],
+        "dct63bits": {
+          "F0.png": "477a88f07cc6b02e",
+          "F1.png": "467a98f07cc6b02e",
+          "F2.png": "4e7a98f07cc6b00e"
+        }
+      },
+      {
+        "id": "scraper/0156",
+        "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+        "files": {
+          "F0.png": "8227700dc4f3fc364c76152037ca628eee96ae85bfdce11c01bf704607cc46b6",
+          "F1.png": "40e7c7e3ac586bbdce82cd34cfb935bc6e2ab56d8db03b9cfd11ba864db77d5a",
+          "F2.png": "dde7dfdc2acddd43b916c4286044af9573f8dce14a36af4874fb5bfba49b2439"
+        },
+        "frames_time": [
+          156,
+          158,
+          160
+        ],
+        "dct63bits": {
+          "F0.png": "7b78884e467a3836",
+          "F1.png": "7b78884e467a3836",
+          "F2.png": "7b78884e467a3836"
+        }
+      },
+      {
+        "id": "scraper/0300",
+        "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+        "files": {
+          "F0.png": "b7a42499e528d6c62c340b7fdfe7f9cd43e5107fa03db6eaa38b9735a616e3ed",
+          "F1.png": "62c51c8daab3d7a4c4986d3bc189eada6c9443704126b316766956c633375fcb",
+          "F2.png": "bf4fdc3a21906af554040c3e251829f1b424d09a777ed79cf29bd1bfa77c933a"
+        },
+        "frames_time": [
+          300,
+          302,
+          304
+        ],
+        "dct63bits": {
+          "F0.png": "d1bc6ac5f1858a1c",
+          "F1.png": "d1bc6ac0fb858a1c",
+          "F2.png": "d19c6ac0fb858a5c"
+        }
+      },
+      {
+        "id": "scraper/0408",
+        "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+        "files": {
+          "F0.png": "7fd4463779645f6a7cba1d02f7471629109a85f219a3641a6fa794d2ff63b6dd",
+          "F1.png": "05d31d55aa5d1cdfeb7de1d27a248c9d4f85cdf79caf8c5cd88e8648492a809c",
+          "F2.png": "82fda97eb88be7972be43bd2359176180396b8fd5504fa035c305e43d91c4956"
+        },
+        "frames_time": [
+          408,
+          410,
+          412
+        ],
+        "dct63bits": {
+          "F0.png": "d3dca84a93a3952c",
+          "F1.png": "d3dca85a91a3952c",
+          "F2.png": "d3dca85a91a3952c"
+        }
+      }
+    ],
+    "teacher_candidates": [
+      {
+        "id": "scraper/0024",
+        "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+        "prediction_sha256": "cedb6128503efb85860c40fd1eadae9a7ca6a5b05b8af45720633ee473c5ad0e",
+        "frames_time": [
+          24,
+          26,
+          28
+        ],
+        "files": {
+          "F0.png": "09e0048679b275af56bfc596d793cf65c110d65e457ee9ce74204ce774e089b9",
+          "F1.png": "c42429304b569576874870b4584ecc89bda65b835dcfe35e3c05288b04cf03a1",
+          "F2.png": "8b94259dbb1008a8024e4b081cd8e63113b00e3e2a15064ba0e800e63b356a20"
+        },
+        "psnr": 31.753042221069336,
+        "ssim": 0.904649019241333,
+        "roi": 27.514612197875977,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 3.6389224869999452,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Clear oblique view of both nearby machines and soil boundary, no obvious duplicated edges or readable identity."
+        },
+        "dct63bits": {
+          "F0.png": "477a88f07cc6b02e",
+          "F1.png": "467a98f07cc6b02e",
+          "F2.png": "4e7a98f07cc6b00e"
+        }
+      },
+      {
+        "id": "scraper/0156",
+        "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+        "prediction_sha256": "835e889698d94a57b1a87fb2464cfff455736dad5ffec1617b49dc39f3423090",
+        "frames_time": [
+          156,
+          158,
+          160
+        ],
+        "files": {
+          "F0.png": "8227700dc4f3fc364c76152037ca628eee96ae85bfdce11c01bf704607cc46b6",
+          "F1.png": "40e7c7e3ac586bbdce82cd34cfb935bc6e2ab56d8db03b9cfd11ba864db77d5a",
+          "F2.png": "dde7dfdc2acddd43b916c4286044af9573f8dce14a36af4874fb5bfba49b2439"
+        },
+        "psnr": 29.027841567993164,
+        "ssim": 0.8776873350143433,
+        "roi": 24.757503509521484,
+        "reasons": [
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.7918520670000362,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "scraper/0300",
+        "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+        "prediction_sha256": "7d617fcd8a85cb221507f37688b9e4d9320610a6c087b3b8c54841b45f028f56",
+        "frames_time": [
+          300,
+          302,
+          304
+        ],
+        "files": {
+          "F0.png": "b7a42499e528d6c62c340b7fdfe7f9cd43e5107fa03db6eaa38b9735a616e3ed",
+          "F1.png": "62c51c8daab3d7a4c4986d3bc189eada6c9443704126b316766956c633375fcb",
+          "F2.png": "bf4fdc3a21906af554040c3e251829f1b424d09a777ed79cf29bd1bfa77c933a"
+        },
+        "psnr": 33.099525451660156,
+        "ssim": 0.9483544230461121,
+        "roi": 25.22188949584961,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.8559754100001555,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Distinct wide view with a second machine separated visibly from scraper and tractor, no overlaid imagery."
+        },
+        "dct63bits": {
+          "F0.png": "d1bc6ac5f1858a1c",
+          "F1.png": "d1bc6ac0fb858a1c",
+          "F2.png": "d19c6ac0fb858a5c"
+        }
+      },
+      {
+        "id": "scraper/0408",
+        "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+        "prediction_sha256": "92adfd9ba2792625df3766c2dfd0ccac18f00b55ca0ad60d104d9cf1c4b29ef2",
+        "frames_time": [
+          408,
+          410,
+          412
+        ],
+        "files": {
+          "F0.png": "7fd4463779645f6a7cba1d02f7471629109a85f219a3641a6fa794d2ff63b6dd",
+          "F1.png": "05d31d55aa5d1cdfeb7de1d27a248c9d4f85cdf79caf8c5cd88e8648492a809c",
+          "F2.png": "82fda97eb88be7972be43bd2359176180396b8fd5504fa035c305e43d91c4956"
+        },
+        "psnr": 38.595550537109375,
+        "ssim": 0.974124014377594,
+        "roi": 29.427377700805664,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.806479280000076,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Later broad view shows a separate equipment location and different shadow/field geometry without obvious ghosting."
+        },
+        "dct63bits": {
+          "F0.png": "d3dca84a93a3952c",
+          "F1.png": "d3dca85a91a3952c",
+          "F2.png": "d3dca85a91a3952c"
+        }
+      },
+      {
+        "id": "scraper/0156_half",
+        "source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+        "prediction_sha256": "ece91747e786d9628e031f38a7e7b068384a1922cfe0288da093c0bb4ad2d3c4",
+        "frames_time": [
+          157,
+          158,
+          159
+        ],
+        "files": {
+          "F0.png": "bdb2cdcdfd8877cf30b7fffa62a08bcebd540ecc1975019206d637024b4ae515",
+          "F1.png": "40e7c7e3ac586bbdce82cd34cfb935bc6e2ab56d8db03b9cfd11ba864db77d5a",
+          "F2.png": "0c38ed4c350501173d883c3037a970b7f037ab227e0a2d10f709181d9698d9a9"
+        },
+        "psnr": 29.54545021057129,
+        "ssim": 0.8943895697593689,
+        "roi": 24.351289749145508,
+        "reasons": [
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 3.27693892100001,
+        "span_s": 0.1,
+        "visual_review": null
+      }
+    ],
+    "source_visual_disposition": [
+      {
+        "id": "cameraes",
+        "advanced_to_teacher_candidate": false,
+        "screen_reject_reason": "Computer-generated training animation rather than real footage."
+      },
+      {
+        "id": "factory",
+        "advanced_to_teacher_candidate": false,
+        "screen_reject_reason": "Game/simulation graphics rather than real conveyor footage."
+      },
+      {
+        "id": "gorge",
+        "advanced_to_teacher_candidate": false,
+        "screen_reject_reason": "Filename credits a different name from the page's declared author; keep outside teacher pipeline until provenance can be reconciled."
+      },
+      {
+        "id": "items",
+        "advanced_to_teacher_candidate": false,
+        "screen_reject_reason": "Screen recording of software, not eligible real footage."
+      },
+      {
+        "id": "lack",
+        "advanced_to_teacher_candidate": false,
+        "screen_reject_reason": "No eligible motion and likely generated training material."
+      },
+      {
+        "id": "rawvideo",
+        "advanced_to_teacher_candidate": false,
+        "screen_reject_reason": "Identifiable person and garment lettering; exclude."
+      },
+      {
+        "id": "scraper",
+        "advanced_to_teacher_candidate": true,
+        "screen_reject_reason": "Visually redundant frame or incomplete equipment in crop; only distinct geometric positions retained."
+      },
+      {
+        "id": "stirrice",
+        "advanced_to_teacher_candidate": false,
+        "screen_reject_reason": "Human subject and overlaid app graphics; no teacher inference."
+      }
+    ]
   }
 }
