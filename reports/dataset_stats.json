@@ -4949,5 +4949,419 @@
         "visual_review": null
       }
     ]
+  },
+  "real_motion_0413_inventory_pending": {
+    "jst": "2026-12-10T04:17:25+09:00",
+    "acquisition": {
+      "verified": 3,
+      "intended": [
+        "humanoid",
+        "walksignal",
+        "clockmechanism",
+        "friction",
+        "actualclip",
+        "rzclip",
+        "timerlab"
+      ],
+      "issues": [
+        {
+          "source": "humanoid",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "clockmechanism",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "friction",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "timerlab",
+          "error": "AssertionError",
+          "reason": "source is smaller than 256px"
+        }
+      ],
+      "rate_limit": null
+    },
+    "screened_candidate_count": 102,
+    "screen_disposition": {
+      "low_motion": 64,
+      "admitted": 6,
+      "visual_rejected": 20,
+      "near_duplicate": 12
+    },
+    "screen_wall_seconds": 20.89617367300002,
+    "recomputed_same_original_with_privacy_crop": true,
+    "redo_counted_as_additional_source_or_candidate": false,
+    "acquisition_to_review_elapsed_s": 136.94498825073242,
+    "new_supervised_pending": 6,
+    "new_supervised_sources_pending": 1,
+    "teacher_cpu_calls": 6,
+    "teacher_cpu_mean_s": 2.8996988331666764,
+    "teacher_qc_mean_s": 0.08624171466667008,
+    "teacher_numeric_pass": 6,
+    "teacher_visual_pass_pending": 3,
+    "teacher_overlapping_rejection_reasons": {},
+    "pending_cumulative_records": 12,
+    "historical_trained_true_KD": 33,
+    "historical_supervised_groups": 103,
+    "historical_independent_sources": 42,
+    "historical_latest_step": 64,
+    "new_formal_teacher_admission": 0,
+    "new_GPU_student_steps": 0,
+    "new_CPU_student_steps": 0,
+    "new_loss": null,
+    "new_regression": null,
+    "historical_checkpoint_readable": false,
+    "additional_fees": 0,
+    "cross_batch_dedup_audit": {
+      "historical_unique_triplet_fingerprints": 24,
+      "exact_signature_replay_controls_identified": 24,
+      "supports_source_sections": [
+        "real_motion_0243_inventory_pending",
+        "real_motion_0313_inventory_pending",
+        "real_motion_0343_inventory_pending"
+      ],
+      "does_not_represent_complete_training_archive": true
+    },
+    "teacher_temporal_span_diagnostic": {
+      "sampling_by_span": {
+        "0.20": {
+          "psnr": 32.060668309529625,
+          "ssim": 0.9587024450302124,
+          "roi": 25.895747502644856,
+          "calls": 6,
+          "numeric_pass": 6
+        }
+      },
+      "paired_failed_fullspan_shortspan_comparisons": [],
+      "pair_mean_psnr_delta_db": null,
+      "does_not_override_acceptance_thresholds": true
+    },
+    "source_manifest": [
+      {
+        "id": "walksignal",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AAmpelmannDemonstrationVideo.webm&oldid=809396579",
+        "author": "Closed Loop",
+        "license": "CC0-1.0",
+        "original_sha1": "0b4af2360ad4de1a591f17329667a485cb1a7928",
+        "original_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "isolation_reason": null,
+        "changes": "Fixed crop 288x288 at x=224,y=148 in 640x480 input; 20fps, area to 256x256, no audio. Removes operator and legible company text; accepted frames separately visually checked."
+      },
+      {
+        "id": "actualclip",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AVideo+%2844%29.webm&oldid=1015369245",
+        "author": "Cipherlko",
+        "license": "CC0-1.0",
+        "original_sha1": "9ed515bb21ae0a57b67bcfd7c219ba120a76f59e",
+        "original_sha256": "86ffa6900c7c7bae820d13381c043dde1b61e0827d199a7f24cfee08474483c3",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "rzclip",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AVideo-output-5043687D-0BB7-47C6-A884-4BCAA317BFB0.webm&oldid=1142329210",
+        "author": "Wilsonweis1",
+        "license": "CC0-1.0",
+        "original_sha1": "2055c07bc37712d84dbfbbb5fa082baaf0af2f78",
+        "original_sha256": "81925ccd2e5bf108886cbeaaf421339199b8bc03a08c63d5a9906c1a006a5a58",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      }
+    ],
+    "supervision_candidates": [
+      {
+        "id": "walksignal/0000",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "files": {
+          "F0.png": "7476d85ed509809ad7a7962369e6c1d38def879e8fe82a38fb923656eb9778f5",
+          "F1.png": "b4c19e854d03f29ade346429e89bbc112560d08d2b2b085b9f406018996f9746",
+          "F2.png": "a67bec35f4d50e8c77d0476ebb88a05513ebfc2518b8efac27565b47217ff5b4"
+        },
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "dct63bits": {
+          "F0.png": "27cc19379993817c",
+          "F1.png": "27cc19379993887c",
+          "F2.png": "278c3937d993087c"
+        }
+      },
+      {
+        "id": "walksignal/0096",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "files": {
+          "F0.png": "e6f6fd0ee7476dfe6786b9a0440c6be9c8c4b5a61cdee919474c503d02e7569f",
+          "F1.png": "b7c02b115855749b7ce013bc80c96831bc633581da8f5924a44e44682ebce758",
+          "F2.png": "0377e8f13c608be7150c8972f022f08049a4a3c539e054d8c9ec129d47916b94"
+        },
+        "frames_time": [
+          96,
+          98,
+          100
+        ],
+        "dct63bits": {
+          "F0.png": "67cd01784c3c7c6c",
+          "F1.png": "67cd40384c3c7e6c",
+          "F2.png": "67cd406a4c3c6e6c"
+        }
+      },
+      {
+        "id": "walksignal/0144",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "files": {
+          "F0.png": "5b07ea7d412a5238c435243cbbb13557a094df1a502ccc07516ef3b936f1a9bd",
+          "F1.png": "085629caf9d84caaa984cc63ecd59b6bbce0341f987600b2fa16b11ae17e1b58",
+          "F2.png": "c063b042748e5d614a16a25381e381f1c694739e3bdb7146ab4e3508f7c1cc9e"
+        },
+        "frames_time": [
+          144,
+          146,
+          148
+        ],
+        "dct63bits": {
+          "F0.png": "2d4c392799938f98",
+          "F1.png": "2d4c332799939f90",
+          "F2.png": "2d4c332799939f90"
+        }
+      },
+      {
+        "id": "walksignal/0216",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "files": {
+          "F0.png": "c850ef45b7b68d5b928de69c41d8a0a28c0c811aa687a233f40c4a5c5ea90c07",
+          "F1.png": "4a2fe9a48c35ef839f4ff128a74fe32df679debc71d4fed87432c183ad35e1f2",
+          "F2.png": "13053723c9e98f258a79ca3408572fac675759054ed4ac8039754612fe91bd73"
+        },
+        "frames_time": [
+          216,
+          218,
+          220
+        ],
+        "dct63bits": {
+          "F0.png": "6d9d4a6a4c78646c",
+          "F1.png": "6d9d4e6a4c78606c",
+          "F2.png": "6d9d4a6a5c78606c"
+        }
+      },
+      {
+        "id": "walksignal/0336",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "files": {
+          "F0.png": "334b4c5fc21c9bc88da89bc4c424c7b65203b9942939113df46aebcb64a8af62",
+          "F1.png": "79037f8acf7f0eeef7f106bbb19fa919d187fee2431be1204df0a6d797f7c5bc",
+          "F2.png": "0ece45a830fafe2bb58c75c13174383dec4f1df03c126b46c25b63523b8bdf14"
+        },
+        "frames_time": [
+          336,
+          338,
+          340
+        ],
+        "dct63bits": {
+          "F0.png": "6d98727a6c60253e",
+          "F1.png": "6d98727a6c602d1e",
+          "F2.png": "6d985a7a6c602d1e"
+        }
+      },
+      {
+        "id": "walksignal/0444",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "files": {
+          "F0.png": "3dad7fe6005b7d6919d16aec46b982d8d2359c66e5fa5af761bcd47abcd96bda",
+          "F1.png": "3bd83411d6a600a7467ca7c519cf6455bd88b357a57ee2e519fef55aa8a1acfe",
+          "F2.png": "d7e012592ac1b7159e94ca6d8d85a0e8eef1480542b1b4114fe21cc06f3616b3"
+        },
+        "frames_time": [
+          444,
+          446,
+          448
+        ],
+        "dct63bits": {
+          "F0.png": "6fcc48786e3c442e",
+          "F1.png": "6fcc08786e3c462e",
+          "F2.png": "6fcc08786e3c462e"
+        }
+      }
+    ],
+    "teacher_candidates": [
+      {
+        "id": "walksignal/0000",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "prediction_sha256": "c856ab211062c83b1b712b5a89edaf39b72676f57582b90ed3c918da1a86c6f4",
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "files": {
+          "F0.png": "7476d85ed509809ad7a7962369e6c1d38def879e8fe82a38fb923656eb9778f5",
+          "F1.png": "b4c19e854d03f29ade346429e89bbc112560d08d2b2b085b9f406018996f9746",
+          "F2.png": "a67bec35f4d50e8c77d0476ebb88a05513ebfc2518b8efac27565b47217ff5b4"
+        },
+        "psnr": 30.905893325805664,
+        "ssim": 0.947335958480835,
+        "roi": 26.364450454711914,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 6.328814861000012,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Hydraulic arm, lower railing and near-edge waves move continuously; fixed crop has no identifiable person or readable text."
+        },
+        "dct63bits": {
+          "F0.png": "27cc19379993817c",
+          "F1.png": "27cc19379993887c",
+          "F2.png": "278c3937d993087c"
+        }
+      },
+      {
+        "id": "walksignal/0096",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "prediction_sha256": "842f5caa0fec252db80758ed6ae2883d496a9b0c775b2e48b0e4646e07c0f811",
+        "frames_time": [
+          96,
+          98,
+          100
+        ],
+        "files": {
+          "F0.png": "e6f6fd0ee7476dfe6786b9a0440c6be9c8c4b5a61cdee919474c503d02e7569f",
+          "F1.png": "b7c02b115855749b7ce013bc80c96831bc633581da8f5924a44e44682ebce758",
+          "F2.png": "0377e8f13c608be7150c8972f022f08049a4a3c539e054d8c9ec129d47916b94"
+        },
+        "psnr": 30.231435775756836,
+        "ssim": 0.9562962651252747,
+        "roi": 24.614463806152344,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.085864928000035,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Same scene with redundant arm posture and sea framing relative to 0336."
+        }
+      },
+      {
+        "id": "walksignal/0144",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "prediction_sha256": "7b9fa2252a551db5d36c69176fd3d7cf3f871df2540b9f2f18a1554a5e059b9d",
+        "frames_time": [
+          144,
+          146,
+          148
+        ],
+        "files": {
+          "F0.png": "5b07ea7d412a5238c435243cbbb13557a094df1a502ccc07516ef3b936f1a9bd",
+          "F1.png": "085629caf9d84caaa984cc63ecd59b6bbce0341f987600b2fa16b11ae17e1b58",
+          "F2.png": "c063b042748e5d614a16a25381e381f1c694739e3bdb7146ab4e3508f7c1cc9e"
+        },
+        "psnr": 30.9703426361084,
+        "ssim": 0.958122968673706,
+        "roi": 23.48554801940918,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.170119108999984,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Redundant presentation of upper rail and water pattern relative to 0000."
+        }
+      },
+      {
+        "id": "walksignal/0216",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "prediction_sha256": "3ffa9901ff0da8851041b5042b988db2fe87dfd06f014c66756a1a935f5c45bc",
+        "frames_time": [
+          216,
+          218,
+          220
+        ],
+        "files": {
+          "F0.png": "c850ef45b7b68d5b928de69c41d8a0a28c0c811aa687a233f40c4a5c5ea90c07",
+          "F1.png": "4a2fe9a48c35ef839f4ff128a74fe32df679debc71d4fed87432c183ad35e1f2",
+          "F2.png": "13053723c9e98f258a79ca3408572fac675759054ed4ac8039754612fe91bd73"
+        },
+        "psnr": 35.32915115356445,
+        "ssim": 0.975053071975708,
+        "roi": 29.404876708984375,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.0726839120000022,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Near-redundant stable arm pose and reduced visible motion compared with retained 0336."
+        }
+      },
+      {
+        "id": "walksignal/0336",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "prediction_sha256": "cc1555d16877b744482b3d05554e7bc4fed6631cb3a1afce9522babfe895be28",
+        "frames_time": [
+          336,
+          338,
+          340
+        ],
+        "files": {
+          "F0.png": "334b4c5fc21c9bc88da89bc4c424c7b65203b9942939113df46aebcb64a8af62",
+          "F1.png": "79037f8acf7f0eeef7f106bbb19fa919d187fee2431be1204df0a6d797f7c5bc",
+          "F2.png": "0ece45a830fafe2bb58c75c13174383dec4f1df03c126b46c25b63523b8bdf14"
+        },
+        "psnr": 35.82244110107422,
+        "ssim": 0.9760987758636475,
+        "roi": 29.502286911010742,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.8721726600000466,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Distinct position between rails and darker strut; predictable midpoint does not double the outlines."
+        },
+        "dct63bits": {
+          "F0.png": "6d98727a6c60253e",
+          "F1.png": "6d98727a6c602d1e",
+          "F2.png": "6d985a7a6c602d1e"
+        }
+      },
+      {
+        "id": "walksignal/0444",
+        "source_sha256": "285d81a2015ad91147cc011f75fb63dc4961074af1570d3164fa00c7d4f5d517",
+        "prediction_sha256": "0c96deae4e02b539750bdb70d50e27b3784308da9e44e53b4695ed81825d4429",
+        "frames_time": [
+          444,
+          446,
+          448
+        ],
+        "files": {
+          "F0.png": "3dad7fe6005b7d6919d16aec46b982d8d2359c66e5fa5af761bcd47abcd96bda",
+          "F1.png": "3bd83411d6a600a7467ca7c519cf6455bd88b357a57ee2e519fef55aa8a1acfe",
+          "F2.png": "d7e012592ac1b7159e94ca6d8d85a0e8eef1480542b1b4114fe21cc06f3616b3"
+        },
+        "psnr": 29.104745864868164,
+        "ssim": 0.9393076300621033,
+        "roi": 22.002859115600586,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.8685375289999797,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Later pose includes leaning strut, shifting soft water and distinct lower-rail boundary without obvious doubling."
+        },
+        "dct63bits": {
+          "F0.png": "6fcc48786e3c442e",
+          "F1.png": "6fcc08786e3c462e",
+          "F2.png": "6fcc08786e3c462e"
+        }
+      }
+    ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "jst": "2026-12-10T03:47:16+09:00",
+  "jst": "2026-12-10T04:17:25+09:00",
   "phase": "Audited data candidates; student checkpoint inaccessible",
   "stats": {
     "by_scene": {
@@ -3438,6 +3438,99 @@
         }
       ],
       "pair_mean_psnr_delta_db": 0.649350357055664,
+      "does_not_override_acceptance_thresholds": true
+    }
+  },
+  "real_motion_0413_inventory_pending": {
+    "jst": "2026-12-10T04:17:25+09:00",
+    "acquisition": {
+      "verified": 3,
+      "intended": [
+        "humanoid",
+        "walksignal",
+        "clockmechanism",
+        "friction",
+        "actualclip",
+        "rzclip",
+        "timerlab"
+      ],
+      "issues": [
+        {
+          "source": "humanoid",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "clockmechanism",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "friction",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "timerlab",
+          "error": "AssertionError",
+          "reason": "source is smaller than 256px"
+        }
+      ],
+      "rate_limit": null
+    },
+    "screened_candidate_count": 102,
+    "screen_disposition": {
+      "low_motion": 64,
+      "admitted": 6,
+      "visual_rejected": 20,
+      "near_duplicate": 12
+    },
+    "screen_wall_seconds": 20.89617367300002,
+    "recomputed_same_original_with_privacy_crop": true,
+    "redo_counted_as_additional_source_or_candidate": false,
+    "acquisition_to_review_elapsed_s": 136.94498825073242,
+    "new_supervised_pending": 6,
+    "new_supervised_sources_pending": 1,
+    "teacher_cpu_calls": 6,
+    "teacher_cpu_mean_s": 2.8996988331666764,
+    "teacher_qc_mean_s": 0.08624171466667008,
+    "teacher_numeric_pass": 6,
+    "teacher_visual_pass_pending": 3,
+    "teacher_overlapping_rejection_reasons": {},
+    "pending_cumulative_records": 12,
+    "historical_trained_true_KD": 33,
+    "historical_supervised_groups": 103,
+    "historical_independent_sources": 42,
+    "historical_latest_step": 64,
+    "new_formal_teacher_admission": 0,
+    "new_GPU_student_steps": 0,
+    "new_CPU_student_steps": 0,
+    "new_loss": null,
+    "new_regression": null,
+    "historical_checkpoint_readable": false,
+    "additional_fees": 0,
+    "cross_batch_dedup_audit": {
+      "historical_unique_triplet_fingerprints": 24,
+      "exact_signature_replay_controls_identified": 24,
+      "supports_source_sections": [
+        "real_motion_0243_inventory_pending",
+        "real_motion_0313_inventory_pending",
+        "real_motion_0343_inventory_pending"
+      ],
+      "does_not_represent_complete_training_archive": true
+    },
+    "teacher_temporal_span_diagnostic": {
+      "sampling_by_span": {
+        "0.20": {
+          "psnr": 32.060668309529625,
+          "ssim": 0.9587024450302124,
+          "roi": 25.895747502644856,
+          "calls": 6,
+          "numeric_pass": 6
+        }
+      },
+      "paired_failed_fullspan_shortspan_comparisons": [],
+      "pair_mean_psnr_delta_db": null,
       "does_not_override_acceptance_thresholds": true
     }
   }
