@@ -904,5 +904,242 @@
       }
     ],
     "formal_distillation_new": 0
+  },
+  "outdoor_motion_increment": {
+    "sources_verified": 5,
+    "new_train_sources": 5,
+    "new_admitted": 8,
+    "total_groups": 31,
+    "total_train_sources": 19,
+    "review_counts": {
+      "visual_rejected": 62,
+      "admitted": 8,
+      "low_motion": 6,
+      "cut_or_excess_motion": 12,
+      "near_duplicate": 37
+    },
+    "windows": 125,
+    "screen_only_seconds": 38.67253360500001,
+    "screen_only_windows_per_s": 3.2322681848762715,
+    "resources": [
+      {
+        "id": "boat",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ABoat+trip.webm&oldid=1167461379",
+        "decoded": 142,
+        "candidate_count": 9,
+        "screen_s": 1.243825969999989,
+        "acquire_s": 18.803444735000085,
+        "license": "CC0-1.0",
+        "original_sha1": "d9cf146830496051d1ad84d07372f22a90d541ee",
+        "original_sha256": "800c9a437602b1ae2a5a0c45cbe4ca2840f645eef0dae8ac8800d70500ad1c22"
+      },
+      {
+        "id": "fountain",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3APoint+Fountain.webm&oldid=1299723562",
+        "decoded": 460,
+        "candidate_count": 29,
+        "screen_s": 21.409029321000048,
+        "acquire_s": 96.37616287399999,
+        "license": "CC0-1.0",
+        "original_sha1": "fc1f011f403252d173623e8c0153e33740f9ca04",
+        "original_sha256": "1231918aae954c586e8b34f794582c2344f5d8d3210c49f1c07ae784fdbfface"
+      },
+      {
+        "id": "monarch",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AMonarch+butterfly+1.webm&oldid=1220429606",
+        "decoded": 460,
+        "candidate_count": 29,
+        "screen_s": 4.175777059999973,
+        "acquire_s": 20.523729474999982,
+        "license": "CC0-1.0",
+        "original_sha1": "4ce8a90d6b768af819b30725945af918ca07111c",
+        "original_sha256": "30310d4e3633bfe68169d456078f995714e43f06127a0322b0931f7deecce60c"
+      },
+      {
+        "id": "snail",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AA+video+of+a+snail+is+motion.webm&oldid=1032271939",
+        "decoded": 460,
+        "candidate_count": 29,
+        "screen_s": 5.095039763999921,
+        "acquire_s": 20.53186445999995,
+        "license": "CC0-1.0",
+        "original_sha1": "e2c0357280683a6b85c3f3671a7860a9644405a2",
+        "original_sha256": "08bef182dc8f6812f36df4965d8a7ab7cb31bad30c222ef1459b958a6e74429f"
+      },
+      {
+        "id": "storm",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AButterfly+being+resilient+and+stoic+in+a+thunderstorm.webm&oldid=1250174751",
+        "decoded": 460,
+        "candidate_count": 29,
+        "screen_s": 6.742244466999978,
+        "acquire_s": 20.605351924000047,
+        "license": "CC0-1.0",
+        "original_sha1": "2e8d45f2fd15b8bef5e3b890153ae4b82ce39a93",
+        "original_sha256": "9f165c304d408fbf5390faeb6d17f1d0f917fcd705c579ac35249328a4ab5040"
+      }
+    ],
+    "new_groups": [
+      {
+        "id": "boat/0032",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ABoat+trip.webm&oldid=1167461379",
+        "author": "ErikaGuetti",
+        "source_sha256": "800c9a437602b1ae2a5a0c45cbe4ca2840f645eef0dae8ac8800d70500ad1c22",
+        "source_sha1": "d9cf146830496051d1ad84d07372f22a90d541ee",
+        "files": {
+          "F0.png": "2608ec3e1ef164298e464eeba95ded41bd6aeef8b7fe19b45528c7994339db33",
+          "F1.png": "7a0af038542333d0cf2d774db023492af4719c29cfd8e8d91c1671618a9a3f83",
+          "F2.png": "3512c1cda5eeda0b85f0c53e71b2216fe62f2e4e023a24506f058a362b5c86bf"
+        },
+        "frames_20fps": [
+          32,
+          36,
+          40
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "boat/0112",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ABoat+trip.webm&oldid=1167461379",
+        "author": "ErikaGuetti",
+        "source_sha256": "800c9a437602b1ae2a5a0c45cbe4ca2840f645eef0dae8ac8800d70500ad1c22",
+        "source_sha1": "d9cf146830496051d1ad84d07372f22a90d541ee",
+        "files": {
+          "F0.png": "77fc39c18e188f94b1cbc242dc790bfc684ddce1439428ac040182bc95beb354",
+          "F1.png": "d9d000f385bbe8d15a496f27f7a7af7f55305d06ee835f62eb770248de567498",
+          "F2.png": "135f1238ebd10de9e7e7e08509069b12fa76c2d0abd92310b4955046f6f3f257"
+        },
+        "frames_20fps": [
+          112,
+          116,
+          120
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "fountain/0368",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3APoint+Fountain.webm&oldid=1299723562",
+        "author": "Cbaile19",
+        "source_sha256": "1231918aae954c586e8b34f794582c2344f5d8d3210c49f1c07ae784fdbfface",
+        "source_sha1": "fc1f011f403252d173623e8c0153e33740f9ca04",
+        "files": {
+          "F0.png": "84ee719f78c54440ceaa3203e42edfc6de23ca1eab0829b561fd7f0ad9828b35",
+          "F1.png": "5b992c40c3744b6fbb09e514789e60ea7c227ccf07f8a6c26f0e2baff10b5b7c",
+          "F2.png": "9b595d170a54bd46fa9e413926998f0a0603df7e72bbc0f7ce8a9582f63bbd29"
+        },
+        "frames_20fps": [
+          368,
+          372,
+          376
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "monarch/0208",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AMonarch+butterfly+1.webm&oldid=1220429606",
+        "author": "Truem",
+        "source_sha256": "30310d4e3633bfe68169d456078f995714e43f06127a0322b0931f7deecce60c",
+        "source_sha1": "4ce8a90d6b768af819b30725945af918ca07111c",
+        "files": {
+          "F0.png": "10aed24ab9fbf51fb4e8155f01f9c780b2ac3cfc5c705e6abd21c24341a6c365",
+          "F1.png": "a155d43383d4cc10dcc421afedbd8aa130378edd26ed3e212c84b26d04184062",
+          "F2.png": "d77bf683405284b54ab5cff30e6272bb513482bc9b08fddc3d01070e15ab7587"
+        },
+        "frames_20fps": [
+          208,
+          212,
+          216
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "monarch/0320",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AMonarch+butterfly+1.webm&oldid=1220429606",
+        "author": "Truem",
+        "source_sha256": "30310d4e3633bfe68169d456078f995714e43f06127a0322b0931f7deecce60c",
+        "source_sha1": "4ce8a90d6b768af819b30725945af918ca07111c",
+        "files": {
+          "F0.png": "2f5520edec6e3b14bb90d6460e63a74de64b732744f5af0b85fb40f20923b51f",
+          "F1.png": "5e3eda61bae18617ba7976654ab395de902c32873c650a7cccf26f5a11c1c03b",
+          "F2.png": "0bd53c33dfaa83de8084c1448ffe99b8f64d2933c84bbfa94c69aaee83a3d4a3"
+        },
+        "frames_20fps": [
+          320,
+          324,
+          328
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "snail/0416",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AA+video+of+a+snail+is+motion.webm&oldid=1032271939",
+        "author": "Akum20",
+        "source_sha256": "08bef182dc8f6812f36df4965d8a7ab7cb31bad30c222ef1459b958a6e74429f",
+        "source_sha1": "e2c0357280683a6b85c3f3671a7860a9644405a2",
+        "files": {
+          "F0.png": "f39cc92884a7199880feba1ba0fb2363579b97d3bfeea0b74c28a7e14dfadaf7",
+          "F1.png": "0644ef0c21cae56eb2060591d6e5e759e148b852dfb77af7653e763b25a4404c",
+          "F2.png": "1abd95adf4dbd4bdd51f89650a9dcccff01cd3dfc184af82db05d479b5bb62a6"
+        },
+        "frames_20fps": [
+          416,
+          420,
+          424
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "storm/0080",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AButterfly+being+resilient+and+stoic+in+a+thunderstorm.webm&oldid=1250174751",
+        "author": "Yourusernamewillbepublic2",
+        "source_sha256": "9f165c304d408fbf5390faeb6d17f1d0f917fcd705c579ac35249328a4ab5040",
+        "source_sha1": "2e8d45f2fd15b8bef5e3b890153ae4b82ce39a93",
+        "files": {
+          "F0.png": "d9213afbd0f93d83f11e4e17d258c14847c0491f3027b0fe09936dfbca7135ee",
+          "F1.png": "e14a06bf4bca5cf2c9abe9929b043b0674d349d3b99b1ad3d436acf551b027b8",
+          "F2.png": "f8d7b214a3a17fd6c70381d2b8593bd0d85c425d1363210a92d747d193bd99a1"
+        },
+        "frames_20fps": [
+          80,
+          84,
+          88
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "storm/0224",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AButterfly+being+resilient+and+stoic+in+a+thunderstorm.webm&oldid=1250174751",
+        "author": "Yourusernamewillbepublic2",
+        "source_sha256": "9f165c304d408fbf5390faeb6d17f1d0f917fcd705c579ac35249328a4ab5040",
+        "source_sha1": "2e8d45f2fd15b8bef5e3b890153ae4b82ce39a93",
+        "files": {
+          "F0.png": "919a2693666904366a4f46eeec3c1566def33bb2ad14589fc33753585a44c259",
+          "F1.png": "26e38ef14c2bc1515baab1a727e3c951d7b80eeadb08c2d5f89b5e12b9c4db74",
+          "F2.png": "f288a8a7dfc7e4b8918650bd21e1ea7d2edd58f6b3ac6bbea2017885e09634ad"
+        },
+        "frames_20fps": [
+          224,
+          228,
+          232
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      }
+    ],
+    "new_formal_teacher_groups": 0
   }
 }

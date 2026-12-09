@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-09T21:16:57+09:00",
-  "phase": "cpu_continuation_mechanical_and_camera_motion",
+  "jst": "2026-12-09T21:48:26+09:00",
+  "phase": "CPU FP32 supervised continuation (new licensed samples only)",
   "stats": {
     "by_scene": {
       "insect": {
@@ -162,12 +162,12 @@
     "teacher_rife_cached": true,
     "all_eval_frozen": true
   },
-  "new_independent_originals": 9,
-  "new_real_supervision": 5,
-  "cumulative_real_supervision": 23,
-  "cumulative_supervised_originals": 14,
-  "new_supervision_cpu_steps": 5,
-  "current_resumed_cpu_run_step": 31,
+  "new_independent_originals": 5,
+  "new_real_supervision": 8,
+  "cumulative_real_supervision": 31,
+  "cumulative_supervised_originals": 19,
+  "new_supervision_cpu_steps": 8,
+  "current_resumed_cpu_run_step": 39,
   "new_teacher_qualified_for_commercial_train": 0,
   "new_teacher_distillation_cpu_steps": 0,
   "new_teacher_distillation_gpu_steps": 0,
@@ -218,154 +218,205 @@
     "new_qualified_distill_train_groups": 0
   },
   "period_check": {
-    "jst": "2026-12-09T21:16:57+09:00",
+    "jst": "2026-12-09T21:48:26+09:00",
     "gpu_current_period": {
-      "last_live_check_jst": "2026-12-09T20:43:00+09:00",
       "new_request": false,
-      "status": "Waiting for an existing account sign-in; no login change verified. No new GPU allocation or quota finding.",
-      "gpu_model": null,
+      "reason": "No verified Google or Kaggle login/account quota since prior report",
+      "gpu_seconds": 0,
+      "gpu_updates": 0,
+      "model": null,
       "vram_mib": null,
       "cuda": null,
-      "gpu_seconds": 0,
-      "film_gpu_calls": 0,
-      "film_latency_s": null,
+      "film_gpu_seconds": null,
       "matched_speedup": null,
-      "gpu_updates": 0,
-      "kaggle_update": "No verified login or quota change",
       "paid_resources_started": false
     },
     "data_current_period": {
-      "new_verified_originals": 9,
-      "new_training_originals": 4,
-      "new_supervised_groups": 5,
-      "cumulative_supervised_groups": 23,
-      "cumulative_supervised_originals": 14,
-      "candidates": 168,
-      "automatic_screen_wall_s": 22.942546259999972,
-      "automatic_candidates_per_second": 7.322639697273088,
-      "reject_and_admit_counts": {
-        "low_motion": 81,
-        "admitted": 5,
-        "near_duplicate": 49,
-        "visual_rejected": 33
+      "sources_verified": 5,
+      "new_train_sources": 5,
+      "new_admitted": 8,
+      "total_groups": 31,
+      "total_train_sources": 19,
+      "review_counts": {
+        "visual_rejected": 62,
+        "admitted": 8,
+        "low_motion": 6,
+        "cut_or_excess_motion": 12,
+        "near_duplicate": 37
       },
-      "source_file_exclusions_before_admission": {
-        "smoke": "File-page provenance did not meet the own work CC0 gate; no training use."
-      },
-      "resource_records": [
+      "windows": 125,
+      "screen_only_seconds": 38.67253360500001,
+      "screen_only_windows_per_s": 3.2322681848762715,
+      "resources": [
         {
-          "id": "candle",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWhite+candle+video.webm&oldid=1161734477",
+          "id": "boat",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3ABoat+trip.webm&oldid=1167461379",
+          "decoded": 142,
+          "candidate_count": 9,
+          "screen_s": 1.243825969999989,
+          "acquire_s": 18.803444735000085,
+          "license": "CC0-1.0",
+          "original_sha1": "d9cf146830496051d1ad84d07372f22a90d541ee",
+          "original_sha256": "800c9a437602b1ae2a5a0c45cbe4ca2840f645eef0dae8ac8800d70500ad1c22"
+        },
+        {
+          "id": "fountain",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3APoint+Fountain.webm&oldid=1299723562",
           "decoded": 460,
           "candidate_count": 29,
-          "screen_s": 1.1410657879999917,
-          "acquire_s": 7.728948678000052,
+          "screen_s": 21.409029321000048,
+          "acquire_s": 96.37616287399999,
           "license": "CC0-1.0",
-          "original_sha1": "17ea5fd7309ab50ecfdb1c4d80cb870585e66260",
-          "original_sha256": "7b78a3e8ddd95f3a6ee8d7abda1da589d67234b17774eebe1f81c4b4ad504636"
+          "original_sha1": "fc1f011f403252d173623e8c0153e33740f9ca04",
+          "original_sha256": "1231918aae954c586e8b34f794582c2344f5d8d3210c49f1c07ae784fdbfface"
         },
         {
-          "id": "chipper",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWoodchipper.webm&oldid=799824862",
+          "id": "monarch",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AMonarch+butterfly+1.webm&oldid=1220429606",
           "decoded": 460,
           "candidate_count": 29,
-          "screen_s": 7.670504800999993,
-          "acquire_s": 17.289034712000102,
+          "screen_s": 4.175777059999973,
+          "acquire_s": 20.523729474999982,
           "license": "CC0-1.0",
-          "original_sha1": "d6d96d53ca41e321b9b8dabe18e86ed18b746ca2",
-          "original_sha256": "3c9426ad36a418c60f07bebe71ee45f76ad7a42c0d3ef0a53a232759e67c7e8a"
+          "original_sha1": "4ce8a90d6b768af819b30725945af918ca07111c",
+          "original_sha256": "30310d4e3633bfe68169d456078f995714e43f06127a0322b0931f7deecce60c"
         },
         {
-          "id": "cloud",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AFlight+over+clouds.webm&oldid=1254797405",
-          "decoded": 249,
-          "candidate_count": 16,
-          "screen_s": 2.1424366889999646,
-          "acquire_s": 8.445133414999987,
+          "id": "snail",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AA+video+of+a+snail+is+motion.webm&oldid=1032271939",
+          "decoded": 460,
+          "candidate_count": 29,
+          "screen_s": 5.095039763999921,
+          "acquire_s": 20.53186445999995,
           "license": "CC0-1.0",
-          "original_sha1": "1842a7d21ee5e8f26d7bc75a61bf620c67a136dd",
-          "original_sha256": "b9fb9f05b919a6f45248fdfd463bde2421fbd1c33d31560a8c3d124d232298f2"
+          "original_sha1": "e2c0357280683a6b85c3f3671a7860a9644405a2",
+          "original_sha256": "08bef182dc8f6812f36df4965d8a7ab7cb31bad30c222ef1459b958a6e74429f"
         },
         {
-          "id": "fan",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AFlameless+candle+1.webm&oldid=1185790822",
-          "decoded": 174,
-          "candidate_count": 11,
-          "screen_s": 0.7037152910000941,
-          "acquire_s": 7.823757777000083,
+          "id": "storm",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AButterfly+being+resilient+and+stoic+in+a+thunderstorm.webm&oldid=1250174751",
+          "decoded": 460,
+          "candidate_count": 29,
+          "screen_s": 6.742244466999978,
+          "acquire_s": 20.605351924000047,
           "license": "CC0-1.0",
-          "original_sha1": "24fcf8a37e9661346bfcc5d55a64d2e7a67f0dd2",
-          "original_sha256": "a1d02d0ffbcbe4973586d0a2a11efdef544ba0cd678b7640daa8eaaa6a284f3a"
-        },
-        {
-          "id": "turbine",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWind+turbines+in+operation.webm&oldid=460940501",
-          "decoded": 101,
-          "candidate_count": 6,
-          "screen_s": 0.48825722999993104,
-          "acquire_s": 8.023287193999977,
-          "license": "CC0-1.0",
-          "original_sha1": "eb381f13ae9a5b95151d07825f9aa1a4bade20f0",
-          "original_sha256": "26f051ac61f4ac73824cfc6d2736526a93c9357ff2c8e94fbd59e28eb3ef2ea4"
-        },
-        {
-          "id": "windfarm",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWind+farm+video.webm&oldid=946841330",
-          "decoded": 267,
-          "candidate_count": 17,
-          "screen_s": 5.333314725000037,
-          "acquire_s": 8.956964038000024,
-          "license": "CC0-1.0",
-          "original_sha1": "d01359396565ccba269cfedb4829509e724e41e9",
-          "original_sha256": "bd2e3536a077d4111c1272f75687ccc3ce8859277f06ea396379b32680d7c8a0"
-        },
-        {
-          "id": "gearshot",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AZeitlupenaufnahme+%28960+fps+nach+30+fps%2C+32-fach%29+des+Antriebszahnrads+%28Motorachse%29+eines+Uhrwerks+mit+modifizierter+Ansteuerung+der+Spule+%281-1-1-1+Tastverh%C3%A4ltnis%29.webm&oldid=1189545986",
-          "decoded": 337,
-          "candidate_count": 21,
-          "screen_s": 1.77943629899994,
-          "acquire_s": 9.191699889999995,
-          "license": "CC0-1.0",
-          "original_sha1": "a04aa21529352cd3dee2ecd3624571f82e4f02e8",
-          "original_sha256": "8b5b7d51e6018be20c531c91189946525a3d9ea624467ef1abe948d1dd3e3aef"
-        },
-        {
-          "id": "kite",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3A22+August+2026+%28Kite-flying%29.webm&oldid=1297315107",
-          "decoded": 347,
-          "candidate_count": 22,
-          "screen_s": 2.459654310000019,
-          "acquire_s": 9.324175582999942,
-          "license": "CC0-1.0",
-          "original_sha1": "3d3223a2bc3c814e6dfcf966bf50ed1fbdbb46b1",
-          "original_sha256": "74872c314ff196226683f24d426c2e80c31216df7cfdab7042a3e7d39fe7528c"
-        },
-        {
-          "id": "vapor",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3ABoiling+water+thrown+into+cold+air.webm&oldid=854510888",
-          "decoded": 267,
-          "candidate_count": 17,
-          "screen_s": 1.2175395790000039,
-          "acquire_s": 9.07262906699998,
-          "license": "CC0-1.0",
-          "original_sha1": "404841576b665cee60f84638a250391eee09f32a",
-          "original_sha256": "090cdf609917c5af12a146b2a8fc499607e43b9a7f40046d5b6ea03ee80f0375"
+          "original_sha1": "2e8d45f2fd15b8bef5e3b890153ae4b82ce39a93",
+          "original_sha256": "9f165c304d408fbf5390faeb6d17f1d0f917fcd705c579ac35249328a4ab5040"
         }
       ],
       "new_groups": [
         {
-          "id": "candle/0416",
+          "id": "boat/0032",
           "status": "admitted",
           "license": "CC0-1.0",
-          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWhite+candle+video.webm&oldid=1161734477",
-          "author": "Jahobr",
-          "source_sha256": "7b78a3e8ddd95f3a6ee8d7abda1da589d67234b17774eebe1f81c4b4ad504636",
-          "source_sha1": "17ea5fd7309ab50ecfdb1c4d80cb870585e66260",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ABoat+trip.webm&oldid=1167461379",
+          "author": "ErikaGuetti",
+          "source_sha256": "800c9a437602b1ae2a5a0c45cbe4ca2840f645eef0dae8ac8800d70500ad1c22",
+          "source_sha1": "d9cf146830496051d1ad84d07372f22a90d541ee",
           "files": {
-            "F0.png": "32a3ec95ce5549f054e9538765ef28fb840f8046c643b457ee82c136e208c9d5",
-            "F1.png": "7cbd02bb69e9046c99d7261352c72a35cda4321d8c3664cfcb7ea5fc701930e1",
-            "F2.png": "414b11b7dae64bb5e6b5b6f119dfd7543308f2ba752f40fa1e2ecceab9721326"
+            "F0.png": "2608ec3e1ef164298e464eeba95ded41bd6aeef8b7fe19b45528c7994339db33",
+            "F1.png": "7a0af038542333d0cf2d774db023492af4719c29cfd8e8d91c1671618a9a3f83",
+            "F2.png": "3512c1cda5eeda0b85f0c53e71b2216fe62f2e4e023a24506f058a362b5c86bf"
+          },
+          "frames_20fps": [
+            32,
+            36,
+            40
+          ],
+          "modifications": "crop, resize, fps resample, no audio"
+        },
+        {
+          "id": "boat/0112",
+          "status": "admitted",
+          "license": "CC0-1.0",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ABoat+trip.webm&oldid=1167461379",
+          "author": "ErikaGuetti",
+          "source_sha256": "800c9a437602b1ae2a5a0c45cbe4ca2840f645eef0dae8ac8800d70500ad1c22",
+          "source_sha1": "d9cf146830496051d1ad84d07372f22a90d541ee",
+          "files": {
+            "F0.png": "77fc39c18e188f94b1cbc242dc790bfc684ddce1439428ac040182bc95beb354",
+            "F1.png": "d9d000f385bbe8d15a496f27f7a7af7f55305d06ee835f62eb770248de567498",
+            "F2.png": "135f1238ebd10de9e7e7e08509069b12fa76c2d0abd92310b4955046f6f3f257"
+          },
+          "frames_20fps": [
+            112,
+            116,
+            120
+          ],
+          "modifications": "crop, resize, fps resample, no audio"
+        },
+        {
+          "id": "fountain/0368",
+          "status": "admitted",
+          "license": "CC0-1.0",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3APoint+Fountain.webm&oldid=1299723562",
+          "author": "Cbaile19",
+          "source_sha256": "1231918aae954c586e8b34f794582c2344f5d8d3210c49f1c07ae784fdbfface",
+          "source_sha1": "fc1f011f403252d173623e8c0153e33740f9ca04",
+          "files": {
+            "F0.png": "84ee719f78c54440ceaa3203e42edfc6de23ca1eab0829b561fd7f0ad9828b35",
+            "F1.png": "5b992c40c3744b6fbb09e514789e60ea7c227ccf07f8a6c26f0e2baff10b5b7c",
+            "F2.png": "9b595d170a54bd46fa9e413926998f0a0603df7e72bbc0f7ce8a9582f63bbd29"
+          },
+          "frames_20fps": [
+            368,
+            372,
+            376
+          ],
+          "modifications": "crop, resize, fps resample, no audio"
+        },
+        {
+          "id": "monarch/0208",
+          "status": "admitted",
+          "license": "CC0-1.0",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AMonarch+butterfly+1.webm&oldid=1220429606",
+          "author": "Truem",
+          "source_sha256": "30310d4e3633bfe68169d456078f995714e43f06127a0322b0931f7deecce60c",
+          "source_sha1": "4ce8a90d6b768af819b30725945af918ca07111c",
+          "files": {
+            "F0.png": "10aed24ab9fbf51fb4e8155f01f9c780b2ac3cfc5c705e6abd21c24341a6c365",
+            "F1.png": "a155d43383d4cc10dcc421afedbd8aa130378edd26ed3e212c84b26d04184062",
+            "F2.png": "d77bf683405284b54ab5cff30e6272bb513482bc9b08fddc3d01070e15ab7587"
+          },
+          "frames_20fps": [
+            208,
+            212,
+            216
+          ],
+          "modifications": "crop, resize, fps resample, no audio"
+        },
+        {
+          "id": "monarch/0320",
+          "status": "admitted",
+          "license": "CC0-1.0",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AMonarch+butterfly+1.webm&oldid=1220429606",
+          "author": "Truem",
+          "source_sha256": "30310d4e3633bfe68169d456078f995714e43f06127a0322b0931f7deecce60c",
+          "source_sha1": "4ce8a90d6b768af819b30725945af918ca07111c",
+          "files": {
+            "F0.png": "2f5520edec6e3b14bb90d6460e63a74de64b732744f5af0b85fb40f20923b51f",
+            "F1.png": "5e3eda61bae18617ba7976654ab395de902c32873c650a7cccf26f5a11c1c03b",
+            "F2.png": "0bd53c33dfaa83de8084c1448ffe99b8f64d2933c84bbfa94c69aaee83a3d4a3"
+          },
+          "frames_20fps": [
+            320,
+            324,
+            328
+          ],
+          "modifications": "crop, resize, fps resample, no audio"
+        },
+        {
+          "id": "snail/0416",
+          "status": "admitted",
+          "license": "CC0-1.0",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AA+video+of+a+snail+is+motion.webm&oldid=1032271939",
+          "author": "Akum20",
+          "source_sha256": "08bef182dc8f6812f36df4965d8a7ab7cb31bad30c222ef1459b958a6e74429f",
+          "source_sha1": "e2c0357280683a6b85c3f3671a7860a9644405a2",
+          "files": {
+            "F0.png": "f39cc92884a7199880feba1ba0fb2363579b97d3bfeea0b74c28a7e14dfadaf7",
+            "F1.png": "0644ef0c21cae56eb2060591d6e5e759e148b852dfb77af7653e763b25a4404c",
+            "F2.png": "1abd95adf4dbd4bdd51f89650a9dcccff01cd3dfc184af82db05d479b5bb62a6"
           },
           "frames_20fps": [
             416,
@@ -375,57 +426,17 @@
           "modifications": "crop, resize, fps resample, no audio"
         },
         {
-          "id": "chipper/0000",
+          "id": "storm/0080",
           "status": "admitted",
           "license": "CC0-1.0",
-          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWoodchipper.webm&oldid=799824862",
-          "author": "Wikideas1",
-          "source_sha256": "3c9426ad36a418c60f07bebe71ee45f76ad7a42c0d3ef0a53a232759e67c7e8a",
-          "source_sha1": "d6d96d53ca41e321b9b8dabe18e86ed18b746ca2",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AButterfly+being+resilient+and+stoic+in+a+thunderstorm.webm&oldid=1250174751",
+          "author": "Yourusernamewillbepublic2",
+          "source_sha256": "9f165c304d408fbf5390faeb6d17f1d0f917fcd705c579ac35249328a4ab5040",
+          "source_sha1": "2e8d45f2fd15b8bef5e3b890153ae4b82ce39a93",
           "files": {
-            "F0.png": "995ad1df54d0e69e181d1b7429813ea7f1a6193514ce77271f41015567aad8c8",
-            "F1.png": "43bcfe79e5b15bb4c6cdee4c5e781e7aab06abb24645bd8fa37da41f4e9fd338",
-            "F2.png": "0893b5c393debc836aec434335b574b1453a9634ef2e8d5554ed59f845e972ce"
-          },
-          "frames_20fps": [
-            0,
-            4,
-            8
-          ],
-          "modifications": "crop, resize, fps resample, no audio"
-        },
-        {
-          "id": "chipper/0288",
-          "status": "admitted",
-          "license": "CC0-1.0",
-          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWoodchipper.webm&oldid=799824862",
-          "author": "Wikideas1",
-          "source_sha256": "3c9426ad36a418c60f07bebe71ee45f76ad7a42c0d3ef0a53a232759e67c7e8a",
-          "source_sha1": "d6d96d53ca41e321b9b8dabe18e86ed18b746ca2",
-          "files": {
-            "F0.png": "c6b961eab29b7d379e7db1fad9ae6c8e7196833012a5cc87db1c8472c0703a5f",
-            "F1.png": "73a5f283b8e5fca41cdc4bdb46ae6f53162d55caf1ba3ec57ce1d31e3f63b313",
-            "F2.png": "fcc9ca7ed003738508cdcfa99fd311585a32ecd9845987cce10e7be9912d0908"
-          },
-          "frames_20fps": [
-            288,
-            292,
-            296
-          ],
-          "modifications": "crop, resize, fps resample, no audio"
-        },
-        {
-          "id": "gearshot/0080",
-          "status": "admitted",
-          "license": "CC0-1.0",
-          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AZeitlupenaufnahme+%28960+fps+nach+30+fps%2C+32-fach%29+des+Antriebszahnrads+%28Motorachse%29+eines+Uhrwerks+mit+modifizierter+Ansteuerung+der+Spule+%281-1-1-1+Tastverh%C3%A4ltnis%29.webm&oldid=1189545986",
-          "author": "Bitschieber",
-          "source_sha256": "8b5b7d51e6018be20c531c91189946525a3d9ea624467ef1abe948d1dd3e3aef",
-          "source_sha1": "a04aa21529352cd3dee2ecd3624571f82e4f02e8",
-          "files": {
-            "F0.png": "775546de4ed45db28b63b1a745e60f54c63aa241c06a959ced34b372b3a6a4c3",
-            "F1.png": "0d5171a5bfff37e3a29c353e1e8a99905a3030ad7621bf4a63feb148c34ce8c6",
-            "F2.png": "e7f33f1b04c6ee87b4789958f02db41b86de08349c02163ac05f88d684b8328f"
+            "F0.png": "d9213afbd0f93d83f11e4e17d258c14847c0491f3027b0fe09936dfbca7135ee",
+            "F1.png": "e14a06bf4bca5cf2c9abe9929b043b0674d349d3b99b1ad3d436acf551b027b8",
+            "F2.png": "f8d7b214a3a17fd6c70381d2b8593bd0d85c425d1363210a92d747d193bd99a1"
           },
           "frames_20fps": [
             80,
@@ -435,59 +446,131 @@
           "modifications": "crop, resize, fps resample, no audio"
         },
         {
-          "id": "kite/0080",
+          "id": "storm/0224",
           "status": "admitted",
           "license": "CC0-1.0",
-          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3A22+August+2026+%28Kite-flying%29.webm&oldid=1297315107",
-          "author": "NoPhysicist",
-          "source_sha256": "74872c314ff196226683f24d426c2e80c31216df7cfdab7042a3e7d39fe7528c",
-          "source_sha1": "3d3223a2bc3c814e6dfcf966bf50ed1fbdbb46b1",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AButterfly+being+resilient+and+stoic+in+a+thunderstorm.webm&oldid=1250174751",
+          "author": "Yourusernamewillbepublic2",
+          "source_sha256": "9f165c304d408fbf5390faeb6d17f1d0f917fcd705c579ac35249328a4ab5040",
+          "source_sha1": "2e8d45f2fd15b8bef5e3b890153ae4b82ce39a93",
           "files": {
-            "F0.png": "8f170933a4bf828b8dd4e01bab8780ece6cda30ee55a5c59ef632510944b86a3",
-            "F1.png": "0c5e60ddaf24eb1989ea70c941c967f36f3f9b9701222885544087f84c92c336",
-            "F2.png": "b889a083d4fe93e533e4a48195c9b744c51cb4f913bab2c01b767ecff3d60c93"
+            "F0.png": "919a2693666904366a4f46eeec3c1566def33bb2ad14589fc33753585a44c259",
+            "F1.png": "26e38ef14c2bc1515baab1a727e3c951d7b80eeadb08c2d5f89b5e12b9c4db74",
+            "F2.png": "f288a8a7dfc7e4b8918650bd21e1ea7d2edd58f6b3ac6bbea2017885e09634ad"
           },
           "frames_20fps": [
-            80,
-            84,
-            88
+            224,
+            228,
+            232
           ],
           "modifications": "crop, resize, fps resample, no audio"
         }
       ],
-      "formal_distillation_new": 0
+      "new_formal_teacher_groups": 0
     },
     "training_current_period": {
-      "step": 31,
-      "weights_file": "LeonFrame_V01_CPU_Step31_Weights.pt",
-      "weights_sha256": "a7b035a03c957e92a696684336cf2e87af7235c86bd523e542febd4ceef0b4ea",
-      "optimizer_rng_cursor_file": "LeonFrame_V01_CPU_Step31_Resume_State.pt",
-      "optimizer_resume_sha256": "4fdd1c1894d458939cbce0adb49c5ea8723098838163a14b1de87caa31488c1e",
-      "dataset_sha256": "4d4bdd78093aea3e61401c433a9a8cb6d2e99bf04f7314d8ecc312a144672db5",
-      "actual_new_steps": 5,
-      "supervised_groups_total": 23,
-      "supervised_sources_total": 14,
-      "active_s": 37.022050259000025,
-      "mean_step_s": 7.404410051800005,
-      "wall_s": 44.31597512799999,
+      "step": 39,
+      "weights_file": "LeonFrame_V01_CPU_Step39_Weights.pt",
+      "weights_sha256": "b60417920b3498b97582f105639e363beb7d0b17558db8d35735658ebce09d28",
+      "optimizer_rng_cursor_file": "LeonFrame_V01_CPU_Step39_Resume_State.pt",
+      "optimizer_resume_sha256": "697beb283077ad1722949e9867bddecd5cab5d9688c0dd6e3a766b8e40f1525f",
+      "dataset_sha256": "86afca3e7e010564f0ef3096adcbbd465190b67fbb886b05249e553f34d54b32",
+      "actual_new_steps": 8,
+      "supervised_groups_total": 31,
+      "supervised_sources_total": 19,
+      "active_s": 75.22320350199993,
+      "mean_step_s": 9.402900437749992,
+      "wall_s": 84.24852661099999,
       "visible_cpus": 9,
       "threads": 4,
-      "peak_rss_mib": 1993.79296875,
+      "peak_rss_mib": 1966.7734375,
       "reloaded_identical": true
     },
     "paired_heldout_metrics": {
-      "step26": [
-        24.40947347602899,
-        0.6524652500947317
-      ],
-      "after": [
+      "step31": [
         24.55575530567965,
         0.6558766802151997
+      ],
+      "after": [
+        24.127056487324587,
+        0.646497784058253
       ],
       "farneback": [
         28.527316767167523,
         0.7524156828721364
       ]
+    },
+    "per_scene_same_holdout": {
+      "insect": {
+        "step31": [
+          19.19226231304822,
+          0.5187777380148569
+        ],
+        "after": [
+          19.19263376812378,
+          0.513993501663208
+        ],
+        "farneback": [
+          21.153395874461356,
+          0.6700762708981832
+        ]
+      },
+      "mobile": {
+        "step31": [
+          26.65357810058825,
+          0.8979202508926392
+        ],
+        "after": [
+          26.619115078385374,
+          0.8939168850580851
+        ],
+        "farneback": [
+          31.69702200486503,
+          0.954212506612142
+        ]
+      },
+      "pool": {
+        "step31": [
+          38.82663667147144,
+          0.9460004766782125
+        ],
+        "after": [
+          36.73594401820332,
+          0.919472893079122
+        ],
+        "farneback": [
+          46.44129396086913,
+          0.9379193584124247
+        ]
+      },
+      "sands": {
+        "step31": [
+          22.764905416280413,
+          0.5449754993120829
+        ],
+        "after": [
+          22.745503937917807,
+          0.5359397828578949
+        ],
+        "farneback": [
+          27.959251078432857,
+          0.7973559101422628
+        ]
+      },
+      "water": {
+        "step31": [
+          15.341394027009926,
+          0.3717094361782074
+        ],
+        "after": [
+          15.342085633992651,
+          0.3691658576329549
+        ],
+        "farneback": [
+          15.385620917209254,
+          0.40251436829566956
+        ]
+      }
     },
     "new_kd_steps": 0,
     "new_teacher_inferences": 0,

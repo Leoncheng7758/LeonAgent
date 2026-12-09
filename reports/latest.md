@@ -1,3 +1,11 @@
+# LeonFrame V0.1 | 2026-12-09T21:48:26+09:00
+- Verified CPU FP32 continuation of 57,434,816-parameter student from Step 31 to **Step 39**. 8 actual supervised AdamW updates, 75.22s active, 9.40s/update, peak process RSS 1967 MiB, four compute threads. Newly accepted windows trained exactly once. No KD or GPU updates.
+- Verified 5 independent CC0 videos, 125 cropped chronological triplets, 8 accepted from 5 sources. Counts: {'visual_rejected': 62, 'admitted': 8, 'low_motion': 6, 'cut_or_excess_motion': 12, 'near_duplicate': 37}. Automatic screen 38.67s (download and manual review excluded). Pool: 31 groups from 19 videos.
+- Fixed paired evaluation (5 sources, 15 clips, 256px): Step 31 24.5558 dB / 0.65588; Step 39 24.1271 dB / 0.64650; Farneback 28.5273 dB / 0.75242. Not production acceptance.
+- Private split checkpoint tested by reloading weight and optimizer and matching output. Weight SHA-256 `b60417920b3498b97582f105639e363beb7d0b17558db8d35735658ebce09d28`, optimizer/RNG/cursor `697beb283077ad1722949e9867bddecd5cab5d9688c0dd6e3a766b8e40f1525f`.
+- No confirmed Colab or Kaggle login update, so no duplicate request. New FILM teacher infer, commercial admission, and formal distillation steps all zero. No fees. Deadline unchanged.
+
+## Previous verified record
 # LeonFrame V0.1 | 2026-12-09T21:16:57+09:00
 - Free GPU: no sign-in confirmation since the last live Colab check; no repeat allocation attempt. Fresh quota unknown, GPU 0 seconds/updates and latency/speedup unmeasured. No new fee. Kaggle quota remains unverified.
 - Nine new verified CC0 originals, 168 windows; five admitted from four originals, total 23 groups / 14 train sources. Automatic screening 22.94s (sum of both runs; excludes download and human assessment). Quality decisions: {'low_motion': 81, 'admitted': 5, 'near_duplicate': 49, 'visual_rejected': 33}. Airborne cloud footage was quarantined, though file-level CC0 passed, because the same author contributes to the frozen set.

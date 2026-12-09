@@ -39,3 +39,7 @@ RIFE 4.25-lite 实际 CPU 可运行，最初严格加载报额外键，已按作
 ## 2026-12-09T21:16:57+09:00
 - No new sign-in response or actual free GPU; do not repeat. Any restored GPU continuation must load Step 31, not older Step 8/20/26.
 - Signed-off commercial FILM teacher targets remain 0. The student does not beat the optical-flow baseline on the fixed set, and training data diversity still needs growth.
+
+## 2026-12-09T21:48:26+09:00
+- Free GPU still requires a verified sign-in or positive device result; no repeated request. Use current CPU Step 39 split checkpoint rather than the earlier Notebook baseline if continuing on a verified free GPU.
+- No commercial FILM authorization advance. CPU supervision continues. Still below the optical-flow benchmark. Do not count code, repeated windows or commercial-gated cached targets toward production.
