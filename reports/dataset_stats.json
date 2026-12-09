@@ -213,7 +213,7 @@
     }
   ],
   "new_gear_real_supervision_groups": 1,
-  "latest_checked_jst": "2026-12-09T19:17:54+09:00",
+  "latest_checked_jst": "2026-12-09T19:20:09+09:00",
   "new_independent_originals_this_period": 1,
   "latest_train_source": {
     "author": "AdamLynnMcGill007",
@@ -290,5 +290,6 @@
   "continuation_real_supervision_groups": 3,
   "cumulative_admitted_real_supervised_groups": 5,
   "commercial_teacher_groups_new": 0,
-  "film_holdout_only_verified": 30
+  "film_holdout_only_verified": 100,
+  "film_holdout_visual_pass": 23
 }

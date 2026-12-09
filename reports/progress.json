@@ -1,5 +1,5 @@
 {
-  "jst": "2026-12-09T19:17:54+09:00",
+  "jst": "2026-12-09T19:20:09+09:00",
   "phase": "film_isolated_benchmark_and_real_cpu_resume",
   "stats": {
     "by_scene": {
@@ -77,16 +77,64 @@
     "weights_license": "Apache 2.0 (Kaggle instance 902, version 1049)",
     "device": "CPU",
     "holdout_only": true,
-    "wall_s": 61.02517784299994,
-    "verified": 30,
-    "target": 100,
-    "scenes": [
-      "insect",
-      "mobile"
-    ],
-    "mean_seconds": 1.8735062258000046,
-    "numeric": 10,
-    "screen": 9
+    "n": 100,
+    "wall_s": 189.16752796499986,
+    "psnr": 28.44966431617737,
+    "ssim": 0.732540825009346,
+    "mean_cpu_s": 1.7937111671100092,
+    "numeric": 37,
+    "screen": 24,
+    "by_scene": {
+      "insect": {
+        "n": 20,
+        "psnr": 18.123133182525635,
+        "ssim": 0.5305390387773514,
+        "numeric": 0,
+        "screen": 0
+      },
+      "mobile": {
+        "n": 22,
+        "psnr": 36.57841266285289,
+        "ssim": 0.9839505309408362,
+        "numeric": 22,
+        "screen": 21
+      },
+      "pool": {
+        "n": 18,
+        "psnr": 43.322725772857666,
+        "ssim": 0.9003315253390206,
+        "numeric": 12,
+        "screen": 0
+      },
+      "sands": {
+        "n": 20,
+        "psnr": 29.32936668395996,
+        "ssim": 0.7822931855916977,
+        "numeric": 3,
+        "screen": 3
+      },
+      "water": {
+        "n": 20,
+        "psnr": 15.569114589691162,
+        "ssim": 0.45722794383764265,
+        "numeric": 0,
+        "screen": 0
+      }
+    },
+    "visual_reviewed": 24,
+    "visual_pass": 23,
+    "by_source": {
+      "mobile": 20,
+      "sands": 3
+    },
+    "gate_reasons_nonexclusive": {
+      "both_numeric_failed": 52,
+      "psnr_only_failed": 2,
+      "roi_missing_or_failed": 12,
+      "motion_outside": 12,
+      "ssim_only_failed": 9
+    },
+    "complete": true
   },
   "student_fixed15": {
     "mean": {
