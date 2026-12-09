@@ -6767,5 +6767,794 @@
     },
     "private_checkpoint_new": null,
     "throughput_formal": null
+  },
+  "real_motion_0643_inventory_pending": {
+    "jst": "2026-12-10T06:45:31+09:00",
+    "acquisition": {
+      "verified": 3,
+      "intended": [
+        "canyoncloud",
+        "allsounds",
+        "wetlands",
+        "snowshore",
+        "launchboat",
+        "overcloud2",
+        "sunset",
+        "tokyoset",
+        "flakes",
+        "snowpine",
+        "snowopen",
+        "worm",
+        "squirrel",
+        "combjelly"
+      ],
+      "issues": [
+        {
+          "source": "canyoncloud",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "allsounds",
+          "error": "AssertionError",
+          "reason": "no verified own-work declaration"
+        },
+        {
+          "source": "wetlands",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "snowshore",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "overcloud2",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        },
+        {
+          "source": "sunset",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-3.0"
+        },
+        {
+          "source": "tokyoset",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        },
+        {
+          "source": "flakes",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "snowpine",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "snowopen",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "worm",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        }
+      ],
+      "rate_limit": null,
+      "api_batches": 2
+    },
+    "screened_candidate_count": 56,
+    "screen_disposition": {
+      "visual_rejected": 26,
+      "admitted": 9,
+      "near_duplicate": 1,
+      "low_motion": 20
+    },
+    "screen_wall_seconds": 9.914967215000019,
+    "recomputed_same_original_with_privacy_crop": false,
+    "redo_counted_as_additional_source_or_candidate": false,
+    "acquisition_to_review_elapsed_s": 116.46223616600037,
+    "new_supervised_pending": 9,
+    "new_supervised_sources_pending": 2,
+    "teacher_cpu_calls": 13,
+    "teacher_cpu_mean_s": 1.8643635705384616,
+    "teacher_qc_mean_s": 0.05893212430769031,
+    "teacher_numeric_pass": 5,
+    "teacher_visual_pass_pending": 3,
+    "teacher_overlapping_rejection_reasons": {
+      "ssim_below_0.90": 8,
+      "psnr_below_28": 3,
+      "motion_roi_psnr_below_21": 2
+    },
+    "pending_cumulative_records": 22,
+    "historical_trained_true_KD": 33,
+    "historical_supervised_groups": 103,
+    "historical_independent_sources": 42,
+    "historical_latest_step": 64,
+    "new_formal_teacher_admission": 0,
+    "new_GPU_student_steps": 0,
+    "new_CPU_student_steps": 0,
+    "new_loss": null,
+    "new_regression": null,
+    "historical_checkpoint_readable": false,
+    "additional_fees": 0,
+    "cross_batch_dedup_audit": {
+      "historical_unique_triplet_fingerprints": 46,
+      "exact_frame_hashes": 351,
+      "known_exact_replays_detected": 46,
+      "complete_historical_dataset_available": false,
+      "note": "Same-signature positive control; not a test of transformed-video recall.",
+      "snapshot_sha256": "3d7e2008a167e7cb302cec2437015f3468af6f33ba2f5fdb7703977198121a31"
+    },
+    "teacher_temporal_span_diagnostic": {
+      "sampling_by_span": {
+        "0.10": {
+          "psnr": 25.12374496459961,
+          "ssim": 0.6722420006990433,
+          "roi": 21.996082305908203,
+          "calls": 4,
+          "numeric_pass": 0
+        },
+        "0.20": {
+          "psnr": 32.258308198716904,
+          "ssim": 0.8726593520906236,
+          "roi": 28.575849321153427,
+          "calls": 9,
+          "numeric_pass": 5
+        }
+      },
+      "paired_failed_fullspan_shortspan_comparisons": [
+        {
+          "id": "launchboat/0000",
+          "psnr_delta_db": 1.540283203125,
+          "ssim_delta": 0.04845595359802246,
+          "motion_roi_delta_db": 0.2546234130859375
+        },
+        {
+          "id": "launchboat/0024",
+          "psnr_delta_db": -6.350072860717773,
+          "ssim_delta": -0.20247310400009155,
+          "motion_roi_delta_db": -8.336137771606445
+        },
+        {
+          "id": "launchboat/0060",
+          "psnr_delta_db": -4.426609039306641,
+          "ssim_delta": -0.14360195398330688,
+          "motion_roi_delta_db": -7.361299514770508
+        },
+        {
+          "id": "launchboat/0072",
+          "psnr_delta_db": -3.711231231689453,
+          "ssim_delta": -0.09253472089767456,
+          "motion_roi_delta_db": -6.2786102294921875
+        }
+      ],
+      "pair_mean_psnr_delta_db": -3.236907482147217,
+      "does_not_override_acceptance_thresholds": true
+    },
+    "source_manifest": [
+      {
+        "id": "launchboat",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ALaunching+boat+at+Swansea.webm&oldid=1125267877",
+        "author": "JaredMcKenzie",
+        "license": "CC0-1.0",
+        "original_sha1": "762d6457ecc09c3e7f6868f620818ed477041ea0",
+        "original_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "squirrel",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AFlyingSquirrel.webm&oldid=1255523683",
+        "author": "TheMonkeyEatsBananas",
+        "license": "CC0-1.0",
+        "original_sha1": "9baed75675caaff3e96c045b9d6985ddae211458",
+        "original_sha256": "2519fca7fe2a622b235672d96e882d559423cb686007d08c6ba1d02fee3f6404",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "combjelly",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AVIDEO+Warty+comb+jelly+Aquarium+of+the+Pacific+%28July+2023%29.webm&oldid=918868672",
+        "author": "Benoît Prieur",
+        "license": "CC0-1.0",
+        "original_sha1": "21b4fc5529b7dcc0e25dc10d2c101937fc22d237",
+        "original_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      }
+    ],
+    "supervision_candidates": [
+      {
+        "id": "combjelly/0036",
+        "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+        "files": {
+          "F0.png": "9ea315e3fccc3bf13c36f03aabb386e666d5b2f55c95b7ee5f703e72f079b0b2",
+          "F1.png": "5319c73876267d8e109a4318dcb08b158fdc22dc36702de2e0dba8f9fb15ad29",
+          "F2.png": "59986e0b148b8cb16a763a6922c5a3183150bd76bbeb5ff3b6afc5672b8bcd62"
+        },
+        "frames_time": [
+          36,
+          38,
+          40
+        ],
+        "dct63bits": {
+          "F0.png": "9cbb191e3a03c6e4",
+          "F1.png": "9cb3191e3a43cee0",
+          "F2.png": "9c31191e3e47cee0"
+        }
+      },
+      {
+        "id": "combjelly/0072",
+        "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+        "files": {
+          "F0.png": "320aacde88e06acb6bd9bfa0811c1c244e1fdd013accc647e25058321a4b0483",
+          "F1.png": "0bdb338369bbd13130d2553a17c53d569761d9a8fc8b92055fcb31b58209da82",
+          "F2.png": "6997e4e8f3649df6e8bfde43a8e07e6da11b22bb5d792038d4baddaed302c41c"
+        },
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "dct63bits": {
+          "F0.png": "983637f0e0479e4c",
+          "F1.png": "983637f2e0439e4c",
+          "F2.png": "983637f2e0631e0e"
+        }
+      },
+      {
+        "id": "combjelly/0120",
+        "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+        "files": {
+          "F0.png": "9adb07d75e2e63849e7fb855e9a4d17f72ee81bde3905f817dfb08293170b403",
+          "F1.png": "373ae41de9b8a1411e40217cdc1feac14817c24fc80227eba084246a48de37a4",
+          "F2.png": "c75096756373f5ae7c906453665243a8f315167ec63a3c08bdb006d7cd63a75f"
+        },
+        "frames_time": [
+          120,
+          122,
+          124
+        ],
+        "dct63bits": {
+          "F0.png": "b2667f84c0926c3e",
+          "F1.png": "b2667f84c0926c3e",
+          "F2.png": "b2667f84c0926c3e"
+        }
+      },
+      {
+        "id": "combjelly/0168",
+        "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+        "files": {
+          "F0.png": "e632d82e63d3ccad4e72d091975d9a4cdf16b01e1254caac9400a15dbc8f09a9",
+          "F1.png": "f527b769c9d15b6ad2ebb66fafa69f9778f73299099d3bfa328138c1f7dad564",
+          "F2.png": "f9791e86ed272a306d1772e9948f2b1beb47afa72f906827ca1c21d8b6f0e8a8"
+        },
+        "frames_time": [
+          168,
+          170,
+          172
+        ],
+        "dct63bits": {
+          "F0.png": "a23add843d3d6b02",
+          "F1.png": "a23add843d3d6b02",
+          "F2.png": "b23add843d3b4a82"
+        }
+      },
+      {
+        "id": "combjelly/0204",
+        "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+        "files": {
+          "F0.png": "8beb28b72726eb86854991b618f99abd03eb181244b45ac86d1dbd113e076cb3",
+          "F1.png": "ace71ac2ff34fc2217a677629d7e793bd04c8b38c7019d2683e27271cd0326c8",
+          "F2.png": "0547198c252cad621ef534a87e00ca3e6f390b1aff58804b8c6a58448e1a513a"
+        },
+        "frames_time": [
+          204,
+          206,
+          208
+        ],
+        "dct63bits": {
+          "F0.png": "b6788a2a75c6c8ac",
+          "F1.png": "b258c82a57c6cdac",
+          "F2.png": "b258c82a57c6cdac"
+        }
+      },
+      {
+        "id": "launchboat/0000",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "files": {
+          "F0.png": "4e7aaf3879bd025ac54068b92177ac58e28712f28bba6071db366ff50690e89d",
+          "F1.png": "40266f9563115066f1dc57678375cdfba4977b45904fd50773bc1a79ed4dc81f",
+          "F2.png": "a4b71e3683a2a70dc590dbd472485920a70f8953d5bde11f378392d920a71a56"
+        },
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "dct63bits": {
+          "F0.png": "f37b93cd660286c0",
+          "F1.png": "fb7993cd660286c0",
+          "F2.png": "fb7993cd660286c0"
+        }
+      },
+      {
+        "id": "launchboat/0024",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "files": {
+          "F0.png": "eb5aad05fa4f8a87dad583bfe17259f3745fa9108fe6530908f30a30aa39eca9",
+          "F1.png": "83ed08adb033691173c9057854751892f9cf331c99987bae405e7b8cea92b103",
+          "F2.png": "79cf46decc34ba4f26cbcbeb50ef6ea896787ac99fb1cc7a621da327b5745f7d"
+        },
+        "frames_time": [
+          24,
+          26,
+          28
+        ],
+        "dct63bits": {
+          "F0.png": "9d9ff90fc15c4050",
+          "F1.png": "9f87ff03516e4050",
+          "F2.png": "8f81ff017162725c"
+        }
+      },
+      {
+        "id": "launchboat/0060",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "files": {
+          "F0.png": "c2f8bf84fa0ab3d57204842a4088a0b2c7815eb266c9b7007f220412ec492d39",
+          "F1.png": "9684bf9d00a6c5d2d41adbd9bb9f4d1e44bc2c90f014e85b20344d6faf539188",
+          "F2.png": "d4661c963b74d535ff60b6c6c1ad0818b8b69b3226e932d83036529cad30dc2e"
+        },
+        "frames_time": [
+          60,
+          62,
+          64
+        ],
+        "dct63bits": {
+          "F0.png": "6363519991999e8e",
+          "F1.png": "7371719dd98d8206",
+          "F2.png": "39717bcdcfc58100"
+        }
+      },
+      {
+        "id": "launchboat/0072",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "files": {
+          "F0.png": "cd69efa7417c2acc084725ecdb2bce1526c9911c735b675262d251081883b70f",
+          "F1.png": "60b17e5226c12642c1c67b9251479896449fb7411074151198c36c39ab4b09bc",
+          "F2.png": "6cf72b2c4e6157dbe6a0fa644aa83b411d206d187f2ba2fc67c6b3ae02e0a8ea"
+        },
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "dct63bits": {
+          "F0.png": "070f61e1f0f9354c",
+          "F1.png": "030169fdfc59170e",
+          "F2.png": "01013ffefe4f1302"
+        }
+      }
+    ],
+    "teacher_candidates": [
+      {
+        "id": "combjelly/0036",
+        "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+        "prediction_sha256": "54f0130b7e85482b1d85741ea3ca3f85f3e0a826818e783bc4bee01033d887f9",
+        "frames_time": [
+          36,
+          38,
+          40
+        ],
+        "files": {
+          "F0.png": "9ea315e3fccc3bf13c36f03aabb386e666d5b2f55c95b7ee5f703e72f079b0b2",
+          "F1.png": "5319c73876267d8e109a4318dcb08b158fdc22dc36702de2e0dba8f9fb15ad29",
+          "F2.png": "59986e0b148b8cb16a763a6922c5a3183150bd76bbeb5ff3b6afc5672b8bcd62"
+        },
+        "psnr": 35.51082992553711,
+        "ssim": 0.9531645774841309,
+        "roi": 28.701765060424805,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 4.441500249000001,
+        "teacher_cache_key": "1c156cfbdf965c52dc97a5081b91deb41309d00fb9c1644a17c1310440050dd3",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Wide, spaced animals at the left edge and lower center; no obvious added lobes or ghost contours."
+        },
+        "dct63bits": {
+          "F0.png": "9cbb191e3a03c6e4",
+          "F1.png": "9cb3191e3a43cee0",
+          "F2.png": "9c31191e3e47cee0"
+        }
+      },
+      {
+        "id": "launchboat/0000",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "prediction_sha256": "16dbfdf73696b88a59c2330487216b6ce38a67532f5f5c496ea5cae8ee22a273",
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "files": {
+          "F0.png": "4e7aaf3879bd025ac54068b92177ac58e28712f28bba6071db366ff50690e89d",
+          "F1.png": "40266f9563115066f1dc57678375cdfba4977b45904fd50773bc1a79ed4dc81f",
+          "F2.png": "a4b71e3683a2a70dc590dbd472485920a70f8953d5bde11f378392d920a71a56"
+        },
+        "psnr": 28.3421630859375,
+        "ssim": 0.8459754586219788,
+        "roi": 26.36868667602539,
+        "reasons": [
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.8825651699999923,
+        "teacher_cache_key": "8a319ffdc30f2a26b4c84ed73f6447563f3493f024f8239a117902567dafa9cf",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "combjelly/0072",
+        "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+        "prediction_sha256": "05717d1e25c2fa8934c6b121016c5d19680022781435a77ce32abd3cc90ba3b7",
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "files": {
+          "F0.png": "320aacde88e06acb6bd9bfa0811c1c244e1fdd013accc647e25058321a4b0483",
+          "F1.png": "0bdb338369bbd13130d2553a17c53d569761d9a8fc8b92055fcb31b58209da82",
+          "F2.png": "6997e4e8f3649df6e8bfde43a8e07e6da11b22bb5d792038d4baddaed302c41c"
+        },
+        "psnr": 37.011802673339844,
+        "ssim": 0.9642994999885559,
+        "roi": 31.735042572021484,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.4893501319999984,
+        "teacher_cache_key": "0bc2ef7256037ff32acb15f3fae7d0a83bbb546b223586019a186808f312e1bd",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Background and drifting translucent group substantially overlap visual content of retained 0120; conservative redundancy rejection."
+        }
+      },
+      {
+        "id": "launchboat/0024",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "prediction_sha256": "b2b79c99418bdda3ccb579c054181db958eae4e5f1cda9c9b29ba89fada2d117",
+        "frames_time": [
+          24,
+          26,
+          28
+        ],
+        "files": {
+          "F0.png": "eb5aad05fa4f8a87dad583bfe17259f3745fa9108fe6530908f30a30aa39eca9",
+          "F1.png": "83ed08adb033691173c9057854751892f9cf331c99987bae405e7b8cea92b103",
+          "F2.png": "79cf46decc34ba4f26cbcbeb50ef6ea896787ac99fb1cc7a621da327b5745f7d"
+        },
+        "psnr": 28.199039459228516,
+        "ssim": 0.753600537776947,
+        "roi": 27.735349655151367,
+        "reasons": [
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.1491358899999966,
+        "teacher_cache_key": "07ca774d1d73044e2fa19d36ad30fb9b2fc597ec159e2be43b4e1ca8b60c2774",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "combjelly/0120",
+        "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+        "prediction_sha256": "7b87bf8e62fdb3c5cbaad3b9d21d7f98fd18b1ae5a76d588cc3a0b07770f50e9",
+        "frames_time": [
+          120,
+          122,
+          124
+        ],
+        "files": {
+          "F0.png": "9adb07d75e2e63849e7fb855e9a4d17f72ee81bde3905f817dfb08293170b403",
+          "F1.png": "373ae41de9b8a1411e40217cdc1feac14817c24fc80227eba084246a48de37a4",
+          "F2.png": "c75096756373f5ae7c906453665243a8f315167ec63a3c08bdb006d7cd63a75f"
+        },
+        "psnr": 36.086673736572266,
+        "ssim": 0.9589877724647522,
+        "roi": 28.840145111083984,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.1157389150000085,
+        "teacher_cache_key": "ab877b760aa124742f4f3e34aaefd028cb605d6accf7050282a3c9605661445b",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Three separately traceable contours preserve relative positions; no duplicate edges beyond genuine overlapping animals."
+        },
+        "dct63bits": {
+          "F0.png": "b2667f84c0926c3e",
+          "F1.png": "b2667f84c0926c3e",
+          "F2.png": "b2667f84c0926c3e"
+        }
+      },
+      {
+        "id": "launchboat/0060",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "prediction_sha256": "d1a5741299058f099834c897831286ba132cfc66906c7c355cbaca2613d8af12",
+        "frames_time": [
+          60,
+          62,
+          64
+        ],
+        "files": {
+          "F0.png": "c2f8bf84fa0ab3d57204842a4088a0b2c7815eb266c9b7007f220412ec492d39",
+          "F1.png": "9684bf9d00a6c5d2d41adbd9bb9f4d1e44bc2c90f014e85b20344d6faf539188",
+          "F2.png": "d4661c963b74d535ff60b6c6c1ad0818b8b69b3226e932d83036529cad30dc2e"
+        },
+        "psnr": 28.091163635253906,
+        "ssim": 0.7125575542449951,
+        "roi": 27.77000617980957,
+        "reasons": [
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.2478848359999972,
+        "teacher_cache_key": "28123748055beb10ac26e7d3bfd2389ce6d600f80726dcd247c5a9851f20138e",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "combjelly/0168",
+        "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+        "prediction_sha256": "9c37da124b9a28e5b57be607d096670be0ef22712b97815c8b2eaf749da3679d",
+        "frames_time": [
+          168,
+          170,
+          172
+        ],
+        "files": {
+          "F0.png": "e632d82e63d3ccad4e72d091975d9a4cdf16b01e1254caac9400a15dbc8f09a9",
+          "F1.png": "f527b769c9d15b6ad2ebb66fafa69f9778f73299099d3bfa328138c1f7dad564",
+          "F2.png": "f9791e86ed272a306d1772e9948f2b1beb47afa72f906827ca1c21d8b6f0e8a8"
+        },
+        "psnr": 32.998756408691406,
+        "ssim": 0.9388157725334167,
+        "roi": 28.24325180053711,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.1692526870000108,
+        "teacher_cache_key": "04ae331ee31fdbb5f108b45bcc89977afd786dd39bfde1ea74232bae0ba9e03a",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Similar cluster geometry to 0204 with the upper animal clipped; later clear view retained instead."
+        }
+      },
+      {
+        "id": "launchboat/0072",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "prediction_sha256": "e57dea8f6e2dd9079f6fd8e1ea4b43222690647a1dbe69185b5735e80c335ed7",
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "files": {
+          "F0.png": "cd69efa7417c2acc084725ecdb2bce1526c9911c735b675262d251081883b70f",
+          "F1.png": "60b17e5226c12642c1c67b9251479896449fb7411074151198c36c39ab4b09bc",
+          "F2.png": "6cf72b2c4e6157dbe6a0fa644aa83b411d206d187f2ba2fc67c6b3ae02e0a8ea"
+        },
+        "psnr": 28.810243606567383,
+        "ssim": 0.7669882774353027,
+        "roi": 27.831710815429688,
+        "reasons": [
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.2930371349999916,
+        "teacher_cache_key": "7c864b3d52e1ebb4c1bb63c8db306b5bf546207a7e4431fa78cae667f1e86bb4",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "combjelly/0204",
+        "source_sha256": "07f1db091c3d74544fe8108ee59c5ac3167ad7109289d33195d282475ece4305",
+        "prediction_sha256": "41a22ec1855742dcb946547760edc8b2448f3fa57a8ce095106f8241dc5b512b",
+        "frames_time": [
+          204,
+          206,
+          208
+        ],
+        "files": {
+          "F0.png": "8beb28b72726eb86854991b618f99abd03eb181244b45ac86d1dbd113e076cb3",
+          "F1.png": "ace71ac2ff34fc2217a677629d7e793bd04c8b38c7019d2683e27271cd0326c8",
+          "F2.png": "0547198c252cad621ef534a87e00ca3e6f390b1aff58804b8c6a58448e1a513a"
+        },
+        "psnr": 35.27410125732422,
+        "ssim": 0.9595447182655334,
+        "roi": 29.95668601989746,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.1861787150000112,
+        "teacher_cache_key": "159d97f6f9a5dcd369731d4081d51b24e99f67f7a7bb6f4d84d9012b3d4a4fae",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Upper-left elongated body and central ribbed silhouette remain distinct during overlap; no readable marks or people."
+        },
+        "dct63bits": {
+          "F0.png": "b6788a2a75c6c8ac",
+          "F1.png": "b258c82a57c6cdac",
+          "F2.png": "b258c82a57c6cdac"
+        }
+      },
+      {
+        "id": "launchboat/0000_half",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "prediction_sha256": "c0ce1849a4c5b45c52edf0c2074fcac5f5821610a3d8746178d66a8da8343ae8",
+        "frames_time": [
+          1,
+          2,
+          3
+        ],
+        "files": {
+          "F0.png": "960d92781834448dc7ceea9f7032e07997ca281b654227e8b4d30b16a52ce61d",
+          "F1.png": "40266f9563115066f1dc57678375cdfba4977b45904fd50773bc1a79ed4dc81f",
+          "F2.png": "68485b1381efa25481ea44d96c8ee91181aa6ac9059a3ba23024e12dfc227e64"
+        },
+        "psnr": 29.8824462890625,
+        "ssim": 0.8944314122200012,
+        "roi": 26.623310089111328,
+        "reasons": [
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 3.626559856,
+        "teacher_cache_key": "c913f052489bd2f4dd75e94fbcac2647ab3128857956c8ed82d358840acc3eb2",
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "launchboat/0024_half",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "prediction_sha256": "24d92d901cd7e5c2204f5e0458f62bb71ea532f03bf8718f6c1e23507f06f64f",
+        "frames_time": [
+          25,
+          26,
+          27
+        ],
+        "files": {
+          "F0.png": "08b0d719e28ade20c660ea9b2ed0aea20398ec7dcd05f95054524e2d0efccf21",
+          "F1.png": "83ed08adb033691173c9057854751892f9cf331c99987bae405e7b8cea92b103",
+          "F2.png": "23a7330fa223f400e114c544f945528fa2c9cfa470294e1c15da56fe3aa79f04"
+        },
+        "psnr": 21.848966598510742,
+        "ssim": 0.5511274337768555,
+        "roi": 19.399211883544922,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.9065259319999939,
+        "teacher_cache_key": "2856691e79a5a0dbbafd861cc5ad722486e71011bc8850d14da95c831ff99463",
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "launchboat/0060_half",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "prediction_sha256": "6718126cabc0888a5d5a6ee9a9b235a9c2999fb17202e4599ca631b17d741088",
+        "frames_time": [
+          61,
+          62,
+          63
+        ],
+        "files": {
+          "F0.png": "a5d3670958a4d40ef86ccd18b9c1ee89ced30f2b09c8c385b9359fa5cfecab62",
+          "F1.png": "9684bf9d00a6c5d2d41adbd9bb9f4d1e44bc2c90f014e85b20344d6faf539188",
+          "F2.png": "b49a2d67861142a6bb4acf1094885feb1a10a46c09924f70c3f970ba3d46a1cf"
+        },
+        "psnr": 23.664554595947266,
+        "ssim": 0.5689556002616882,
+        "roi": 20.408706665039062,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.8642286760000104,
+        "teacher_cache_key": "8d076f968de7ddc187ab1ef07adde77fb58e3cefded8e61c52c971087d4ead9b",
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "launchboat/0072_half",
+        "source_sha256": "679b6e576f2f4b38361ea0d44c7d1abc3cc4e8122faa1996a221139a1ffb3f50",
+        "prediction_sha256": "bc4a507a98da62a929bdb57d36fe9c5ca1c198f082fdf3bf75611e1ee16497da",
+        "frames_time": [
+          73,
+          74,
+          75
+        ],
+        "files": {
+          "F0.png": "7cf91449ebd3e0c5cfa2c36d16936f6cac53fcc027bb1f3e186775a36667b567",
+          "F1.png": "60b17e5226c12642c1c67b9251479896449fb7411074151198c36c39ab4b09bc",
+          "F2.png": "1b4d7cd2b04d4ca76c3ecd87b0224ff0ae356bbe9f7c02379d85513e94075eab"
+        },
+        "psnr": 25.09901237487793,
+        "ssim": 0.6744535565376282,
+        "roi": 21.5531005859375,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.864768223999988,
+        "teacher_cache_key": "061ca2740d90a743f06f05d4872387e1e87b2cf750053ac252aa83c669311233",
+        "span_s": 0.1,
+        "visual_review": null
+      }
+    ],
+    "source_visual_disposition": [
+      {
+        "id": "combjelly",
+        "advanced_to_teacher_candidate": true,
+        "screen_reject_reason": "Repeated near-identical clusters and/or overlapping, ambiguous silhouettes rather than distinct motion."
+      },
+      {
+        "id": "launchboat",
+        "advanced_to_teacher_candidate": true,
+        "screen_reject_reason": "Redundant neighboring pan or later views show a car, small figures, or signage that is out of scope."
+      },
+      {
+        "id": "squirrel",
+        "advanced_to_teacher_candidate": false,
+        "screen_reject_reason": null
+      }
+    ],
+    "reproduction_schema": {
+      "schema": "leonvideo.film.cpu.cache.v2.batch",
+      "teacher_archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+      "model_files_sha256": {
+        "keras_metadata.pb": "0291f451e35e62a042fa49a1341af1dc8a94632188a24a16b71a9516e9fc6853",
+        "variables/variables.index": "d19bb117eb9abe6121b5711649bb7d5d1c4fe1912b9deabbdafa2be3f5a273e5",
+        "saved_model.pb": "4df311e80e9a7282b362a7e93bef22a1ce4f84e7cdeda01f246894545eaaf985",
+        "variables/variables.data-00000-of-00001": "8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9"
+      },
+      "batch_script_sha256": "838ad3009388bb06ef6c24a0e0bf55f6ee4058e006f0a08509e456ccbf726021",
+      "hardware_signature": "5b1b67277c2323dde225c9b385b3241f969b74249ff152a92a5070133df80065",
+      "onednn": 1,
+      "deterministic_ops": true,
+      "interop": 1,
+      "intraop": 3,
+      "python": "3.12.16",
+      "png_compress": 6,
+      "zlib": "1.3.2",
+      "versions": {
+        "tensorflow-cpu": "2.19.1",
+        "keras": "3.16.0",
+        "numpy": "2.1.3",
+        "scipy": "1.17.0",
+        "Pillow": "13.0.0"
+      }
+    },
+    "teacher_calls_by_source": {
+      "combjelly": 5,
+      "launchboat": 8
+    },
+    "private_checkpoint_new": null,
+    "throughput_formal": null
   }
 }
