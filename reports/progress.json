@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-10T05:48:00+09:00",
-  "phase": "Pending cache verification; Step 64 inaccessible",
+  "jst": "2026-12-10T06:16:50+09:00",
+  "phase": "Audited data candidates; student checkpoint inaccessible",
   "stats": {
     "by_scene": {
       "insect": {
@@ -2662,7 +2662,7 @@
           "same_budget_control": "paired",
           "previous_kd_psnr": 19.19500861345579,
           "farneback_psnr": 21.153395874461356,
-          "delta_db": -0.00006179857284749346
+          "delta_db": -6.179857284749346e-05
         },
         "mobile": {
           "n": 3,
@@ -3653,8 +3653,8 @@
       "prediction_hash_matches": 0,
       "mean_inference_s": 1.445687939933335,
       "max_score_absolute_delta": {
-        "psnr": 0.00002288818359375,
-        "ssim": 4.76837158203125e-7,
+        "psnr": 2.288818359375e-05,
+        "ssim": 4.76837158203125e-07,
         "roi": 0.000141143798828125
       },
       "model_archive_hash_verified": true,
@@ -3709,5 +3709,172 @@
     "historical_admitted_supervised_origins": 42,
     "additional_cost": 0,
     "official_throughput": null
+  },
+  "real_motion_0613_inventory_pending": {
+    "jst": "2026-12-10T06:16:50+09:00",
+    "acquisition": {
+      "verified": 3,
+      "intended": [
+        "ladybird",
+        "ledge",
+        "overcloud",
+        "fern",
+        "grassdew",
+        "lavender",
+        "mirabilis"
+      ],
+      "issues": [
+        {
+          "source": "ledge",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "overcloud",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "grassdew",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "mirabilis",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        }
+      ],
+      "rate_limit": null
+    },
+    "screened_candidate_count": 88,
+    "screen_disposition": {
+      "admitted": 11,
+      "low_motion": 26,
+      "visual_rejected": 28,
+      "near_duplicate": 22,
+      "cut_or_excess_motion": 1
+    },
+    "screen_wall_seconds": 12.691383645999963,
+    "recomputed_same_original_with_privacy_crop": false,
+    "redo_counted_as_additional_source_or_candidate": false,
+    "acquisition_to_review_elapsed_s": 140.59452605247498,
+    "new_supervised_pending": 11,
+    "new_supervised_sources_pending": 3,
+    "teacher_cpu_calls": 16,
+    "teacher_cpu_mean_s": 1.8232398311249938,
+    "teacher_qc_mean_s": 0.05441659068749516,
+    "teacher_numeric_pass": 6,
+    "teacher_visual_pass_pending": 4,
+    "teacher_overlapping_rejection_reasons": {
+      "psnr_below_28": 9,
+      "motion_roi_psnr_below_21": 8,
+      "ssim_below_0.90": 3
+    },
+    "pending_cumulative_records": 19,
+    "historical_trained_true_KD": 33,
+    "historical_supervised_groups": 103,
+    "historical_independent_sources": 42,
+    "historical_latest_step": 64,
+    "new_formal_teacher_admission": 0,
+    "new_GPU_student_steps": 0,
+    "new_CPU_student_steps": 0,
+    "new_loss": null,
+    "new_regression": null,
+    "historical_checkpoint_readable": false,
+    "additional_fees": 0,
+    "cross_batch_dedup_audit": {
+      "historical_unique_triplet_fingerprints": 34,
+      "exact_frame_hashes": 308,
+      "known_exact_replays_detected": 34,
+      "complete_historical_dataset_available": false,
+      "note": "Same-signature positive control; not a test of transformed-video recall.",
+      "snapshot_sha256": "e5f3b2f159e5eb50842c2e20a0e720e23605d4d6698528c9e2aa223984e4c1cb"
+    },
+    "teacher_temporal_span_diagnostic": {
+      "sampling_by_span": {
+        "0.10": {
+          "psnr": 27.347350311279296,
+          "ssim": 0.9551516652107239,
+          "roi": 19.723036193847655,
+          "calls": 5,
+          "numeric_pass": 1
+        },
+        "0.20": {
+          "psnr": 30.046046343716707,
+          "ssim": 0.9334076209501787,
+          "roi": 21.47546317360618,
+          "calls": 11,
+          "numeric_pass": 5
+        }
+      },
+      "paired_failed_fullspan_shortspan_comparisons": [
+        {
+          "id": "ladybird/0048",
+          "psnr_delta_db": 4.713123321533203,
+          "ssim_delta": 0.01400679349899292,
+          "motion_roi_delta_db": 3.0395755767822266
+        },
+        {
+          "id": "lavender/0084",
+          "psnr_delta_db": 3.750082015991211,
+          "ssim_delta": 0.07499438524246216,
+          "motion_roi_delta_db": 4.323888778686523
+        },
+        {
+          "id": "lavender/0120",
+          "psnr_delta_db": -1.2267951965332031,
+          "ssim_delta": 0.006356000900268555,
+          "motion_roi_delta_db": -2.4198150634765625
+        },
+        {
+          "id": "lavender/0204",
+          "psnr_delta_db": 4.327341079711914,
+          "ssim_delta": 0.0662761926651001,
+          "motion_roi_delta_db": 2.896108627319336
+        },
+        {
+          "id": "lavender/0324",
+          "psnr_delta_db": 4.047828674316406,
+          "ssim_delta": 0.08857381343841553,
+          "motion_roi_delta_db": 2.1162567138671875
+        }
+      ],
+      "pair_mean_psnr_delta_db": 3.1223159790039063,
+      "does_not_override_acceptance_thresholds": true
+    },
+    "reproduction_schema": {
+      "schema": "leonvideo.film.cpu.cache.v2.batch",
+      "teacher_archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+      "model_files_sha256": {
+        "keras_metadata.pb": "0291f451e35e62a042fa49a1341af1dc8a94632188a24a16b71a9516e9fc6853",
+        "variables/variables.index": "d19bb117eb9abe6121b5711649bb7d5d1c4fe1912b9deabbdafa2be3f5a273e5",
+        "saved_model.pb": "4df311e80e9a7282b362a7e93bef22a1ce4f84e7cdeda01f246894545eaaf985",
+        "variables/variables.data-00000-of-00001": "8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9"
+      },
+      "batch_script_sha256": "838ad3009388bb06ef6c24a0e0bf55f6ee4058e006f0a08509e456ccbf726021",
+      "hardware_signature": "5b1b67277c2323dde225c9b385b3241f969b74249ff152a92a5070133df80065",
+      "onednn": 1,
+      "deterministic_ops": true,
+      "interop": 1,
+      "intraop": 3,
+      "python": "3.12.16",
+      "png_compress": 6,
+      "zlib": "1.3.2",
+      "versions": {
+        "tensorflow-cpu": "2.19.1",
+        "keras": "3.16.0",
+        "numpy": "2.1.3",
+        "scipy": "1.17.0",
+        "Pillow": "13.0.0"
+      }
+    },
+    "teacher_calls_by_source": {
+      "fern": 1,
+      "ladybird": 7,
+      "lavender": 8
+    },
+    "private_checkpoint_new": null,
+    "throughput_formal": null
   }
 }

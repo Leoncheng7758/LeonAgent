@@ -5830,8 +5830,8 @@
       "prediction_hash_matches": 0,
       "mean_inference_s": 1.445687939933335,
       "max_score_absolute_delta": {
-        "psnr": 0.00002288818359375,
-        "ssim": 4.76837158203125e-7,
+        "psnr": 2.288818359375e-05,
+        "ssim": 4.76837158203125e-07,
         "roi": 0.000141143798828125
       },
       "model_archive_hash_verified": true,
@@ -5886,5 +5886,886 @@
     "historical_admitted_supervised_origins": 42,
     "additional_cost": 0,
     "official_throughput": null
+  },
+  "real_motion_0613_inventory_pending": {
+    "jst": "2026-12-10T06:16:50+09:00",
+    "acquisition": {
+      "verified": 3,
+      "intended": [
+        "ladybird",
+        "ledge",
+        "overcloud",
+        "fern",
+        "grassdew",
+        "lavender",
+        "mirabilis"
+      ],
+      "issues": [
+        {
+          "source": "ledge",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "overcloud",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "grassdew",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "mirabilis",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        }
+      ],
+      "rate_limit": null
+    },
+    "screened_candidate_count": 88,
+    "screen_disposition": {
+      "admitted": 11,
+      "low_motion": 26,
+      "visual_rejected": 28,
+      "near_duplicate": 22,
+      "cut_or_excess_motion": 1
+    },
+    "screen_wall_seconds": 12.691383645999963,
+    "recomputed_same_original_with_privacy_crop": false,
+    "redo_counted_as_additional_source_or_candidate": false,
+    "acquisition_to_review_elapsed_s": 140.59452605247498,
+    "new_supervised_pending": 11,
+    "new_supervised_sources_pending": 3,
+    "teacher_cpu_calls": 16,
+    "teacher_cpu_mean_s": 1.8232398311249938,
+    "teacher_qc_mean_s": 0.05441659068749516,
+    "teacher_numeric_pass": 6,
+    "teacher_visual_pass_pending": 4,
+    "teacher_overlapping_rejection_reasons": {
+      "psnr_below_28": 9,
+      "motion_roi_psnr_below_21": 8,
+      "ssim_below_0.90": 3
+    },
+    "pending_cumulative_records": 19,
+    "historical_trained_true_KD": 33,
+    "historical_supervised_groups": 103,
+    "historical_independent_sources": 42,
+    "historical_latest_step": 64,
+    "new_formal_teacher_admission": 0,
+    "new_GPU_student_steps": 0,
+    "new_CPU_student_steps": 0,
+    "new_loss": null,
+    "new_regression": null,
+    "historical_checkpoint_readable": false,
+    "additional_fees": 0,
+    "cross_batch_dedup_audit": {
+      "historical_unique_triplet_fingerprints": 34,
+      "exact_frame_hashes": 308,
+      "known_exact_replays_detected": 34,
+      "complete_historical_dataset_available": false,
+      "note": "Same-signature positive control; not a test of transformed-video recall.",
+      "snapshot_sha256": "e5f3b2f159e5eb50842c2e20a0e720e23605d4d6698528c9e2aa223984e4c1cb"
+    },
+    "teacher_temporal_span_diagnostic": {
+      "sampling_by_span": {
+        "0.10": {
+          "psnr": 27.347350311279296,
+          "ssim": 0.9551516652107239,
+          "roi": 19.723036193847655,
+          "calls": 5,
+          "numeric_pass": 1
+        },
+        "0.20": {
+          "psnr": 30.046046343716707,
+          "ssim": 0.9334076209501787,
+          "roi": 21.47546317360618,
+          "calls": 11,
+          "numeric_pass": 5
+        }
+      },
+      "paired_failed_fullspan_shortspan_comparisons": [
+        {
+          "id": "ladybird/0048",
+          "psnr_delta_db": 4.713123321533203,
+          "ssim_delta": 0.01400679349899292,
+          "motion_roi_delta_db": 3.0395755767822266
+        },
+        {
+          "id": "lavender/0084",
+          "psnr_delta_db": 3.750082015991211,
+          "ssim_delta": 0.07499438524246216,
+          "motion_roi_delta_db": 4.323888778686523
+        },
+        {
+          "id": "lavender/0120",
+          "psnr_delta_db": -1.2267951965332031,
+          "ssim_delta": 0.006356000900268555,
+          "motion_roi_delta_db": -2.4198150634765625
+        },
+        {
+          "id": "lavender/0204",
+          "psnr_delta_db": 4.327341079711914,
+          "ssim_delta": 0.0662761926651001,
+          "motion_roi_delta_db": 2.896108627319336
+        },
+        {
+          "id": "lavender/0324",
+          "psnr_delta_db": 4.047828674316406,
+          "ssim_delta": 0.08857381343841553,
+          "motion_roi_delta_db": 2.1162567138671875
+        }
+      ],
+      "pair_mean_psnr_delta_db": 3.1223159790039063,
+      "does_not_override_acceptance_thresholds": true
+    },
+    "source_manifest": [
+      {
+        "id": "ladybird",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ALadybird+in+a+container.webm&oldid=1302321800",
+        "author": "Andy Li",
+        "license": "CC0-1.0",
+        "original_sha1": "d3d831d907e7ec57f047d998ca3e18834feb143f",
+        "original_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "fern",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3APleopeltis+polypodioides+water+absorption+timelapse.webm&oldid=924313083",
+        "author": "Sofie Gold",
+        "license": "CC0-1.0",
+        "original_sha1": "a2c460fc47c28385f9c4ff05dee70664e7e7c12b",
+        "original_sha256": "1f4747178edb3eb6d89ded6b48f7220d4adb0237d9242b06bb78782340c753bc",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "lavender",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ALavender+-+17156.webm&oldid=1158900825",
+        "author": "Tetzemann",
+        "license": "CC0-1.0",
+        "original_sha1": "05c15fe58608a19394428f8a566832772c065f7a",
+        "original_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      }
+    ],
+    "supervision_candidates": [
+      {
+        "id": "fern/0000",
+        "source_sha256": "1f4747178edb3eb6d89ded6b48f7220d4adb0237d9242b06bb78782340c753bc",
+        "files": {
+          "F0.png": "9af5563a194162a570c40180690187e26120e250502ed694f51c39be0e40ee75",
+          "F1.png": "afaf552cdb870771f751d7c069b840d06b82da466f97797cced255c125c37d27",
+          "F2.png": "e7a6e503cde892dfcbcea1e49dd7e9ddb4b69c8e6c81f6f50cc6f429b0323c46"
+        },
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "dct63bits": {
+          "F0.png": "916d3122df14c2f6",
+          "F1.png": "817d312add14cad6",
+          "F2.png": "817d312add14cad6"
+        }
+      },
+      {
+        "id": "ladybird/0048",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "files": {
+          "F0.png": "6abb95b82797ac28323b11dda2a1fbcb0dcc19a4a294a1721bcd299aeb9d8152",
+          "F1.png": "d31d64dce297f5fd616a808642505bf69c49fa58796a7ed7aafeebd166e833a7",
+          "F2.png": "f107b7b0fd1ca34db16bfb72ff8e12a366d150477339d52f675b441e1adf68e3"
+        },
+        "frames_time": [
+          48,
+          50,
+          52
+        ],
+        "dct63bits": {
+          "F0.png": "09ccaf88eaaf00fc",
+          "F1.png": "09ccb788eaaf80dc",
+          "F2.png": "09ccb788eaaf00fc"
+        }
+      },
+      {
+        "id": "ladybird/0060",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "files": {
+          "F0.png": "deb73f12a3172407d9218a73c030ac466387d2e870ecd774c7d671c435243e0f",
+          "F1.png": "a1e0f23359f4c64aab1ccb83527c2798183949c515a0918a23954289a3515a14",
+          "F2.png": "5a77140f1f69ec879ee306d7d2cd44068b6c22014712d08aa0c38ac42797839a"
+        },
+        "frames_time": [
+          60,
+          62,
+          64
+        ],
+        "dct63bits": {
+          "F0.png": "03ccbd80eeaf00f6",
+          "F1.png": "01c8bd88eebf00f6",
+          "F2.png": "01c8bd88eebf00f6"
+        }
+      },
+      {
+        "id": "ladybird/0144",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "files": {
+          "F0.png": "34eaad706591cbe8776fdedaf595221c58e86d00dec4720edcaa80714fe4ea07",
+          "F1.png": "bd1aa48252ac9516668f22dccc5654d8f4ea7ac1d35731761285dd7fa5753e47",
+          "F2.png": "6f728f70023637955bfff986e943f8a0f3e759e88de0d47eeef801caea09d316"
+        },
+        "frames_time": [
+          144,
+          146,
+          148
+        ],
+        "dct63bits": {
+          "F0.png": "0188bd8aee9dc0f6",
+          "F1.png": "01ccbd88fa9dc0d6",
+          "F2.png": "01ccbd88ea9fc0d6"
+        }
+      },
+      {
+        "id": "ladybird/0192",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "files": {
+          "F0.png": "ab28421c0ca3eb827933b904e8ecd312998d7962867af0a834c06334c9f2b7eb",
+          "F1.png": "ef4aa10520870e7c3b3c0fb5e0c7af123acc6ba8d5d5b3efdf616be6601a7524",
+          "F2.png": "39d64d3d23c077cb7adbbde44d4d5567c9a85b75d51e0cce0c97fb76ec0dac07"
+        },
+        "frames_time": [
+          192,
+          194,
+          196
+        ],
+        "dct63bits": {
+          "F0.png": "0188ad8afe3dd0bc",
+          "F1.png": "0188ad8afa3fd0bc",
+          "F2.png": "0188ad8afa3fd09e"
+        }
+      },
+      {
+        "id": "ladybird/0252",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "files": {
+          "F0.png": "2449260f363ce8e0ca1e11fe7c8f9169bf0018311e34c7fe0586f988fe9c39a9",
+          "F1.png": "db8515bce129ca6dad5a71363d653602a46a8ee633e3b7bf3a6dc4c94541a527",
+          "F2.png": "bb9acf9efe11c80d73210729fec52437b4cced3eca3fce5ababbbab7a69dfd5f"
+        },
+        "frames_time": [
+          252,
+          254,
+          256
+        ],
+        "dct63bits": {
+          "F0.png": "0188bd88fea7d09e",
+          "F1.png": "0188bd88fea7d09e",
+          "F2.png": "8b8abd80fe83509e"
+        }
+      },
+      {
+        "id": "ladybird/0276",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "files": {
+          "F0.png": "e8376cfb72c8045424052f90370622e66dea44b35112fdb2f8e6bc91f629e37d",
+          "F1.png": "c67589051e1e78b20a0fc6559904e854dc409f94d7f16342bc154f41d8712a11",
+          "F2.png": "9c02634d8ac3633bdc419c77c25d5eee7e181ddeda7514d2035c984cb4616b10"
+        },
+        "frames_time": [
+          276,
+          278,
+          280
+        ],
+        "dct63bits": {
+          "F0.png": "8baabd807f15501e",
+          "F1.png": "8baab5847f15501e",
+          "F2.png": "8bea95847f15501e"
+        }
+      },
+      {
+        "id": "lavender/0084",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "files": {
+          "F0.png": "9993f22880528eddb16d7aa5dee507a480a6800ece44b9e21112cb60d3f346bc",
+          "F1.png": "c4a6402fffbea0331d3ab89fe9357b6d8f27c8aefe6595bf022f578e29521d7a",
+          "F2.png": "431f66ed63d87c0b05b730a4d0973cafccd889a41daf3eb3b6a89d05f8337540"
+        },
+        "frames_time": [
+          84,
+          86,
+          88
+        ],
+        "dct63bits": {
+          "F0.png": "e4a7b031d6b94e82",
+          "F1.png": "e4a79031e6b94ea2",
+          "F2.png": "f0a3e43193b94ec2"
+        }
+      },
+      {
+        "id": "lavender/0120",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "files": {
+          "F0.png": "6cfd6461de034664db0cf6eb8786727e8c44a74827638d347b094b75dbcfb3bd",
+          "F1.png": "921357bd45176e7d780b44586a1b97d8fda96a66e02bd8f07ca27be8612a87b8",
+          "F2.png": "6f522f6087ba324c5fdaa9a1b2e3960dda4a3b15b14de52f6ea0fbaa430b1c43"
+        },
+        "frames_time": [
+          120,
+          122,
+          124
+        ],
+        "dct63bits": {
+          "F0.png": "6ca7b033d6b94e80",
+          "F1.png": "6ca7b03bc2954f28",
+          "F2.png": "74a3b033d2b94e62"
+        }
+      },
+      {
+        "id": "lavender/0204",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "files": {
+          "F0.png": "1f92505315e70d37fc088fea2ea60ff79946fc9dd24607f4c3dc02d715ec744a",
+          "F1.png": "056b8c1024acc4aeef157e820ebd3b77b6ccb203dfcb3dc618b9706e4a14fa62",
+          "F2.png": "1417c0fed37661bd7be9c9336997bcb9c9e8c7c1c6b67c4b1d2911499384c8a0"
+        },
+        "frames_time": [
+          204,
+          206,
+          208
+        ],
+        "dct63bits": {
+          "F0.png": "eca3903bfb19c640",
+          "F1.png": "f4a3903bd719c682",
+          "F2.png": "e4a3903bdbb946c0"
+        }
+      },
+      {
+        "id": "lavender/0324",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "files": {
+          "F0.png": "b950bcd1fd6f858c87560fcf732566bb930c66e09da3e578fc31df3e5537ac13",
+          "F1.png": "5a4863bf89d4533f01e221fe787c945770a5dc7e473945a0949fefd9ea7e6a62",
+          "F2.png": "89cf4fe20a51b28955c6e0a8b8206c4cd33efeebd492d9ca1ec81f86ed00909f"
+        },
+        "frames_time": [
+          324,
+          326,
+          328
+        ],
+        "dct63bits": {
+          "F0.png": "e4a39033f7b94486",
+          "F1.png": "e4a3b031f7994686",
+          "F2.png": "e4a3b031f7b94682"
+        }
+      }
+    ],
+    "teacher_candidates": [
+      {
+        "id": "fern/0000",
+        "source_sha256": "1f4747178edb3eb6d89ded6b48f7220d4adb0237d9242b06bb78782340c753bc",
+        "prediction_sha256": "c9339109893965108ca9ebe6d3b0bf2115b7e474201915545491e6c3be7eabf6",
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "files": {
+          "F0.png": "9af5563a194162a570c40180690187e26120e250502ed694f51c39be0e40ee75",
+          "F1.png": "afaf552cdb870771f751d7c069b840d06b82da466f97797cced255c125c37d27",
+          "F2.png": "e7a6e503cde892dfcbcea1e49dd7e9ddb4b69c8e6c81f6f50cc6f429b0323c46"
+        },
+        "psnr": 25.012331008911133,
+        "ssim": 0.9005276560783386,
+        "roi": 16.3853816986084,
+        "reasons": [
+          "psnr_below_28",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 3.945198017000166,
+        "teacher_cache_key": "a9bf823215ab350f4d5df7b5032c03bd788647c9ae66a5438da916759e326f58",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "ladybird/0048",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "prediction_sha256": "128e6b260fac448c671d21efa299d1270cf0e7f2874c9b91698f8f91f2e2d971",
+        "frames_time": [
+          48,
+          50,
+          52
+        ],
+        "files": {
+          "F0.png": "6abb95b82797ac28323b11dda2a1fbcb0dcc19a4a294a1721bcd299aeb9d8152",
+          "F1.png": "d31d64dce297f5fd616a808642505bf69c49fa58796a7ed7aafeebd166e833a7",
+          "F2.png": "f107b7b0fd1ca34db16bfb72ff8e12a366d150477339d52f675b441e1adf68e3"
+        },
+        "psnr": 31.860790252685547,
+        "ssim": 0.955062747001648,
+        "roi": 19.45093536376953,
+        "reasons": [
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.1730018270000073,
+        "teacher_cache_key": "47cb9647c1ebbc6d8d207c023fb22af4e2ca557771e32e0643bfa8cba4c8283e",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "lavender/0084",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "prediction_sha256": "4617bd8302ae95f379a04da817605d5f03c3a1c165392b37c240bf46372a314a",
+        "frames_time": [
+          84,
+          86,
+          88
+        ],
+        "files": {
+          "F0.png": "9993f22880528eddb16d7aa5dee507a480a6800ece44b9e21112cb60d3f346bc",
+          "F1.png": "c4a6402fffbea0331d3ab89fe9357b6d8f27c8aefe6595bf022f578e29521d7a",
+          "F2.png": "431f66ed63d87c0b05b730a4d0973cafccd889a41daf3eb3b6a89d05f8337540"
+        },
+        "psnr": 22.59886932373047,
+        "ssim": 0.8860397934913635,
+        "roi": 17.806550979614258,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.3647447509999893,
+        "teacher_cache_key": "fae38103028274118599394985ec229eba71953afdc3462b0c55ea3a1ebe1a4c",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "ladybird/0060",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "prediction_sha256": "132745095566a3160ffbd37435cf174f1419fc39f8c31bc468af0e77f588bc42",
+        "frames_time": [
+          60,
+          62,
+          64
+        ],
+        "files": {
+          "F0.png": "deb73f12a3172407d9218a73c030ac466387d2e870ecd774c7d671c435243e0f",
+          "F1.png": "a1e0f23359f4c64aab1ccb83527c2798183949c515a0918a23954289a3515a14",
+          "F2.png": "5a77140f1f69ec879ee306d7d2cd44068b6c22014712d08aa0c38ac42797839a"
+        },
+        "psnr": 34.84946823120117,
+        "ssim": 0.9629027843475342,
+        "roi": 25.151844024658203,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.193530002999978,
+        "teacher_cache_key": "e4210b3895699c1610631f7d1d2c31c56a604ab5e7956cd012f4dff37d2307a1",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Single insect remains distinct against the floor-wall junction and prediction preserves its small displacement."
+        },
+        "dct63bits": {
+          "F0.png": "03ccbd80eeaf00f6",
+          "F1.png": "01c8bd88eebf00f6",
+          "F2.png": "01c8bd88eebf00f6"
+        }
+      },
+      {
+        "id": "lavender/0120",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "prediction_sha256": "41c51fd60aa253fbf2b6b0188c0143b2db48f61d6f7e9a45bb7673551865b828",
+        "frames_time": [
+          120,
+          122,
+          124
+        ],
+        "files": {
+          "F0.png": "6cfd6461de034664db0cf6eb8786727e8c44a74827638d347b094b75dbcfb3bd",
+          "F1.png": "921357bd45176e7d780b44586a1b97d8fda96a66e02bd8f07ca27be8612a87b8",
+          "F2.png": "6f522f6087ba324c5fdaa9a1b2e3960dda4a3b15b14de52f6ea0fbaa430b1c43"
+        },
+        "psnr": 21.914310455322266,
+        "ssim": 0.9467928409576416,
+        "roi": 16.69094467163086,
+        "reasons": [
+          "psnr_below_28",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.290699343000142,
+        "teacher_cache_key": "9460b0bfdc6a5d96c6927d44db37130b88cf6bc98761f868c05092afb8683ce2",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "ladybird/0144",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "prediction_sha256": "510efe4b877edae1caed968ca01807c614532e1c61ceb312eac1cd0b1cb58e84",
+        "frames_time": [
+          144,
+          146,
+          148
+        ],
+        "files": {
+          "F0.png": "34eaad706591cbe8776fdedaf595221c58e86d00dec4720edcaa80714fe4ea07",
+          "F1.png": "bd1aa48252ac9516668f22dccc5654d8f4ea7ac1d35731761285dd7fa5753e47",
+          "F2.png": "6f728f70023637955bfff986e943f8a0f3e759e88de0d47eeef801caea09d316"
+        },
+        "psnr": 35.44281768798828,
+        "ssim": 0.9607998132705688,
+        "roi": 22.032543182373047,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.4099334039999576,
+        "teacher_cache_key": "7f633f89e2e163f76f6e05f2340afb509836e5a87bc427d1489c2c0e5a50fa03",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Insect continues along the left groove; no obvious duplicate edge and no readable third-party mark."
+        },
+        "dct63bits": {
+          "F0.png": "0188bd8aee9dc0f6",
+          "F1.png": "01ccbd88fa9dc0d6",
+          "F2.png": "01ccbd88ea9fc0d6"
+        }
+      },
+      {
+        "id": "lavender/0204",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "prediction_sha256": "c4bbe722fbf31fef59253c309255628609fb3cb2a76af5fd86f01bf1cdf48cdf",
+        "frames_time": [
+          204,
+          206,
+          208
+        ],
+        "files": {
+          "F0.png": "1f92505315e70d37fc088fea2ea60ff79946fc9dd24607f4c3dc02d715ec744a",
+          "F1.png": "056b8c1024acc4aeef157e820ebd3b77b6ccb203dfcb3dc618b9706e4a14fa62",
+          "F2.png": "1417c0fed37661bd7be9c9336997bcb9c9e8c7c1c6b67c4b1d2911499384c8a0"
+        },
+        "psnr": 22.62456512451172,
+        "ssim": 0.884394645690918,
+        "roi": 18.162887573242188,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.2051833500001976,
+        "teacher_cache_key": "5faef72ed0d1fcca04aceeb2e579bb87eb6a44c9030c5bf5b5e530362edb5d02",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "ladybird/0192",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "prediction_sha256": "f805c192d2ff60ebf660d6d24a0d650766f60213ec7513d794106ffd035d582e",
+        "frames_time": [
+          192,
+          194,
+          196
+        ],
+        "files": {
+          "F0.png": "ab28421c0ca3eb827933b904e8ecd312998d7962867af0a834c06334c9f2b7eb",
+          "F1.png": "ef4aa10520870e7c3b3c0fb5e0c7af123acc6ba8d5d5b3efdf616be6601a7524",
+          "F2.png": "39d64d3d23c077cb7adbbde44d4d5567c9a85b75d51e0cce0c97fb76ec0dac07"
+        },
+        "psnr": 36.67875289916992,
+        "ssim": 0.9727283120155334,
+        "roi": 25.901317596435547,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.1987104849999923,
+        "teacher_cache_key": "5818efa8cd15ef3a916262346bfbccc5a05af6d5fc583b612cb927d03cee79ff",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Near-redundant perspective and insect at nearly the same wall junction as retained 0144; conservatively exclude."
+        }
+      },
+      {
+        "id": "lavender/0324",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "prediction_sha256": "aa53a166bb74fbf07dc60d6c9cb2e3e13dd6f0c6074516552a18a06a0ecb0618",
+        "frames_time": [
+          324,
+          326,
+          328
+        ],
+        "files": {
+          "F0.png": "b950bcd1fd6f858c87560fcf732566bb930c66e09da3e578fc31df3e5537ac13",
+          "F1.png": "5a4863bf89d4533f01e221fe787c945770a5dc7e473945a0949fefd9ea7e6a62",
+          "F2.png": "89cf4fe20a51b28955c6e0a8b8206c4cd33efeebd492d9ca1ec81f86ed00909f"
+        },
+        "psnr": 22.126636505126953,
+        "ssim": 0.8532611131668091,
+        "roi": 16.547847747802734,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.1832700590000513,
+        "teacher_cache_key": "c1b39b70af7716ee3d3205a73f2f15b7d9744a3a0e215fcb52de54969ff13151",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "ladybird/0252",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "prediction_sha256": "0214c4977880d36c164b74fa739697700cde79607f8c379a83118baf69a75d19",
+        "frames_time": [
+          252,
+          254,
+          256
+        ],
+        "files": {
+          "F0.png": "2449260f363ce8e0ca1e11fe7c8f9169bf0018311e34c7fe0586f988fe9c39a9",
+          "F1.png": "db8515bce129ca6dad5a71363d653602a46a8ee633e3b7bf3a6dc4c94541a527",
+          "F2.png": "bb9acf9efe11c80d73210729fec52437b4cced3eca3fce5ababbbab7a69dfd5f"
+        },
+        "psnr": 33.486507415771484,
+        "ssim": 0.9584732055664062,
+        "roi": 21.157249450683594,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.2771233649998521,
+        "teacher_cache_key": "6a43b6ba4d86b39264d312f1c1c25e1a3346e88b43ba0238dada0a073b05e898",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Unobscured insect at a different height on the clear wall, one continuous position and no duplicated silhouette."
+        },
+        "dct63bits": {
+          "F0.png": "0188bd88fea7d09e",
+          "F1.png": "0188bd88fea7d09e",
+          "F2.png": "8b8abd80fe83509e"
+        }
+      },
+      {
+        "id": "ladybird/0276",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "prediction_sha256": "fac557cb779047091615ddf4780326f262b78ffead6ea0b8946956bddcd9a5e4",
+        "frames_time": [
+          276,
+          278,
+          280
+        ],
+        "files": {
+          "F0.png": "e8376cfb72c8045424052f90370622e66dea44b35112fdb2f8e6bc91f629e37d",
+          "F1.png": "c67589051e1e78b20a0fc6559904e854dc409f94d7f16342bc154f41d8712a11",
+          "F2.png": "9c02634d8ac3633bdc419c77c25d5eee7e181ddeda7514d2035c984cb4616b10"
+        },
+        "psnr": 43.911460876464844,
+        "ssim": 0.9865009188652039,
+        "roi": 36.94259262084961,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.4654161659998408,
+        "teacher_cache_key": "829d52a846f66ff619d9c8361b27926fee37ed87bd32334f035cdd4e68c3267f",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Insect largely disappears behind translucent upper rim; a high numerical score does not guarantee useful target geometry."
+        }
+      },
+      {
+        "id": "ladybird/0048_half",
+        "source_sha256": "c24772ad5b1334d167920b06b3770b357c2e9642ea73a558c2e7c2ab4a34084b",
+        "prediction_sha256": "3cad1d32000533234901b8bec2272f0b1b21a7ec2a239e92573cc53abf215764",
+        "frames_time": [
+          49,
+          50,
+          51
+        ],
+        "files": {
+          "F0.png": "201b3be11980dcdc288e09a4be83830f946d0937a094c72b66dc24502957a693",
+          "F1.png": "d31d64dce297f5fd616a808642505bf69c49fa58796a7ed7aafeebd166e833a7",
+          "F2.png": "0504b05ebbb417bda27312577a776063e18fb00df5f3f23606c001c9bf512f80"
+        },
+        "psnr": 36.57391357421875,
+        "ssim": 0.9690695405006409,
+        "roi": 22.490510940551758,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 4.184795882000117,
+        "teacher_cache_key": "faacfe483140a768cd9d5a1c76af8b3b9c089183fe89b589b2e45ceb1cea1b30",
+        "span_s": 0.1,
+        "visual_review": {
+          "pass": true,
+          "reason": "Distinct wing extension at center differs from walking windows; predicted center silhouette remains single and follows real middle frame."
+        },
+        "dct63bits": {
+          "F0.png": "09ccb788eaaf80dc",
+          "F1.png": "09ccb788eaaf80dc",
+          "F2.png": "09ccb788eaaf80dc"
+        }
+      },
+      {
+        "id": "lavender/0084_half",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "prediction_sha256": "5b95572a582895c3b4dfe65a72d3e7a3027cf64784713a9b18ec8f2ab90524b0",
+        "frames_time": [
+          85,
+          86,
+          87
+        ],
+        "files": {
+          "F0.png": "234102bf9dff9185f30c4ffd614cdbbba081b7935b5aa79ff23ec2e03db74da5",
+          "F1.png": "c4a6402fffbea0331d3ab89fe9357b6d8f27c8aefe6595bf022f578e29521d7a",
+          "F2.png": "32f2661cd2cc7c882316fe7fc0b2076941cd0f6608ef5534db68d2041abfbd6f"
+        },
+        "psnr": 26.34895133972168,
+        "ssim": 0.9610341787338257,
+        "roi": 22.13043975830078,
+        "reasons": [
+          "psnr_below_28"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.084156394999809,
+        "teacher_cache_key": "85b046673204cff92ffb214141d15a8f383399765424affe34f9c4b48493344f",
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "lavender/0120_half",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "prediction_sha256": "da6edc3484b0e0a267b078777c85d5e2b5a6b575c4a61a43f50d118067f761db",
+        "frames_time": [
+          121,
+          122,
+          123
+        ],
+        "files": {
+          "F0.png": "27f361a0469a6c2ce3bc6ee29c65e7c9067b9f77d7f96441305b1d088eda0199",
+          "F1.png": "921357bd45176e7d780b44586a1b97d8fda96a66e02bd8f07ca27be8612a87b8",
+          "F2.png": "d4a2ee6dd7bc6a9751721b63766366e6404b49438a1701a23d4b21d682738502"
+        },
+        "psnr": 20.687515258789062,
+        "ssim": 0.9531488418579102,
+        "roi": 14.271129608154297,
+        "reasons": [
+          "psnr_below_28",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.0334697630000846,
+        "teacher_cache_key": "8360775417175f7d05530d66abe404054e5cfcbd124ed9f2ed987d4ce5a7489f",
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "lavender/0204_half",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "prediction_sha256": "89bd7802fd6ef5d0318d88b513817f4da7b940445f9c1747ee4dc4d427b58b5a",
+        "frames_time": [
+          205,
+          206,
+          207
+        ],
+        "files": {
+          "F0.png": "155759872983d1761f2f1473363b7f15abfb60f5f201280850084382a90819a3",
+          "F1.png": "056b8c1024acc4aeef157e820ebd3b77b6ccb203dfcb3dc618b9706e4a14fa62",
+          "F2.png": "763bb969e843fa4273a058e58b0e172da380a50db930936be6713c3e885367c4"
+        },
+        "psnr": 26.951906204223633,
+        "ssim": 0.9506708383560181,
+        "roi": 21.058996200561523,
+        "reasons": [
+          "psnr_below_28"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.053763260999858,
+        "teacher_cache_key": "30cde4e0be082695618bd709188fd9230aff1a7bed641c2cf21cf5ceb74bb611",
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "lavender/0324_half",
+        "source_sha256": "bdce24cd02fae1782b75a83cd7240ca08abffe723607828f95ef37f3df01f7bc",
+        "prediction_sha256": "ddc5c12486f165757a479052dca3f9c3f361c0c90dfa029f3aedebe7f6f726ae",
+        "frames_time": [
+          325,
+          326,
+          327
+        ],
+        "files": {
+          "F0.png": "f665ac11fa1fc2a82d6c27e3f4a9ae32ffb20b55a0ff358e7ef5343f92482e71",
+          "F1.png": "5a4863bf89d4533f01e221fe787c945770a5dc7e473945a0949fefd9ea7e6a62",
+          "F2.png": "2f165a44a0a1538ff08510b1c61833517967abb9dbe6bf0dbb4de39c6934dc77"
+        },
+        "psnr": 26.17446517944336,
+        "ssim": 0.9418349266052246,
+        "roi": 18.664104461669922,
+        "reasons": [
+          "psnr_below_28",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.108841226999857,
+        "teacher_cache_key": "08641722f9463b6905e7c1e8344d21d01b104295f9ec7ae13380b061e5b6f09f",
+        "span_s": 0.1,
+        "visual_review": null
+      }
+    ],
+    "source_visual_disposition": [
+      {
+        "id": "fern",
+        "advanced_to_teacher_candidate": true,
+        "screen_reject_reason": null
+      },
+      {
+        "id": "ladybird",
+        "advanced_to_teacher_candidate": true,
+        "screen_reject_reason": "Qualitative redundancy with nearby retained windows, insect backlit or partially occluded, or camera pulls back to desk equipment rather than stable insect motion."
+      },
+      {
+        "id": "lavender",
+        "advanced_to_teacher_candidate": true,
+        "screen_reject_reason": "Qualitative redundancy of nearly identical stem layouts or pollinator hard to track in small foreground; not accepted on raw motion alone."
+      }
+    ],
+    "reproduction_schema": {
+      "schema": "leonvideo.film.cpu.cache.v2.batch",
+      "teacher_archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+      "model_files_sha256": {
+        "keras_metadata.pb": "0291f451e35e62a042fa49a1341af1dc8a94632188a24a16b71a9516e9fc6853",
+        "variables/variables.index": "d19bb117eb9abe6121b5711649bb7d5d1c4fe1912b9deabbdafa2be3f5a273e5",
+        "saved_model.pb": "4df311e80e9a7282b362a7e93bef22a1ce4f84e7cdeda01f246894545eaaf985",
+        "variables/variables.data-00000-of-00001": "8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9"
+      },
+      "batch_script_sha256": "838ad3009388bb06ef6c24a0e0bf55f6ee4058e006f0a08509e456ccbf726021",
+      "hardware_signature": "5b1b67277c2323dde225c9b385b3241f969b74249ff152a92a5070133df80065",
+      "onednn": 1,
+      "deterministic_ops": true,
+      "interop": 1,
+      "intraop": 3,
+      "python": "3.12.16",
+      "png_compress": 6,
+      "zlib": "1.3.2",
+      "versions": {
+        "tensorflow-cpu": "2.19.1",
+        "keras": "3.16.0",
+        "numpy": "2.1.3",
+        "scipy": "1.17.0",
+        "Pillow": "13.0.0"
+      }
+    },
+    "teacher_calls_by_source": {
+      "fern": 1,
+      "ladybird": 7,
+      "lavender": 8
+    },
+    "private_checkpoint_new": null,
+    "throughput_formal": null
   }
 }
