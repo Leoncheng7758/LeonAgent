@@ -18,3 +18,6 @@
 - Kaggle：已确认 Code 入口当前未登录，账户配额及加速器未验证、未启动。Google Cloud Billing：本会话访问返回 403/Site Unavailable；未验证实时赠金或 GPU 配额，未启动、升级、购买资源。
 - 当前 GPU 型号/显存/CUDA、Torch 与 TensorFlow GPU 检测、FILM GPU 耗时及加速比均未测；GPU运行 0 秒，GPU优化器 0 步，新增合格商用蒸馏 0。CPU 同窗最终参照 1.793711 秒/组；早期30窗的1.87不是完整100窗基准。
 - 独立 Notebook 支持免费T4手动确认、两框架实机检测、100固定窗推理、导入 CPU Step8 权重及优化器、AMP、动态批量/累积和真实步计数。完成静态编译、输入哈希隔离检查、无 GPU 的停止测试；不能代替 GPU 实测。私有文件不在本仓库。商用 KD 保持关闭。
+
+### 19:35 JST：新 Notebook 的明确 T4 请求复核
+点击 `Connect T4` 后界面一度显示已连接，但 `nvidia-smi` 返回 `FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'`；19:35:29 JST 实机检测：`/dev/nvidia*=[]`、`torch.cuda.is_available()=False`、设备名和显存为空、TensorFlow GPU 列表 `[]`。因此实际连接为无 GPU 后端，未执行 FILM 或学生训练，不计入 GPU 运行。仅断开本次新建的临时运行时。

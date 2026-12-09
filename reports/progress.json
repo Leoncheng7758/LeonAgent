@@ -181,7 +181,21 @@
       "ui_title": "Cannot connect to GPU backend",
       "ui_message": "You cannot currently connect to a GPU due to usage limits in Colab.",
       "cpu_fallback": false,
-      "purchased": false
+      "purchased": false,
+      "explicit_t4_request_audit": {
+        "jst": "2026-12-09T19:35:29+09:00",
+        "requested": "T4",
+        "notebook_ui_connected": true,
+        "nvidia_smi": null,
+        "nvidia_devices": [],
+        "torch_cuda_available": false,
+        "torch_cuda_version_build_only": null,
+        "torch_cuda_device_name": null,
+        "torch_vram": null,
+        "tensorflow_gpu": [],
+        "gpu_seconds": 0,
+        "workloads_executed": false
+      }
     },
     "kaggle": {
       "status": "not_signed_in",
