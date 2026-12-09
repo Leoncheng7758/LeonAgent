@@ -1,0 +1,404 @@
+{
+  "sample_id": "scraper/0024",
+  "wall_s": 72.76757578700006,
+  "actual_cpu_calls": 6,
+  "results": [
+    {
+      "onednn": 0,
+      "threads": 1,
+      "runs": [
+        {
+          "key": "7807d64a669b44508dc0d632a0d3a49559268865ad43bbf26dcdc4936c3cf7af",
+          "png_sha256": "ef1e37d83fb7f226c7eea37c2c53ead7c65c16360659fe7df0fb42756f89675a",
+          "rgb_sha256": "7ff40bc60b183da630a8387882859e8c9c1658ad55b5a8cb99eba039880a9a3c",
+          "inference_s": 4.615317669999968,
+          "psnr": 31.753042221069336,
+          "ssim": 0.904649019241333,
+          "roi_psnr": 27.514612197875977,
+          "provenance": {
+            "recipe": "leonvideo.film.cpu.cache.v2",
+            "script_sha256": "7d9e1fbc185c5769c7c0bc93f5e92c3a628b99c4b12b70711c2dff4eb2355ec2",
+            "teacher_archive": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+            "saved_model": {
+              "keras_metadata.pb": "0291f451e35e62a042fa49a1341af1dc8a94632188a24a16b71a9516e9fc6853",
+              "variables/variables.index": "d19bb117eb9abe6121b5711649bb7d5d1c4fe1912b9deabbdafa2be3f5a273e5",
+              "saved_model.pb": "4df311e80e9a7282b362a7e93bef22a1ce4f84e7cdeda01f246894545eaaf985",
+              "variables/variables.data-00000-of-00001": "8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9"
+            },
+            "endpoint_png": {
+              "F0.png": "09e0048679b275af56bfc596d793cf65c110d65e457ee9ce74204ce774e089b9",
+              "F2.png": "8b94259dbb1008a8024e4b081cd8e63113b00e3e2a15064ba0e800e63b356a20"
+            },
+            "timestep": 0.5,
+            "device": "CPU",
+            "dtype": "float32",
+            "shape": [
+              256,
+              256,
+              3
+            ],
+            "python": "3.12.16",
+            "hardware_sha256": "94d56eccb6b0d81251d56c5d16768e292209cd0dffb83c47703a90dc3a91c696",
+            "onednn": 0,
+            "threads": 1,
+            "interop": 1,
+            "deterministic": true,
+            "png_compress_level": 6,
+            "zlib": "1.3.2",
+            "python_packages": {
+              "tensorflow-cpu": "2.19.1",
+              "numpy": "2.1.3",
+              "scipy": "1.17.0",
+              "Pillow": "13.0.0",
+              "keras": "3.16.0"
+            }
+          }
+        },
+        {
+          "key": "7807d64a669b44508dc0d632a0d3a49559268865ad43bbf26dcdc4936c3cf7af",
+          "png_sha256": "ef1e37d83fb7f226c7eea37c2c53ead7c65c16360659fe7df0fb42756f89675a",
+          "rgb_sha256": "7ff40bc60b183da630a8387882859e8c9c1658ad55b5a8cb99eba039880a9a3c",
+          "inference_s": 4.725247111000044,
+          "psnr": 31.753042221069336,
+          "ssim": 0.904649019241333,
+          "roi_psnr": 27.514612197875977,
+          "provenance": {
+            "recipe": "leonvideo.film.cpu.cache.v2",
+            "script_sha256": "7d9e1fbc185c5769c7c0bc93f5e92c3a628b99c4b12b70711c2dff4eb2355ec2",
+            "teacher_archive": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+            "saved_model": {
+              "keras_metadata.pb": "0291f451e35e62a042fa49a1341af1dc8a94632188a24a16b71a9516e9fc6853",
+              "variables/variables.index": "d19bb117eb9abe6121b5711649bb7d5d1c4fe1912b9deabbdafa2be3f5a273e5",
+              "saved_model.pb": "4df311e80e9a7282b362a7e93bef22a1ce4f84e7cdeda01f246894545eaaf985",
+              "variables/variables.data-00000-of-00001": "8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9"
+            },
+            "endpoint_png": {
+              "F0.png": "09e0048679b275af56bfc596d793cf65c110d65e457ee9ce74204ce774e089b9",
+              "F2.png": "8b94259dbb1008a8024e4b081cd8e63113b00e3e2a15064ba0e800e63b356a20"
+            },
+            "timestep": 0.5,
+            "device": "CPU",
+            "dtype": "float32",
+            "shape": [
+              256,
+              256,
+              3
+            ],
+            "python": "3.12.16",
+            "hardware_sha256": "94d56eccb6b0d81251d56c5d16768e292209cd0dffb83c47703a90dc3a91c696",
+            "onednn": 0,
+            "threads": 1,
+            "interop": 1,
+            "deterministic": true,
+            "png_compress_level": 6,
+            "zlib": "1.3.2",
+            "python_packages": {
+              "tensorflow-cpu": "2.19.1",
+              "numpy": "2.1.3",
+              "scipy": "1.17.0",
+              "Pillow": "13.0.0",
+              "keras": "3.16.0"
+            }
+          }
+        }
+      ],
+      "exact_within_recipe": true,
+      "legacy_sha_match": 0
+    },
+    {
+      "onednn": 1,
+      "threads": 1,
+      "runs": [
+        {
+          "key": "90b2a6c07ba93f1f2ae1f281f1d7df8aca300ebec6bceb27534dbf33e0a64b89",
+          "png_sha256": "c560d3395bc211558f06dbfa20b9fdca4432dbeb6ec0036a391be5686a46cfc9",
+          "rgb_sha256": "e9b9f7346f6b25be46512b0ff699e1d12958f21739fe8a3fd4e90aeb783e8a05",
+          "inference_s": 4.539590777999933,
+          "psnr": 31.75302505493164,
+          "ssim": 0.9046489000320435,
+          "roi_psnr": 27.51458168029785,
+          "provenance": {
+            "recipe": "leonvideo.film.cpu.cache.v2",
+            "script_sha256": "7d9e1fbc185c5769c7c0bc93f5e92c3a628b99c4b12b70711c2dff4eb2355ec2",
+            "teacher_archive": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+            "saved_model": {
+              "keras_metadata.pb": "0291f451e35e62a042fa49a1341af1dc8a94632188a24a16b71a9516e9fc6853",
+              "variables/variables.index": "d19bb117eb9abe6121b5711649bb7d5d1c4fe1912b9deabbdafa2be3f5a273e5",
+              "saved_model.pb": "4df311e80e9a7282b362a7e93bef22a1ce4f84e7cdeda01f246894545eaaf985",
+              "variables/variables.data-00000-of-00001": "8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9"
+            },
+            "endpoint_png": {
+              "F0.png": "09e0048679b275af56bfc596d793cf65c110d65e457ee9ce74204ce774e089b9",
+              "F2.png": "8b94259dbb1008a8024e4b081cd8e63113b00e3e2a15064ba0e800e63b356a20"
+            },
+            "timestep": 0.5,
+            "device": "CPU",
+            "dtype": "float32",
+            "shape": [
+              256,
+              256,
+              3
+            ],
+            "python": "3.12.16",
+            "hardware_sha256": "94d56eccb6b0d81251d56c5d16768e292209cd0dffb83c47703a90dc3a91c696",
+            "onednn": 1,
+            "threads": 1,
+            "interop": 1,
+            "deterministic": true,
+            "png_compress_level": 6,
+            "zlib": "1.3.2",
+            "python_packages": {
+              "tensorflow-cpu": "2.19.1",
+              "numpy": "2.1.3",
+              "scipy": "1.17.0",
+              "Pillow": "13.0.0",
+              "keras": "3.16.0"
+            }
+          }
+        },
+        {
+          "key": "90b2a6c07ba93f1f2ae1f281f1d7df8aca300ebec6bceb27534dbf33e0a64b89",
+          "png_sha256": "c560d3395bc211558f06dbfa20b9fdca4432dbeb6ec0036a391be5686a46cfc9",
+          "rgb_sha256": "e9b9f7346f6b25be46512b0ff699e1d12958f21739fe8a3fd4e90aeb783e8a05",
+          "inference_s": 4.372471205000011,
+          "psnr": 31.75302505493164,
+          "ssim": 0.9046489000320435,
+          "roi_psnr": 27.51458168029785,
+          "provenance": {
+            "recipe": "leonvideo.film.cpu.cache.v2",
+            "script_sha256": "7d9e1fbc185c5769c7c0bc93f5e92c3a628b99c4b12b70711c2dff4eb2355ec2",
+            "teacher_archive": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+            "saved_model": {
+              "keras_metadata.pb": "0291f451e35e62a042fa49a1341af1dc8a94632188a24a16b71a9516e9fc6853",
+              "variables/variables.index": "d19bb117eb9abe6121b5711649bb7d5d1c4fe1912b9deabbdafa2be3f5a273e5",
+              "saved_model.pb": "4df311e80e9a7282b362a7e93bef22a1ce4f84e7cdeda01f246894545eaaf985",
+              "variables/variables.data-00000-of-00001": "8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9"
+            },
+            "endpoint_png": {
+              "F0.png": "09e0048679b275af56bfc596d793cf65c110d65e457ee9ce74204ce774e089b9",
+              "F2.png": "8b94259dbb1008a8024e4b081cd8e63113b00e3e2a15064ba0e800e63b356a20"
+            },
+            "timestep": 0.5,
+            "device": "CPU",
+            "dtype": "float32",
+            "shape": [
+              256,
+              256,
+              3
+            ],
+            "python": "3.12.16",
+            "hardware_sha256": "94d56eccb6b0d81251d56c5d16768e292209cd0dffb83c47703a90dc3a91c696",
+            "onednn": 1,
+            "threads": 1,
+            "interop": 1,
+            "deterministic": true,
+            "png_compress_level": 6,
+            "zlib": "1.3.2",
+            "python_packages": {
+              "tensorflow-cpu": "2.19.1",
+              "numpy": "2.1.3",
+              "scipy": "1.17.0",
+              "Pillow": "13.0.0",
+              "keras": "3.16.0"
+            }
+          }
+        }
+      ],
+      "exact_within_recipe": true,
+      "legacy_sha_match": 0
+    },
+    {
+      "onednn": 1,
+      "threads": 3,
+      "runs": [
+        {
+          "key": "81bf33e828262fa4108b3fd68456443996f1703457f9eabbac857fe1dffb7fc8",
+          "png_sha256": "c560d3395bc211558f06dbfa20b9fdca4432dbeb6ec0036a391be5686a46cfc9",
+          "rgb_sha256": "e9b9f7346f6b25be46512b0ff699e1d12958f21739fe8a3fd4e90aeb783e8a05",
+          "inference_s": 2.8542059200000267,
+          "psnr": 31.75302505493164,
+          "ssim": 0.9046489000320435,
+          "roi_psnr": 27.51458168029785,
+          "provenance": {
+            "recipe": "leonvideo.film.cpu.cache.v2",
+            "script_sha256": "7d9e1fbc185c5769c7c0bc93f5e92c3a628b99c4b12b70711c2dff4eb2355ec2",
+            "teacher_archive": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+            "saved_model": {
+              "keras_metadata.pb": "0291f451e35e62a042fa49a1341af1dc8a94632188a24a16b71a9516e9fc6853",
+              "variables/variables.index": "d19bb117eb9abe6121b5711649bb7d5d1c4fe1912b9deabbdafa2be3f5a273e5",
+              "saved_model.pb": "4df311e80e9a7282b362a7e93bef22a1ce4f84e7cdeda01f246894545eaaf985",
+              "variables/variables.data-00000-of-00001": "8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9"
+            },
+            "endpoint_png": {
+              "F0.png": "09e0048679b275af56bfc596d793cf65c110d65e457ee9ce74204ce774e089b9",
+              "F2.png": "8b94259dbb1008a8024e4b081cd8e63113b00e3e2a15064ba0e800e63b356a20"
+            },
+            "timestep": 0.5,
+            "device": "CPU",
+            "dtype": "float32",
+            "shape": [
+              256,
+              256,
+              3
+            ],
+            "python": "3.12.16",
+            "hardware_sha256": "94d56eccb6b0d81251d56c5d16768e292209cd0dffb83c47703a90dc3a91c696",
+            "onednn": 1,
+            "threads": 3,
+            "interop": 1,
+            "deterministic": true,
+            "png_compress_level": 6,
+            "zlib": "1.3.2",
+            "python_packages": {
+              "tensorflow-cpu": "2.19.1",
+              "numpy": "2.1.3",
+              "scipy": "1.17.0",
+              "Pillow": "13.0.0",
+              "keras": "3.16.0"
+            }
+          }
+        },
+        {
+          "key": "81bf33e828262fa4108b3fd68456443996f1703457f9eabbac857fe1dffb7fc8",
+          "png_sha256": "c560d3395bc211558f06dbfa20b9fdca4432dbeb6ec0036a391be5686a46cfc9",
+          "rgb_sha256": "e9b9f7346f6b25be46512b0ff699e1d12958f21739fe8a3fd4e90aeb783e8a05",
+          "inference_s": 3.0630192279999164,
+          "psnr": 31.75302505493164,
+          "ssim": 0.9046489000320435,
+          "roi_psnr": 27.51458168029785,
+          "provenance": {
+            "recipe": "leonvideo.film.cpu.cache.v2",
+            "script_sha256": "7d9e1fbc185c5769c7c0bc93f5e92c3a628b99c4b12b70711c2dff4eb2355ec2",
+            "teacher_archive": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+            "saved_model": {
+              "keras_metadata.pb": "0291f451e35e62a042fa49a1341af1dc8a94632188a24a16b71a9516e9fc6853",
+              "variables/variables.index": "d19bb117eb9abe6121b5711649bb7d5d1c4fe1912b9deabbdafa2be3f5a273e5",
+              "saved_model.pb": "4df311e80e9a7282b362a7e93bef22a1ce4f84e7cdeda01f246894545eaaf985",
+              "variables/variables.data-00000-of-00001": "8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9"
+            },
+            "endpoint_png": {
+              "F0.png": "09e0048679b275af56bfc596d793cf65c110d65e457ee9ce74204ce774e089b9",
+              "F2.png": "8b94259dbb1008a8024e4b081cd8e63113b00e3e2a15064ba0e800e63b356a20"
+            },
+            "timestep": 0.5,
+            "device": "CPU",
+            "dtype": "float32",
+            "shape": [
+              256,
+              256,
+              3
+            ],
+            "python": "3.12.16",
+            "hardware_sha256": "94d56eccb6b0d81251d56c5d16768e292209cd0dffb83c47703a90dc3a91c696",
+            "onednn": 1,
+            "threads": 3,
+            "interop": 1,
+            "deterministic": true,
+            "png_compress_level": 6,
+            "zlib": "1.3.2",
+            "python_packages": {
+              "tensorflow-cpu": "2.19.1",
+              "numpy": "2.1.3",
+              "scipy": "1.17.0",
+              "Pillow": "13.0.0",
+              "keras": "3.16.0"
+            }
+          }
+        }
+      ],
+      "exact_within_recipe": true,
+      "legacy_sha_match": 0
+    }
+  ],
+  "rgb_pairwise": [
+    {
+      "a": [
+        0,
+        1
+      ],
+      "b": [
+        1,
+        1
+      ],
+      "different_pixels": 5,
+      "different_channels": 5,
+      "max_of_255": 1
+    },
+    {
+      "a": [
+        0,
+        1
+      ],
+      "b": [
+        1,
+        3
+      ],
+      "different_pixels": 5,
+      "different_channels": 5,
+      "max_of_255": 1
+    },
+    {
+      "a": [
+        1,
+        1
+      ],
+      "b": [
+        1,
+        3
+      ],
+      "different_pixels": 0,
+      "different_channels": 0,
+      "max_of_255": 0
+    }
+  ],
+  "tracked_old_cache_replaced": false,
+  "admitted": false,
+  "checked_jst": "2026-12-10T05:48:00+09:00",
+  "source_index": "reports/pending_recovery_index.json",
+  "recovery_source_sha256": "79ed05eeffbc911c39cfed6faff9e77fe05f3c3b7df83d03e871e1a87cb08df8",
+  "old_historical_prediction_sha256": "cedb6128503efb85860c40fd1eadae9a7ca6a5b05b8af45720633ee473c5ad0e",
+  "previous_replay_reproduced": true,
+  "script": "LeonFrame/v01/continuation/film_reproducibility/film_reproducibility.py",
+  "source_file_license": "CC0-1.0",
+  "guards": {
+    "wrong_input_digest_rejected_before_inference": true,
+    "existing_output_directory_rejected": true
+  },
+  "png_reencoding_check": {
+    "total_encodes": 40,
+    "distinct_encodes": 20,
+    "old_png_sha_matches": 0
+  },
+  "summary": {
+    "jst": "2026-12-10T05:48:00+09:00",
+    "phase": "controlled FILM CPU preprocessing and inference reproducibility test",
+    "existing_samples_replayed": 1,
+    "prior_independent_originals_verified": 1,
+    "exact_input_pngs": 3,
+    "teacher_cpu_calls": 6,
+    "teacher_cpu_mean_s": 4.028308651999983,
+    "elapsed_seconds_including_cold_process_start": 72.76757578700006,
+    "exact_pair_count": 3,
+    "unique_cache_keys": 3,
+    "numeric_pass": 6,
+    "matching_original_png_sha": 0,
+    "matching_0513_png_sha": 4,
+    "largest_cross_recipe_pixel_difference_count": 5,
+    "largest_channel_delta_8bit": 1,
+    "new_independent_originals": 0,
+    "added_formal_teacher_samples": 0,
+    "added_formal_supervision_samples": 0,
+    "pending_teacher_samples": 15,
+    "new_cpu_student_steps": 0,
+    "new_gpu_student_steps": 0,
+    "new_student_loss": null,
+    "new_student_checkpoint": null,
+    "new_independent_student_eval": null,
+    "historical_latest_actual_step": 64,
+    "historical_kd_groups_actually_trained": 33,
+    "historical_admitted_supervised_groups": 103,
+    "historical_admitted_supervised_origins": 42,
+    "additional_cost": 0,
+    "official_throughput": null
+  }
+}

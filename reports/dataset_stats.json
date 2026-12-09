@@ -213,7 +213,7 @@
     }
   ],
   "new_gear_real_supervision_groups": 1,
-  "latest_checked_jst": "2026-12-10T05:18:15+09:00",
+  "latest_checked_jst": "2026-12-10T05:48:00+09:00",
   "new_independent_originals_this_period": 0,
   "latest_train_source": {
     "author": "AdamLynnMcGill007",
@@ -5854,5 +5854,37 @@
     "gpu_runtime_s": 0,
     "cost_added_jpy": 0,
     "metadata_index": "reports/pending_recovery_index.json"
+  },
+  "real_motion_0543_cpu_cache_test": {
+    "jst": "2026-12-10T05:48:00+09:00",
+    "phase": "controlled FILM CPU preprocessing and inference reproducibility test",
+    "existing_samples_replayed": 1,
+    "prior_independent_originals_verified": 1,
+    "exact_input_pngs": 3,
+    "teacher_cpu_calls": 6,
+    "teacher_cpu_mean_s": 4.028308651999983,
+    "elapsed_seconds_including_cold_process_start": 72.76757578700006,
+    "exact_pair_count": 3,
+    "unique_cache_keys": 3,
+    "numeric_pass": 6,
+    "matching_original_png_sha": 0,
+    "matching_0513_png_sha": 4,
+    "largest_cross_recipe_pixel_difference_count": 5,
+    "largest_channel_delta_8bit": 1,
+    "new_independent_originals": 0,
+    "added_formal_teacher_samples": 0,
+    "added_formal_supervision_samples": 0,
+    "pending_teacher_samples": 15,
+    "new_cpu_student_steps": 0,
+    "new_gpu_student_steps": 0,
+    "new_student_loss": null,
+    "new_student_checkpoint": null,
+    "new_independent_student_eval": null,
+    "historical_latest_actual_step": 64,
+    "historical_kd_groups_actually_trained": 33,
+    "historical_admitted_supervised_groups": 103,
+    "historical_admitted_supervised_origins": 42,
+    "additional_cost": 0,
+    "official_throughput": null
   }
 }
