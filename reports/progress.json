@@ -1,5 +1,5 @@
 {
-  "jst": "2026-12-09T23:57:05+09:00",
+  "jst": "2026-12-10T00:24:23+09:00",
   "phase": "Real moderate motion FILM paired continuation",
   "stats": {
     "by_scene": {
@@ -1870,6 +1870,370 @@
         28.527316767167523,
         0.7524156828721364
       ]
+    },
+    "gpu_steps": 0,
+    "added_fees": 0
+  },
+  "real_motion_0013_actual": {
+    "jst": "2026-12-10T00:24:23+09:00",
+    "source_acquisition": {
+      "verified": 11,
+      "intended": [
+        "block",
+        "pendulummacro",
+        "escalator",
+        "woodchipper",
+        "ceiling",
+        "crossing",
+        "newton",
+        "braid",
+        "caterpillar",
+        "lophocampa",
+        "ampulex",
+        "stilt",
+        "sturgeon"
+      ],
+      "issues": [
+        {
+          "source": "braid",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "stilt",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        }
+      ],
+      "rate_limit": null
+    },
+    "source_count": 4,
+    "total_candidates": 152,
+    "screen_dispositions": {
+      "visual_rejected": 58,
+      "near_duplicate": 39,
+      "low_motion": 36,
+      "admitted": 8,
+      "cut_or_excess_motion": 11
+    },
+    "screen_cpu_s": 14.469219613999485,
+    "observed_acceptance_s": 551.3623700141907,
+    "supervision_groups_new": 8,
+    "supervision_groups_total": 79,
+    "source_total": 34,
+    "teacher_calls": 16,
+    "teacher_mean_cpu_s": 0.9834866985000019,
+    "teacher_qa_s": 0.03573691443750704,
+    "teacher_decisions": {
+      "auto_reject": 10,
+      "admit": 5,
+      "visual_reject": 1
+    },
+    "teacher_rejection_reasons": {
+      "psnr_below_28": 9,
+      "ssim_below_0.90": 9,
+      "motion_roi_psnr_below_21": 2
+    },
+    "kd_admitted_new": 5,
+    "kd_admitted_from_sources": 1,
+    "kd_admitted_total": 21,
+    "actual_cpu_kd": 5,
+    "actual_paired_cpu": 5,
+    "active_s": {
+      "film_kd": 25.129645774000892,
+      "supervision": 24.121005454000624
+    },
+    "last_step": 52,
+    "checkpoint": {
+      "film_kd": {
+        "mode": "film_kd",
+        "parent_step": 47,
+        "parent_weights_sha256": "45d2ec409dc8a7b21a64fe34274976c5430bc8ac223697c4e70c9bc0c127d486",
+        "parent_optimizer_sha256": "ebc34df5ce0b6650e66c960670f74c3843805fb842d5f17b9069baf411ecd269",
+        "absolute_step": 52,
+        "actual_new_steps": 5,
+        "weights": "LeonFrame_V01_film_kd_Step52_Weights.pt",
+        "resume": "LeonFrame_V01_film_kd_Step52_Resume.pt",
+        "sha256": {
+          "weights": "ec72e17db00705abb9ff792e932bb6ce272215ea9288d9643ea374727c4d3a79",
+          "optimizer_rng_cursor": "7431788532219c2fdc1d710c3478bd1cddc7f0114fd3da058927c096cb78f5ea"
+        },
+        "runs": [
+          {
+            "absolute_step": 48,
+            "group": "lophocampa/0060_half",
+            "true_frame_l1": 0.0412377561442554,
+            "teacher_l1": 0.02751845889724791,
+            "weighted_loss": 0.03609301941469312,
+            "teacher_output_gradient_norm_sum": 0.002391860820353031,
+            "parameter_grad_norm": 0.07529332488775253,
+            "seconds": 4.8263405289999355,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 49,
+            "group": "lophocampa/0156_half",
+            "true_frame_l1": 0.043534605065360665,
+            "teacher_l1": 0.023066799389198422,
+            "weighted_loss": 0.035859178053215146,
+            "teacher_output_gradient_norm_sum": 0.0023918243241496384,
+            "parameter_grad_norm": 0.08562784641981125,
+            "seconds": 4.4986643720003485,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 50,
+            "group": "lophocampa/0240_half",
+            "true_frame_l1": 0.045361658558249474,
+            "teacher_l1": 0.040580810979008675,
+            "weighted_loss": 0.04356884048320353,
+            "teacher_output_gradient_norm_sum": 0.0023920799139887094,
+            "parameter_grad_norm": 0.0555710643529892,
+            "seconds": 5.864136852000229,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 51,
+            "group": "lophocampa/0360_half",
+            "true_frame_l1": 0.052226836793124676,
+            "teacher_l1": 0.050537663977593184,
+            "weighted_loss": 0.05159339727833867,
+            "teacher_output_gradient_norm_sum": 0.002391872985754162,
+            "parameter_grad_norm": 0.045919209718704224,
+            "seconds": 4.922774450999896,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 52,
+            "group": "lophocampa/0432_half",
+            "true_frame_l1": 0.07101722108200192,
+            "teacher_l1": 0.06677314452826977,
+            "weighted_loss": 0.0694256923161447,
+            "teacher_output_gradient_norm_sum": 0.0023909776064101607,
+            "parameter_grad_norm": 0.03334098309278488,
+            "seconds": 5.017729570000483,
+            "device": "CPU",
+            "teacher_output_used": true
+          }
+        ],
+        "reload_identical": true,
+        "wall_s": 30.231531899999936,
+        "peak_rss_mib": 1946.19921875
+      },
+      "supervision": {
+        "mode": "supervision",
+        "parent_step": 47,
+        "parent_weights_sha256": "b23753c2b9ec934ea1f5778a779f65978322699bdd7a38bf5ffd74a18a591b68",
+        "parent_optimizer_sha256": "faa4d511f17864cd0a81932b2cb901dafbd8736eda5cae6981cec761724a82a7",
+        "absolute_step": 52,
+        "actual_new_steps": 5,
+        "weights": "LeonFrame_V01_supervision_Step52_Weights.pt",
+        "resume": "LeonFrame_V01_supervision_Step52_Resume.pt",
+        "sha256": {
+          "weights": "8dd0d363b15f03d924ac127700b88fb39e0d75508016e1919e82595a6305bc5c",
+          "optimizer_rng_cursor": "e5f5d481a555c4977250bbc6a6ad7f37925d7054a79ee83c2549156b744086d3"
+        },
+        "runs": [
+          {
+            "absolute_step": 48,
+            "group": "lophocampa/0060_half",
+            "true_frame_l1": 0.041272511007264256,
+            "teacher_l1": null,
+            "weighted_loss": 0.041272511007264256,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.06582148373126984,
+            "seconds": 5.032449930000439,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 49,
+            "group": "lophocampa/0156_half",
+            "true_frame_l1": 0.043565602507442236,
+            "teacher_l1": null,
+            "weighted_loss": 0.043565602507442236,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.06361816823482513,
+            "seconds": 5.066961113000616,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 50,
+            "group": "lophocampa/0240_half",
+            "true_frame_l1": 0.04541050107218325,
+            "teacher_l1": null,
+            "weighted_loss": 0.04541050107218325,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.05610646679997444,
+            "seconds": 4.9074586209999325,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 51,
+            "group": "lophocampa/0360_half",
+            "true_frame_l1": 0.05225701769813895,
+            "teacher_l1": null,
+            "weighted_loss": 0.05225701769813895,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.048725999891757965,
+            "seconds": 4.486673970999618,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 52,
+            "group": "lophocampa/0432_half",
+            "true_frame_l1": 0.07102767238393426,
+            "teacher_l1": null,
+            "weighted_loss": 0.07102767238393426,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.03370756655931473,
+            "seconds": 4.627461819000018,
+            "device": "CPU",
+            "teacher_output_used": false
+          }
+        ],
+        "reload_identical": true,
+        "wall_s": 27.86699379899983,
+        "peak_rss_mib": 1935.69921875
+      }
+    },
+    "regression": {
+      "film_kd": [
+        24.719502115554814,
+        0.6587538103262583
+      ],
+      "supervision": [
+        24.67786716851713,
+        0.6585767507553101
+      ],
+      "step31": [
+        24.55575530567965,
+        0.6558766802151997
+      ],
+      "prior_kd": [
+        24.61580382925237,
+        0.6569967945416768
+      ],
+      "prior_supervision": [
+        24.56494024474571,
+        0.6565826396147411
+      ],
+      "farneback": [
+        28.527316767167523,
+        0.7524156828721364
+      ]
+    },
+    "standalone_supervision": {
+      "mode": "supervision",
+      "parent_step": 47,
+      "parent_weights_sha256": "b23753c2b9ec934ea1f5778a779f65978322699bdd7a38bf5ffd74a18a591b68",
+      "parent_optimizer_sha256": "faa4d511f17864cd0a81932b2cb901dafbd8736eda5cae6981cec761724a82a7",
+      "absolute_step": 50,
+      "actual_new_steps": 3,
+      "weights": "LeonFrame_V01_standalone_supervision_Step50_Weights.pt",
+      "resume": "LeonFrame_V01_standalone_supervision_Step50_Resume.pt",
+      "sha256": {
+        "weights": "4f6eb4b71f60ce724962fc98a239c59f14081d7bbf359ee5569ce8647f18fb5a",
+        "optimizer_rng_cursor": "5743159ddbd7bbf8da64401da9ae4e19866e98e8e0b0441c04ca895aa43d0788"
+      },
+      "runs": [
+        {
+          "absolute_step": 48,
+          "group": "bike/0192",
+          "true_frame_l1": 0.0703913988545537,
+          "teacher_l1": null,
+          "weighted_loss": 0.0703913988545537,
+          "teacher_output_gradient_norm_sum": null,
+          "parameter_grad_norm": 0.04236455634236336,
+          "seconds": 4.575647305000075,
+          "device": "CPU",
+          "teacher_output_used": false
+        },
+        {
+          "absolute_step": 49,
+          "group": "catwheel/0120",
+          "true_frame_l1": 0.06746374350041151,
+          "teacher_l1": null,
+          "weighted_loss": 0.06746374350041151,
+          "teacher_output_gradient_norm_sum": null,
+          "parameter_grad_norm": 0.059617843478918076,
+          "seconds": 4.774858569000116,
+          "device": "CPU",
+          "teacher_output_used": false
+        },
+        {
+          "absolute_step": 50,
+          "group": "mill/0204",
+          "true_frame_l1": 0.1462350646033883,
+          "teacher_l1": null,
+          "weighted_loss": 0.1462350646033883,
+          "teacher_output_gradient_norm_sum": null,
+          "parameter_grad_norm": 0.06070204824209213,
+          "seconds": 4.916926621999664,
+          "device": "CPU",
+          "teacher_output_used": false
+        }
+      ],
+      "reload_identical": true,
+      "wall_s": 18.998732865999955,
+      "peak_rss_mib": 1952.75
+    },
+    "standalone_regression": {
+      "supervision_detour": [
+        24.58942412223447,
+        0.6572507917881012
+      ],
+      "supervision": [
+        24.56494024474571,
+        0.6565826396147411
+      ],
+      "film_kd": [
+        24.61580382925237,
+        0.6569967945416768
+      ],
+      "farneback": [
+        28.527316767167523,
+        0.7524156828721364
+      ]
+    },
+    "excluded_teacher_diagnostic_calls": 1,
+    "holdout_candidate": {
+      "id": "sturgeon",
+      "original_sha256": "25edb02ab9028e15139a408ddf61022d7a0e0fdd855211feaa625939b3416423",
+      "role": "final_holdout_candidate_never_train",
+      "source": "https://commons.wikimedia.org/w/index.php?title=File%3ASturgeon%27s+Mill+-+August+2025+-+Sarah+Stierch+11.webm&oldid=1187788751",
+      "third_party_visual_rights_review": "pending"
+    },
+    "tile_context_regression": {
+      "n": 15,
+      "step": 47,
+      "mean": {
+        "overlap": [
+          24.620036689654853,
+          0.6570348938306173
+        ],
+        "tiled": [
+          24.61580382925237,
+          0.6569967945416768
+        ],
+        "prior_registered_tiled": [
+          24.61580382925237,
+          0.6569967945416768
+        ],
+        "farneback": [
+          28.527316767167523,
+          0.7524156828721364
+        ]
+      },
+      "mean_overlap_s": 2.293478319733428,
+      "mean_tiled_s": 1.417350618000061
     },
     "gpu_steps": 0,
     "added_fees": 0

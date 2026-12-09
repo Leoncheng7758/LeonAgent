@@ -1894,5 +1894,261 @@
         "roi": 23.5638427734375
       }
     ]
+  },
+  "real_motion_0013_actual": {
+    "jst": "2026-12-10T00:24:23+09:00",
+    "source_acquisition": {
+      "verified": 11,
+      "intended": [
+        "block",
+        "pendulummacro",
+        "escalator",
+        "woodchipper",
+        "ceiling",
+        "crossing",
+        "newton",
+        "braid",
+        "caterpillar",
+        "lophocampa",
+        "ampulex",
+        "stilt",
+        "sturgeon"
+      ],
+      "issues": [
+        {
+          "source": "braid",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "stilt",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        }
+      ],
+      "rate_limit": null
+    },
+    "source_count": 4,
+    "total_candidates": 152,
+    "screen_dispositions": {
+      "visual_rejected": 58,
+      "near_duplicate": 39,
+      "low_motion": 36,
+      "admitted": 8,
+      "cut_or_excess_motion": 11
+    },
+    "screen_cpu_s": 14.469219613999485,
+    "observed_acceptance_s": 551.3623700141907,
+    "supervision_groups_new": 8,
+    "supervision_groups_total": 79,
+    "source_total": 34,
+    "teacher_calls": 16,
+    "teacher_mean_cpu_s": 0.9834866985000019,
+    "teacher_qa_s": 0.03573691443750704,
+    "teacher_decisions": {
+      "auto_reject": 10,
+      "admit": 5,
+      "visual_reject": 1
+    },
+    "teacher_rejection_reasons": {
+      "psnr_below_28": 9,
+      "ssim_below_0.90": 9,
+      "motion_roi_psnr_below_21": 2
+    },
+    "kd_admitted_new": 5,
+    "kd_admitted_from_sources": 1,
+    "kd_admitted_total": 21,
+    "actual_cpu_kd": 5,
+    "actual_paired_cpu": 5,
+    "active_s": {
+      "film_kd": 25.129645774000892,
+      "supervision": 24.121005454000624
+    },
+    "last_step": 52,
+    "excluded_teacher_diagnostic_calls": 1,
+    "holdout_candidate": {
+      "id": "sturgeon",
+      "original_sha256": "25edb02ab9028e15139a408ddf61022d7a0e0fdd855211feaa625939b3416423",
+      "role": "final_holdout_candidate_never_train",
+      "source": "https://commons.wikimedia.org/w/index.php?title=File%3ASturgeon%27s+Mill+-+August+2025+-+Sarah+Stierch+11.webm&oldid=1187788751",
+      "third_party_visual_rights_review": "pending"
+    },
+    "tile_context_regression": {
+      "n": 15,
+      "step": 47,
+      "mean": {
+        "overlap": [
+          24.620036689654853,
+          0.6570348938306173
+        ],
+        "tiled": [
+          24.61580382925237,
+          0.6569967945416768
+        ],
+        "prior_registered_tiled": [
+          24.61580382925237,
+          0.6569967945416768
+        ],
+        "farneback": [
+          28.527316767167523,
+          0.7524156828721364
+        ]
+      },
+      "mean_overlap_s": 2.293478319733428,
+      "mean_tiled_s": 1.417350618000061
+    },
+    "gpu_steps": 0,
+    "added_fees": 0,
+    "source_files": [
+      {
+        "id": "escalator",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AThe+World%27s+Shortest+Escalators%3F.webm&oldid=1283421843",
+        "author": "Thomas Farley",
+        "license": "CC0-1.0",
+        "original_sha1": "8082c2b70d349f34daf0007b91deb0549dab53d7",
+        "original_sha256": "8f33d4f74eb1ea639248195d2b4016bd4e2cac1fe7c16f6f0c05d06ce4ba4d41"
+      },
+      {
+        "id": "ceiling",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ACeiling+Fan.webm&oldid=1297708505",
+        "author": "Valine00",
+        "license": "CC0-1.0",
+        "original_sha1": "3f179dfd2c53fadbe7e0ea08af8797033fd1ff6b",
+        "original_sha256": "723758f11a2d714308e2fc008f15ac84dc982644fdfcf6a3367795201b104878"
+      },
+      {
+        "id": "caterpillar",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ACaterpillar+ingesting+leaf.webm&oldid=851504573",
+        "author": "Gionathan Diani",
+        "license": "CC0-1.0",
+        "original_sha1": "89ea05f3dbe08e03cd04d77e396442f6b8a384b9",
+        "original_sha256": "8d12656f1dbd44de3ceb76e35d2ac40d539590dbef66803d6be87b6dc3e8eb28"
+      },
+      {
+        "id": "lophocampa",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ALophocampa+caryae%2C+2015-09-22%2C+Homewood+Cemetery%2C+Pittsburgh%2C+01.webm&oldid=1036663784",
+        "author": "Cbaile19",
+        "license": "CC0-1.0",
+        "original_sha1": "6187544b8313a4abdfbc48f4f2b7e797781f98d7",
+        "original_sha256": "df7366fed9d1ce823e2fb8003e31138d15f08d243d5d936198fe3077e246f3a6"
+      }
+    ],
+    "teacher_admitted": [
+      {
+        "id": "lophocampa/0060_half",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ALophocampa+caryae%2C+2015-09-22%2C+Homewood+Cemetery%2C+Pittsburgh%2C+01.webm&oldid=1036663784",
+        "source_sha256": "df7366fed9d1ce823e2fb8003e31138d15f08d243d5d936198fe3077e246f3a6",
+        "license": "CC0-1.0",
+        "teacher_prediction_sha256": "3046de5ffe6641f930e6baa8d804e5dc19c7856bdb9805256e9529ae1247939b",
+        "psnr": 29.64168930053711,
+        "ssim": 0.9500450491905212,
+        "roi": 24.883508682250977
+      },
+      {
+        "id": "lophocampa/0156_half",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ALophocampa+caryae%2C+2015-09-22%2C+Homewood+Cemetery%2C+Pittsburgh%2C+01.webm&oldid=1036663784",
+        "source_sha256": "df7366fed9d1ce823e2fb8003e31138d15f08d243d5d936198fe3077e246f3a6",
+        "license": "CC0-1.0",
+        "teacher_prediction_sha256": "db0d9557881ca75360411ad459339445d77b496c648bc94b0402b231110a0d47",
+        "psnr": 28.859365463256836,
+        "ssim": 0.931789755821228,
+        "roi": 22.104820251464844
+      },
+      {
+        "id": "lophocampa/0240_half",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ALophocampa+caryae%2C+2015-09-22%2C+Homewood+Cemetery%2C+Pittsburgh%2C+01.webm&oldid=1036663784",
+        "source_sha256": "df7366fed9d1ce823e2fb8003e31138d15f08d243d5d936198fe3077e246f3a6",
+        "license": "CC0-1.0",
+        "teacher_prediction_sha256": "1a10ccb0fac0afec01e71f186f50e197c1b9038eba21867072e518d967ee68ad",
+        "psnr": 32.36687469482422,
+        "ssim": 0.9572710990905762,
+        "roi": 27.08146095275879
+      },
+      {
+        "id": "lophocampa/0360_half",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ALophocampa+caryae%2C+2015-09-22%2C+Homewood+Cemetery%2C+Pittsburgh%2C+01.webm&oldid=1036663784",
+        "source_sha256": "df7366fed9d1ce823e2fb8003e31138d15f08d243d5d936198fe3077e246f3a6",
+        "license": "CC0-1.0",
+        "teacher_prediction_sha256": "9f1a9a7b5884c4be194ee5e97c0ff157a79a9b4a26decec4269240968c0cf562",
+        "psnr": 33.735870361328125,
+        "ssim": 0.9572264552116394,
+        "roi": 28.966209411621094
+      },
+      {
+        "id": "lophocampa/0432_half",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ALophocampa+caryae%2C+2015-09-22%2C+Homewood+Cemetery%2C+Pittsburgh%2C+01.webm&oldid=1036663784",
+        "source_sha256": "df7366fed9d1ce823e2fb8003e31138d15f08d243d5d936198fe3077e246f3a6",
+        "license": "CC0-1.0",
+        "teacher_prediction_sha256": "cf6e8ee712a6a958ee336e1f19a38f013e890a51d232f6b0e4956142fa348bcd",
+        "psnr": 32.21623992919922,
+        "ssim": 0.9465063214302063,
+        "roi": 29.496070861816406
+      }
+    ],
+    "excluded_sources": [
+      {
+        "id": "block",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AFrictionOnBlock.webm&oldid=1177121592",
+        "author": "TheMonkeyEatsBananas",
+        "license": "CC0-1.0",
+        "original_sha1": "78661d962fb7f92ae46ec718359a60e63f0c6b74",
+        "original_sha256": "169eeb7ba66405d7aafb0ebcfc6d2334cbb62affc9ac750fc3c85becbd3ac2cc",
+        "isolation_reason": "illustration, not verified real footage"
+      },
+      {
+        "id": "pendulummacro",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AMechanical+movement+of+pendulum+clock.webm&oldid=1138368179",
+        "author": "Darklanlan",
+        "license": "CC0-1.0",
+        "original_sha1": "1f3b63e6742f38c331a81bb2e872597b9e394c96",
+        "original_sha256": "069d9a266f584f14f009a2bc7d2e7fbc20cc87bdffebb8be87573ca939d2eb8b",
+        "isolation_reason": "existing SHA256 or protected eval author"
+      },
+      {
+        "id": "woodchipper",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWoodchipper.webm&oldid=799824862",
+        "author": "Wikideas1",
+        "license": "CC0-1.0",
+        "original_sha1": "d6d96d53ca41e321b9b8dabe18e86ed18b746ca2",
+        "original_sha256": "3c9426ad36a418c60f07bebe71ee45f76ad7a42c0d3ef0a53a232759e67c7e8a",
+        "isolation_reason": "existing SHA256 or protected eval author"
+      },
+      {
+        "id": "crossing",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ARailway+crossing+near+Woodville.webm&oldid=809066277",
+        "author": "Tom Ackroyd",
+        "license": "CC0-1.0",
+        "original_sha1": "0838006aac7d2dcbcddde6cca3c732a3701e41c9",
+        "original_sha256": "e313c149179fd511a0ed452f96a1e18a64f7948c72d49367b851d01537a865ba",
+        "isolation_reason": "existing SHA256 or protected eval author"
+      },
+      {
+        "id": "newton",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3APendolo+di+Newton+a+3+sferette+rallentato.webm&oldid=1084983486",
+        "author": "Riccardo Ottanta",
+        "license": "CC0-1.0",
+        "original_sha1": "f262ca8e15433d6822fa4a4ac09a4345f6913c3a",
+        "original_sha256": "e479935d838a8f1fec227beac1f672ab8639734d23477f0a63b0d7cb77945c7f",
+        "isolation_reason": "existing SHA256 or protected eval author"
+      },
+      {
+        "id": "ampulex",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AAmpulex+20250924+141039.webm&oldid=1311173351",
+        "author": "L. Shyamal",
+        "license": "CC0-1.0",
+        "original_sha1": "08beb5c8e8a132df508e610fa3b128439095fba2",
+        "original_sha256": "3f827f328d1cd01e1a4971f39c0cd68e406b784dcd5a59d1bcfc009a0e9ebcd3",
+        "isolation_reason": "existing SHA256 or protected eval author"
+      },
+      {
+        "id": "sturgeon",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ASturgeon%27s+Mill+-+August+2025+-+Sarah+Stierch+11.webm&oldid=1187788751",
+        "author": "Missvain",
+        "license": "CC0-1.0",
+        "original_sha1": "6273c4ba258b781b0ecb7250aaf23d79591eea37",
+        "original_sha256": "25edb02ab9028e15139a408ddf61022d7a0e0fdd855211feaa625939b3416423",
+        "isolation_reason": "prospective final holdout; no inspection/model scoring or training"
+      }
+    ]
   }
 }
