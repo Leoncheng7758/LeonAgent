@@ -1,0 +1,68 @@
+"""Pinned CPU FILM black-box output generation and immutable candidate cache."""
+import json,hashlib,statistics,time
+from film_base import tf,sha,metric,WEIGHT,REV,F,np,Image
+from pathlib import Path as P
+tf.config.set_visible_devices([], 'GPU')
+tf.config.threading.set_inter_op_parallelism_threads(1)
+tf.config.threading.set_intra_op_parallelism_threads(3)
+assert sha(P('film_cpu/film.tgz'))==WEIGHT
+ROOT=P('film_real');OUT=ROOT/'cache';OUT.mkdir(parents=True,exist_ok=True)
+d=json.loads(P('real_verified.json').read_text())
+hold={r['sha256'] for r in json.loads(P('old/holdout/sources.json').read_text())}
+assert len(d)==len({r['id'] for r in d})==1
+items={}
+from screen import ph
+seen_ph=[]
+seen_hash=set()
+for r in d:
+    assert r['source_sha256'] not in hold and r['license']=='CC0-1.0'
+    path=P(r.pop('input_dir'))
+    ims=[]
+    for n in F:
+        assert sha(path/n)==r['files'][n]
+        ims.append(np.array(Image.open(path/n).convert('RGB')))
+    assert len(set(r['files'].values()))==3
+    z=np.stack([ph(im) for im in ims])
+    assert not any((z!=other).sum()/z.size<.085 for other in seen_ph),r['id']
+    f=tuple(r['files'][n] for n in F);assert f not in seen_hash
+    seen_hash.add(f);seen_ph.append(z)
+    items[r['id']]=(r,path)
+start=time.perf_counter()
+with tf.device('/CPU:0'): net=tf.saved_model.load('film_cpu/model')
+ledger=ROOT/'ledger.jsonl'
+rows=[json.loads(x) for x in ledger.read_text().splitlines()] if ledger.exists() else []
+keys={r['key'] for r in rows}
+with ledger.open('a') as f:
+ for rid,(r,p) in items.items():
+    key=hashlib.sha256(json.dumps([WEIGHT,r['source_sha256'],r['files'][F[0]],r['files'][F[2]],'.5',f'tensorflow-{tf.__version__}','uint8-rgb-256x256'],separators=(',',':')).encode()).hexdigest()
+    if key in keys:
+        assert sha(OUT/(key+'.png'))==next(r['prediction_sha256'] for r in rows if r['key']==key)
+        continue
+    keys.add(key)
+    a,y,b=[np.array(Image.open(p/n).convert('RGB')) for n in F]
+    then=time.perf_counter()
+    with tf.device('/CPU:0'):
+        im=net({'x0':tf.convert_to_tensor(a[None].astype('float32')/255),'x1':tf.convert_to_tensor(b[None].astype('float32')/255),'time':tf.constant([[0.5]],tf.float32)})['image']
+        assert '/device:CPU:' in im.device
+        z=im.numpy()[0]
+    elapsed=time.perf_counter()-then; assert z.shape==(256,256,3) and np.isfinite(z).all()
+    v=(np.clip(z,0,1)*255).round().astype('uint8');dest=OUT/(key+'.png');Image.fromarray(v).save(dest)
+    psnr,ssim=metric(v,y);mask=(np.abs(a.astype('int16')-b.astype('int16')).max(2)>22)
+    roi=float(-10*np.log10(max(1e-12,np.square((v[mask].astype('float32')-y[mask])/255).mean()))) if mask.any() else None
+    motion=.018<=mask.mean()<=.72 and max(np.abs(a.astype('int16')-y).mean(),np.abs(y.astype('int16')-b).mean())<=32
+    misses=[]
+    if psnr<28:misses.append('psnr_below_28')
+    if ssim<.90:misses.append('ssim_below_0.90')
+    if roi is None or roi<21:misses.append('motion_roi_psnr_below_21')
+    if not motion:misses.append('motion_or_cut_gate')
+    from cv2 import Laplacian, cvtColor, COLOR_RGB2GRAY, CV_32F
+    if min(Laplacian(cvtColor(x,COLOR_RGB2GRAY),CV_32F).var() for x in (a,y,b))<10:misses.append('blur') 
+    row=dict(**r,input_dir=str(p),key=key,prediction_sha256=sha(dest),inference_s=elapsed,psnr=psnr,ssim=ssim,roi=roi,motion=float(mask.mean()),motion_gate=bool(motion),reasons=misses,decision='await_visual' if not misses else 'auto_reject')
+    if not misses:
+        panels=Image.new('RGB',(1024,256))
+        for i,n in enumerate((a,y,v,b)):panels.paste(Image.fromarray(n),(i*256,0))
+        (ROOT/'review').mkdir(exist_ok=True)
+        panels.save(ROOT/'review'/(rid.replace('/','_')+'.jpg'),quality=91)
+    row['validation_cache_s']=time.perf_counter()-then-elapsed
+    f.write(json.dumps(row)+'\n');f.flush();rows.append(row); print(rid,psnr,ssim,roi,misses,flush=True)
+(ROOT/'run.json').write_text(json.dumps(dict(teacher=REV,archive_sha256=WEIGHT,tf_version=tf.__version__,device='CPU',calls=len(rows),sources=len({r['source_sha256'] for r in rows}),mean_inference_s=statistics.mean(r['inference_s'] for r in rows),mean_validation_cache_s=statistics.mean(r['validation_cache_s'] for r in rows),wall_s=time.perf_counter()-start,rows=rows),indent=2))

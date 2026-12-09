@@ -1328,5 +1328,49 @@
         "roi_psnr": 24.57868194580078
       }
     ]
+  },
+  "film_procedural_ablation": {
+    "jst": "2026-12-09T22:49:39+09:00",
+    "verified_new_real_source": 1,
+    "commons_429": 12,
+    "real_candidate_windows": 13,
+    "real_supervision_new": 1,
+    "real_supervision_total": 34,
+    "real_supervision_sources_total": 21,
+    "real_teacher_new": 0,
+    "real_teacher_total": 5,
+    "real_teacher_source_total": 4,
+    "actual_teacher_calls": 13,
+    "synthetic_inferences": 12,
+    "synthetic_approved": 2,
+    "synthetic_train_groups": 2,
+    "synthetic_compute_active_s": {
+      "film_kd": 12.98625542000002,
+      "supervision": 15.937896337999973
+    },
+    "synthetic_dispositions": {
+      "synthetic": {
+        "admit": 2,
+        "visual_reject": 3,
+        "auto_reject": 7
+      },
+      "real": {
+        "auto_reject": 1
+      }
+    },
+    "real_tile_assessment": "auto_reject",
+    "real_film_psnr": 15.80178451538086,
+    "real_film_ssim": 0.5369074940681458,
+    "real_film_roi": 13.572404861450195,
+    "added_fees": 0,
+    "gpu_steps": 0,
+    "real_source": {
+      "id": "waterwheel",
+      "source": "https://commons.wikimedia.org/w/index.php?title=File%3ASteamship+%22N.+V.+Gogol%22%2C+paddle+wheel.webm&oldid=997945959",
+      "author": "Pansosh",
+      "license": "CC0-1.0",
+      "original_sha256": "850fad908177393fd7890b63432f5d411edb016de26566dfdee3d5180f190210",
+      "original_sha1": "4bb8e39ecf184d045785db50d612ce40818d1fa6"
+    }
   }
 }

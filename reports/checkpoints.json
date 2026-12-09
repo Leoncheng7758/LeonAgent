@@ -156,5 +156,31 @@
     "parent_optimizer_sha256": "b988a05ed03760eb094fd78ccb9acd7b1ecc52487becd2457f85e81406f2dd70",
     "reloaded_identical": true,
     "private_archive": true
+  },
+  {
+    "profile": "film_original_synthetic_ablation_film_kd",
+    "private_archive": true,
+    "step": 38,
+    "weights_file": "LeonFrame_V01_film_kd_Step38_Weights.pt",
+    "optimizer_rng_cursor_file": "LeonFrame_V01_film_kd_Step38_Resume.pt",
+    "sha256": {
+      "weights": "7c1177883ba0b5c1b6ea7341251c89c3e7d9094ca681c6c6423cba3e0deb5ff8",
+      "optimizer_rng_cursor": "c13128b9e76bf28801af531e1e94495e1c6b7044675db59c94433a0a4de0681f"
+    },
+    "parent_weights_sha256": "7239870221d6d6c7f279011a747811c7082825c984c3ea50b374cfde2ce8776b",
+    "reloaded_identical": true
+  },
+  {
+    "profile": "film_original_synthetic_ablation_supervision",
+    "private_archive": true,
+    "step": 38,
+    "weights_file": "LeonFrame_V01_supervision_Step38_Weights.pt",
+    "optimizer_rng_cursor_file": "LeonFrame_V01_supervision_Step38_Resume.pt",
+    "sha256": {
+      "weights": "fa1874ac8bd6429b644ac19f9f102cb2f5e41618ee7d9716b309e220b9c98757",
+      "optimizer_rng_cursor": "e984a434ff07b5153b2a8d61565085883185a6f6117f7a3332c42334247d6024"
+    },
+    "parent_weights_sha256": "b6b41179abde47d8ecc2403498924bd8ef77ea325f9cacf2ab610c4b2ab376da",
+    "reloaded_identical": true
   }
 ]
