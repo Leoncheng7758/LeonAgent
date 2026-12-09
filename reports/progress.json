@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-09T22:17:23+09:00",
-  "phase": "Controlled CPU rigid-motion ablation branch",
+  "jst": "2026-12-09T22:33:06+09:00",
+  "phase": "FILM internal black-box R&D distillation alongside matched supervision",
   "stats": {
     "by_scene": {
       "insect": {
@@ -811,5 +811,280 @@
     "highest_step_experimental": 39,
     "best_observed_psnr": "Step 31",
     "best_model_promoted_to_production": false
+  },
+  "official_film_rnd": {
+    "teacher": "google/film/TensorFlow2/film/1;Kaggle:1049",
+    "archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+    "tf_version": "2.19.1",
+    "device": "CPU",
+    "calls": 33,
+    "sources": 20,
+    "mean_inference_s": 1.8744879824242568,
+    "mean_validation_cache_s": 0.06642710612120274,
+    "wall_s": 66.62868340699993,
+    "film_admissions_cumulative": 5,
+    "admission_source_count": 4,
+    "disposition": {
+      "auto_reject": 26,
+      "already_admitted": 1,
+      "visual_reject": 2,
+      "admit": 4
+    },
+    "multi_reason_failure_counts": {
+      "psnr_below_28": 22,
+      "motion_roi_psnr_below_21": 19,
+      "ssim_below_0.90": 20
+    },
+    "real_supervision_groups": 33,
+    "independent_supervision_sources": 20,
+    "new_raw_sources": 0,
+    "teacher_samples_used": 5,
+    "cpu_supervision_new_steps": 5,
+    "cpu_kd_new_steps": 5,
+    "gpu_steps": 0,
+    "gpu_seconds": 0,
+    "paid_cost": 0,
+    "matched_runs": {
+      "film_kd": {
+        "smoke": {
+          "mode": "film_kd",
+          "parent_step": 31,
+          "parent_weights_sha256": "a7b035a03c957e92a696684336cf2e87af7235c86bd523e542febd4ceef0b4ea",
+          "parent_optimizer_sha256": "4fdd1c1894d458939cbce0adb49c5ea8723098838163a14b1de87caa31488c1e",
+          "absolute_step": 32,
+          "actual_new_steps": 1,
+          "weights": "LeonFrame_V01_film_kd_Step32_Weights.pt",
+          "resume": "LeonFrame_V01_film_kd_Step32_Resume.pt",
+          "sha256": {
+            "weights": "6ed807ecd97506ed408e1c31d35a95386449b7012c1fd81f7dfffdd919d286f7",
+            "optimizer_rng_cursor": "202d6b79e61a72f95e510adecd1705e82d53ef5daa9c0bb4b819ec16161181a7"
+          },
+          "runs": [
+            {
+              "absolute_step": 32,
+              "group": "flipdot/0304",
+              "true_frame_l1": 0.01861845632083714,
+              "teacher_l1": 0.007937567366752774,
+              "weighted_loss": 0.014613123144954443,
+              "teacher_output_gradient_norm_sum": 0.002392073831288144,
+              "parameter_grad_norm": 0.15843579173088074,
+              "seconds": 4.562046693999946,
+              "device": "CPU",
+              "teacher_output_used": true
+            }
+          ],
+          "reload_identical": true,
+          "wall_s": 10.512904993000006,
+          "peak_rss_mib": 1973.66796875
+        },
+        "continuation": {
+          "mode": "film_kd",
+          "parent_step": 32,
+          "parent_weights_sha256": "6ed807ecd97506ed408e1c31d35a95386449b7012c1fd81f7dfffdd919d286f7",
+          "parent_optimizer_sha256": "202d6b79e61a72f95e510adecd1705e82d53ef5daa9c0bb4b819ec16161181a7",
+          "absolute_step": 36,
+          "actual_new_steps": 4,
+          "weights": "LeonFrame_V01_film_kd_Step36_Weights.pt",
+          "resume": "LeonFrame_V01_film_kd_Step36_Resume.pt",
+          "sha256": {
+            "weights": "7239870221d6d6c7f279011a747811c7082825c984c3ea50b374cfde2ce8776b",
+            "optimizer_rng_cursor": "7c5bd5746c5898683ca0bb67e02c16d3b6c23b110fc67f628c62e0bd0bdbd5be"
+          },
+          "runs": [
+            {
+              "absolute_step": 33,
+              "group": "chipper/0000",
+              "true_frame_l1": 0.037187462323345244,
+              "teacher_l1": 0.02969051490072161,
+              "weighted_loss": 0.034376106690615416,
+              "teacher_output_gradient_norm_sum": 0.002391988644376397,
+              "parameter_grad_norm": 0.08655458688735962,
+              "seconds": 4.521204678000004,
+              "device": "CPU",
+              "teacher_output_used": true
+            },
+            {
+              "absolute_step": 34,
+              "group": "chipper/0288",
+              "true_frame_l1": 0.03423161886166781,
+              "teacher_l1": 0.026340517215430737,
+              "weighted_loss": 0.03127245500218123,
+              "teacher_output_gradient_norm_sum": 0.0023919642553664744,
+              "parameter_grad_norm": 0.09307187050580978,
+              "seconds": 4.805880348999949,
+              "device": "CPU",
+              "teacher_output_used": true
+            },
+            {
+              "absolute_step": 35,
+              "group": "gearshot/0080",
+              "true_frame_l1": 0.02315530553460121,
+              "teacher_l1": 0.019225380732677877,
+              "weighted_loss": 0.021681583835743368,
+              "teacher_output_gradient_norm_sum": 0.0023912886099424213,
+              "parameter_grad_norm": 0.12793372571468353,
+              "seconds": 6.139050476999955,
+              "device": "CPU",
+              "teacher_output_used": true
+            },
+            {
+              "absolute_step": 36,
+              "group": "kite/0080",
+              "true_frame_l1": 0.05828655255027115,
+              "teacher_l1": 0.05573726806323975,
+              "weighted_loss": 0.057330570882186294,
+              "teacher_output_gradient_norm_sum": 0.002392073831288144,
+              "parameter_grad_norm": 0.12724781036376953,
+              "seconds": 7.090211337000028,
+              "device": "CPU",
+              "teacher_output_used": true
+            }
+          ],
+          "reload_identical": true,
+          "wall_s": 32.369138715000076,
+          "peak_rss_mib": 1962.40625
+        }
+      },
+      "supervision": {
+        "smoke": {
+          "mode": "supervision",
+          "parent_step": 31,
+          "parent_weights_sha256": "a7b035a03c957e92a696684336cf2e87af7235c86bd523e542febd4ceef0b4ea",
+          "parent_optimizer_sha256": "4fdd1c1894d458939cbce0adb49c5ea8723098838163a14b1de87caa31488c1e",
+          "absolute_step": 32,
+          "actual_new_steps": 1,
+          "weights": "LeonFrame_V01_supervision_Step32_Weights.pt",
+          "resume": "LeonFrame_V01_supervision_Step32_Resume.pt",
+          "sha256": {
+            "weights": "a3830db7166f11d6f0fee937b5f8af0759b611506f78b7d7236dce39b2ab91db",
+            "optimizer_rng_cursor": "b988a05ed03760eb094fd78ccb9acd7b1ecc52487becd2457f85e81406f2dd70"
+          },
+          "runs": [
+            {
+              "absolute_step": 32,
+              "group": "flipdot/0304",
+              "true_frame_l1": 0.01861845632083714,
+              "teacher_l1": null,
+              "weighted_loss": 0.01861845632083714,
+              "teacher_output_gradient_norm_sum": null,
+              "parameter_grad_norm": 0.10663226246833801,
+              "seconds": 6.574251842999956,
+              "device": "CPU",
+              "teacher_output_used": false
+            }
+          ],
+          "reload_identical": true,
+          "wall_s": 12.413154635000069,
+          "peak_rss_mib": 1957.55078125
+        },
+        "continuation": {
+          "mode": "supervision",
+          "parent_step": 32,
+          "parent_weights_sha256": "a3830db7166f11d6f0fee937b5f8af0759b611506f78b7d7236dce39b2ab91db",
+          "parent_optimizer_sha256": "b988a05ed03760eb094fd78ccb9acd7b1ecc52487becd2457f85e81406f2dd70",
+          "absolute_step": 36,
+          "actual_new_steps": 4,
+          "weights": "LeonFrame_V01_supervision_Step36_Weights.pt",
+          "resume": "LeonFrame_V01_supervision_Step36_Resume.pt",
+          "sha256": {
+            "weights": "b6b41179abde47d8ecc2403498924bd8ef77ea325f9cacf2ab610c4b2ab376da",
+            "optimizer_rng_cursor": "15a97894af41c2f3507477df45a70b64ff8f0f2aa267c9d23a1b342cc13413ee"
+          },
+          "runs": [
+            {
+              "absolute_step": 33,
+              "group": "chipper/0000",
+              "true_frame_l1": 0.03725510963704437,
+              "teacher_l1": null,
+              "weighted_loss": 0.03725510963704437,
+              "teacher_output_gradient_norm_sum": null,
+              "parameter_grad_norm": 0.07900025695562363,
+              "seconds": 6.260329039999988,
+              "device": "CPU",
+              "teacher_output_used": false
+            },
+            {
+              "absolute_step": 34,
+              "group": "chipper/0288",
+              "true_frame_l1": 0.03435699502006173,
+              "teacher_l1": null,
+              "weighted_loss": 0.03435699502006173,
+              "teacher_output_gradient_norm_sum": null,
+              "parameter_grad_norm": 0.08903754502534866,
+              "seconds": 7.071531322000055,
+              "device": "CPU",
+              "teacher_output_used": false
+            },
+            {
+              "absolute_step": 35,
+              "group": "gearshot/0080",
+              "true_frame_l1": 0.023371548391878605,
+              "teacher_l1": null,
+              "weighted_loss": 0.023371548391878605,
+              "teacher_output_gradient_norm_sum": null,
+              "parameter_grad_norm": 0.12627102434635162,
+              "seconds": 4.989079923999952,
+              "device": "CPU",
+              "teacher_output_used": false
+            },
+            {
+              "absolute_step": 36,
+              "group": "kite/0080",
+              "true_frame_l1": 0.05830595048610121,
+              "teacher_l1": null,
+              "weighted_loss": 0.05830595048610121,
+              "teacher_output_gradient_norm_sum": null,
+              "parameter_grad_norm": 0.11930739879608154,
+              "seconds": 5.975192666999874,
+              "device": "CPU",
+              "teacher_output_used": false
+            }
+          ],
+          "reload_identical": true,
+          "wall_s": 32.89644022399989,
+          "peak_rss_mib": 1957.05078125
+        }
+      }
+    },
+    "regression_step32": {
+      "film_kd": [
+        24.54757493771365,
+        0.6552905758221944
+      ],
+      "supervision": [
+        24.494691955250573,
+        0.6545472502708435
+      ],
+      "step31": [
+        24.55575530567965,
+        0.6558766802151997
+      ],
+      "farneback": [
+        28.527316767167523,
+        0.7524156828721364
+      ]
+    },
+    "regression_step36": {
+      "film_kd": [
+        24.699850998055528,
+        0.6572789212067922
+      ],
+      "supervision": [
+        24.63611225290503,
+        0.656526247660319
+      ],
+      "step31": [
+        24.55575530567965,
+        0.6558766802151997
+      ],
+      "farneback": [
+        28.527316767167523,
+        0.7524156828721364
+      ]
+    },
+    "regression_windows": 15,
+    "commercial_release_cleared": false,
+    "owner_approved_internal_rnd": true,
+    "approved_jst": "2026-12-09T22:26:48+09:00"
   }
 }

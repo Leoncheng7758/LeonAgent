@@ -1,3 +1,8 @@
+# 当前决定 | 2026-12-09T22:33:06+09:00
+用户已批准在 Apache-2.0 适用范围内，将[官方 Google FILM TensorFlow 2 v1](https://www.kaggle.com/models/google/film/TensorFlow2/film/1)用作 LeonFrame 的内部商用方向研发教师，仅缓存黑盒 RGB 输出，不向学生复制权重。历史报告中的内部训练禁入只反映过去状态，已被本决定取代。
+[Apache-2.0 正文](https://www.apache.org/licenses/LICENSE-2.0)及[精确官方模型卡](https://github.com/tensorflow/tfhub.dev/blob/master/assets/docs/google/models/film/1.md)随证据保存。压缩包 SHA-256 `f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2`。官方模型卡列 Vimeo-90K；培训素材第三方权利及发行适用的归属、通知、免责声明待最终 IP 审查。内部批准不是来自 Google 的额外许可，也不是法律结论。禁止将留出输入、未授权素材、FILM 原始权重或老师缓存公开在此仓库。其他教师的门槛不变。
+
+## 历史记录（内部禁入结论已更新）
 # 教师许可核查 | 2026-12-09
 
 项目采用四层准入：代码、指定权重、实际训练源、衍生学生商用。以下不是法律结论；这一轮均未进入商业训练。

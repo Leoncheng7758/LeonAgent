@@ -1,0 +1,18 @@
+{
+  "source": "https://www.kaggle.com/api/v1/models/list?search=google%2Ffilm",
+  "model": {
+    "ref": "google/film",
+    "author": "Google",
+    "url": "https://www.kaggle.com/models/google/film"
+  },
+  "instance": {
+    "id": 902,
+    "framework": "tensorFlow2",
+    "slug": "film",
+    "versionId": 1049,
+    "versionNumber": 1,
+    "licenseName": "Apache 2.0",
+    "downloadUrl": "/models/google/film/TensorFlow2/film/1/download",
+    "trainingData": []
+  }
+}

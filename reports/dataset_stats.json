@@ -1240,5 +1240,93 @@
     "unique_training_sources_project": 20,
     "branch_supervision_groups": 25,
     "formal_teacher_groups": 0
+  },
+  "official_film_rnd": {
+    "calls": 33,
+    "sources": 20,
+    "film_admissions_cumulative": 5,
+    "disposition": {
+      "auto_reject": 26,
+      "already_admitted": 1,
+      "visual_reject": 2,
+      "admit": 4
+    },
+    "multi_reason_failure_counts": {
+      "psnr_below_28": 22,
+      "motion_roi_psnr_below_21": 19,
+      "ssim_below_0.90": 20
+    },
+    "admission_source_count": 4,
+    "teacher_samples_used": 5,
+    "real_supervision_groups": 33,
+    "independent_supervision_sources": 20,
+    "new_raw_sources": 0,
+    "admitted": [
+      {
+        "id": "flipdot/0304",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File:Flip-dot-display_Slowmotion_video.webm&oldid=1249889002",
+        "source_sha256": "e197813cec96bc41190c351810fc976aca485148cad962d0ec48961b21e157f3",
+        "license": "CC0-1.0",
+        "author": "Ubahnverleih",
+        "teacher": "google/film/TensorFlow2/film/1;Kaggle:1049",
+        "archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+        "prediction_sha256": "54600bd2a0c19cd65b6f0ee93b80916b7a295dfee77109b5dea66c7f2651e845",
+        "psnr": 38.475406646728516,
+        "ssim": 0.9707262516021729,
+        "roi_psnr": 34.13051223754883
+      },
+      {
+        "id": "chipper/0000",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWoodchipper.webm&oldid=799824862",
+        "source_sha256": "3c9426ad36a418c60f07bebe71ee45f76ad7a42c0d3ef0a53a232759e67c7e8a",
+        "license": "CC0-1.0",
+        "author": "Wikideas1",
+        "teacher": "google/film/TensorFlow2/film/1;Kaggle:1049",
+        "archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+        "prediction_sha256": "7eae1e954d3069f54245a037f2eb787fb182c2b180332725c30ae2c99868abb3",
+        "psnr": 34.38430404663086,
+        "ssim": 0.9644903540611267,
+        "roi_psnr": 28.956005096435547
+      },
+      {
+        "id": "chipper/0288",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWoodchipper.webm&oldid=799824862",
+        "source_sha256": "3c9426ad36a418c60f07bebe71ee45f76ad7a42c0d3ef0a53a232759e67c7e8a",
+        "license": "CC0-1.0",
+        "author": "Wikideas1",
+        "teacher": "google/film/TensorFlow2/film/1;Kaggle:1049",
+        "archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+        "prediction_sha256": "fbc8f343be0fd296739e877d6f4b7693675ad498049f24ccfc8d8f487663ced5",
+        "psnr": 33.09437942504883,
+        "ssim": 0.9597242474555969,
+        "roi_psnr": 27.13323402404785
+      },
+      {
+        "id": "gearshot/0080",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AZeitlupenaufnahme+%28960+fps+nach+30+fps%2C+32-fach%29+des+Antriebszahnrads+%28Motorachse%29+eines+Uhrwerks+mit+modifizierter+Ansteuerung+der+Spule+%281-1-1-1+Tastverh%C3%A4ltnis%29.webm&oldid=1189545986",
+        "source_sha256": "8b5b7d51e6018be20c531c91189946525a3d9ea624467ef1abe948d1dd3e3aef",
+        "license": "CC0-1.0",
+        "author": "Bitschieber",
+        "teacher": "google/film/TensorFlow2/film/1;Kaggle:1049",
+        "archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+        "prediction_sha256": "dea1718279a3159b8133f7eff7225581a66b921dc8b73693eeb821908cd76f91",
+        "psnr": 36.77814865112305,
+        "ssim": 0.981430172920227,
+        "roi_psnr": 28.288557052612305
+      },
+      {
+        "id": "kite/0080",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3A22+August+2026+%28Kite-flying%29.webm&oldid=1297315107",
+        "source_sha256": "74872c314ff196226683f24d426c2e80c31216df7cfdab7042a3e7d39fe7528c",
+        "license": "CC0-1.0",
+        "author": "NoPhysicist",
+        "teacher": "google/film/TensorFlow2/film/1;Kaggle:1049",
+        "archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+        "prediction_sha256": "77f745856a6e231fefa62ff64ba13e8e05c07d127a3665af03c0ec4a9c169e08",
+        "psnr": 30.384471893310547,
+        "ssim": 0.9348203539848328,
+        "roi_psnr": 24.57868194580078
+      }
+    ]
   }
 }
