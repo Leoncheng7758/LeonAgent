@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-09T21:48:26+09:00",
-  "phase": "CPU FP32 supervised continuation (new licensed samples only)",
+  "jst": "2026-12-09T22:17:23+09:00",
+  "phase": "Controlled CPU rigid-motion ablation branch",
   "stats": {
     "by_scene": {
       "insect": {
@@ -646,5 +646,170 @@
       "visual_pass_research_only": 1
     },
     "current_session_zero_fees": true
+  },
+  "cpu_rigid_motion_round": {
+    "base_step": 31,
+    "branch": "rigid_motion",
+    "result": {
+      "step": 33,
+      "weights_file": "LeonFrame_V01_CPU_Rigid_Step33_Weights.pt",
+      "weights_sha256": "be81a0cfc488b9a6aec7567ebe306a3c912056c2633776e4bf52ccb848ad7464",
+      "optimizer_rng_cursor_file": "LeonFrame_V01_CPU_Rigid_Step33_Resume_State.pt",
+      "optimizer_resume_sha256": "3fc8a8d1204afbe93ce834e3fe475cd3232e0bbfba337b1bba65bf29622cdfaf",
+      "dataset_sha256": "059927243aaa199ec0aae769fb5ef1d4b23db3683536796bfa8c130c1dd30195",
+      "new_history": [
+        {
+          "step": 32,
+          "group": "newton/0064",
+          "loss": 0.011738939967472106,
+          "grad_norm": 0.27602601051330566,
+          "seconds": 6.944909555000095,
+          "device": "CPU",
+          "kd": false
+        },
+        {
+          "step": 33,
+          "group": "newton/0368",
+          "loss": 0.013316920900251716,
+          "grad_norm": 0.2617802619934082,
+          "seconds": 7.583624421999957,
+          "device": "CPU",
+          "kd": false
+        }
+      ],
+      "actual_new_steps": 2,
+      "supervised_groups_total": 25,
+      "supervised_sources_total": 15,
+      "active_s": 14.528533977000052,
+      "mean_step_s": 7.264266988500026,
+      "wall_s": 22.48406302300009,
+      "visible_cpus": 9,
+      "threads": 4,
+      "peak_rss_mib": 1958.109375,
+      "reloaded_identical": true
+    },
+    "evaluation": {
+      "step31": [
+        24.55575530567965,
+        0.6558766802151997
+      ],
+      "step39": [
+        24.127056487324587,
+        0.646497784058253
+      ],
+      "after": [
+        24.498208383487146,
+        0.6557272513707478
+      ],
+      "farneback": [
+        28.527316767167523,
+        0.7524156828721364
+      ]
+    },
+    "scene_metrics": {
+      "insect": {
+        "step31": [
+          19.19226231304822,
+          0.5187777380148569
+        ],
+        "step39": [
+          19.192633768123777,
+          0.513993501663208
+        ],
+        "after": [
+          19.19385343269825,
+          0.5184046824773153
+        ],
+        "farneback": [
+          21.153395874461356,
+          0.6700762708981832
+        ]
+      },
+      "mobile": {
+        "step31": [
+          26.653578100588245,
+          0.8979202508926392
+        ],
+        "step39": [
+          26.61911507838537,
+          0.8939168850580851
+        ],
+        "after": [
+          26.656276780410273,
+          0.8983900944391886
+        ],
+        "farneback": [
+          31.697022004865026,
+          0.954212506612142
+        ]
+      },
+      "pool": {
+        "step31": [
+          38.82663667147144,
+          0.9460004766782125
+        ],
+        "step39": [
+          36.73594401820333,
+          0.919472893079122
+        ],
+        "after": [
+          38.5323202739521,
+          0.9442261656125387
+        ],
+        "farneback": [
+          46.44129396086913,
+          0.9379193584124247
+        ]
+      },
+      "sands": {
+        "step31": [
+          22.764905416280413,
+          0.5449754993120829
+        ],
+        "step39": [
+          22.745503937917807,
+          0.5359397828578949
+        ],
+        "after": [
+          22.7659474260343,
+          0.5448717872301737
+        ],
+        "farneback": [
+          27.959251078432853,
+          0.7973559101422628
+        ]
+      },
+      "water": {
+        "step31": [
+          15.341394027009924,
+          0.3717094361782074
+        ],
+        "step39": [
+          15.342085633992651,
+          0.3691658576329549
+        ],
+        "after": [
+          15.342644004340796,
+          0.37274352709452313
+        ],
+        "farneback": [
+          15.385620917209254,
+          0.40251436829566956
+        ]
+      }
+    },
+    "holdout_windows": 15,
+    "holdout_sources": 5,
+    "supervision_groups_project_total": 33,
+    "supervision_sources_project_total": 20,
+    "new_formal_teacher_groups": 0,
+    "new_distillation_steps": 0,
+    "new_teacher_calls": 0,
+    "gpu_seconds": 0,
+    "gpu_steps": 0,
+    "added_cost": 0,
+    "highest_step_experimental": 39,
+    "best_observed_psnr": "Step 31",
+    "best_model_promoted_to_production": false
   }
 }

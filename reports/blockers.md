@@ -43,3 +43,5 @@ RIFE 4.25-lite 实际 CPU 可运行，最初严格加载报额外键，已按作
 ## 2026-12-09T21:48:26+09:00
 - Free GPU still requires a verified sign-in or positive device result; no repeated request. Use current CPU Step 39 split checkpoint rather than the earlier Notebook baseline if continuing on a verified free GPU.
 - No commercial FILM authorization advance. CPU supervision continues. Still below the optical-flow benchmark. Do not count code, repeated windows or commercial-gated cached targets toward production.
+
+- 2026-12-09T22:17:23+09:00: More independent rigid-motion footage needed. Mixed edited splits and uncertain third-party designs remain excluded. Formal FILM distillation has no new authorization; Colab/Kaggle access still unconfirmed. Deadline unchanged; do not infer production readiness from training count or repeatedly evaluated clips.

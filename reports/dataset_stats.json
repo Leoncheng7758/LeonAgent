@@ -1141,5 +1141,104 @@
       }
     ],
     "new_formal_teacher_groups": 0
+  },
+  "cpu_rigid_motion_round": {
+    "admissions": {
+      "rows": [
+        {
+          "id": "newton/0064",
+          "status": "admitted",
+          "license": "CC0-1.0",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3APendolo+di+Newton+a+3+sferette+rallentato.webm&oldid=1084983486",
+          "author": "Riccardo Ottanta",
+          "source_sha256": "e479935d838a8f1fec227beac1f672ab8639734d23477f0a63b0d7cb77945c7f",
+          "source_sha1": "f262ca8e15433d6822fa4a4ac09a4345f6913c3a",
+          "files": {
+            "F0.png": "2d3245bc73109c76d226962f8b6ad5f6c7a504777d8f6f932c81dd89f21a43ba",
+            "F1.png": "8af0e0b521f900fd7fb9618750ab0c4c863c94cd60986e871205ef5c0e04d71b",
+            "F2.png": "0eeada01adbb720b02ea898ac691ccbc5c7d4d98ead48f048a06b7bdd75b8481"
+          },
+          "frames_20fps": [
+            64,
+            68,
+            72
+          ],
+          "modifications": "crop, resize, fps resample, no audio"
+        },
+        {
+          "id": "newton/0368",
+          "status": "admitted",
+          "license": "CC0-1.0",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3APendolo+di+Newton+a+3+sferette+rallentato.webm&oldid=1084983486",
+          "author": "Riccardo Ottanta",
+          "source_sha256": "e479935d838a8f1fec227beac1f672ab8639734d23477f0a63b0d7cb77945c7f",
+          "source_sha1": "f262ca8e15433d6822fa4a4ac09a4345f6913c3a",
+          "files": {
+            "F0.png": "5f56a179ccc5b1905f78a3813abdcff64391d47941b4555f84dbd6978ccf09b2",
+            "F1.png": "ef95641b3d679f4d6a4d9ccdae0a694b5f0a702652b1c10d2332bedac2300cc0",
+            "F2.png": "347d2bcd497dcf9f829b5da95afcd3a6e90b8df31275f839c5f12b2bc5b4c00d"
+          },
+          "frames_20fps": [
+            368,
+            372,
+            376
+          ],
+          "modifications": "crop, resize, fps resample, no audio"
+        }
+      ],
+      "status_counts": {
+        "visual_rejected": 20,
+        "near_duplicate": 45,
+        "admitted": 2,
+        "low_motion": 19,
+        "cut_or_excess_motion": 1
+      },
+      "resources": [
+        {
+          "id": "newton",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3APendolo+di+Newton+a+3+sferette+rallentato.webm&oldid=1084983486",
+          "decoded": 460,
+          "candidate_count": 29,
+          "screen_s": 1.0590031649999219,
+          "acquire_s": 19.523902450999913,
+          "license": "CC0-1.0",
+          "original_sha1": "f262ca8e15433d6822fa4a4ac09a4345f6913c3a",
+          "original_sha256": "e479935d838a8f1fec227beac1f672ab8639734d23477f0a63b0d7cb77945c7f"
+        },
+        {
+          "id": "robot",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3ARobot+Humanoide%2C+Robotics+Creators+Bolivia.webm&oldid=1299986968",
+          "decoded": 460,
+          "candidate_count": 29,
+          "screen_s": 7.238815378000027,
+          "acquire_s": 22.57204065399992,
+          "license": "CC0-1.0",
+          "original_sha1": "30d01bb9d3b46e022a9c09635f1f6194eb52d7e2",
+          "original_sha256": "4b9edad7dbdf80330a7461a09548f2c7ec456e04aa272123c635b49c416da16e"
+        },
+        {
+          "id": "robotics",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3ARobotik-schalten-elektrischer-verbraucher-und-sensorerfassung.webm&oldid=899840068",
+          "decoded": 460,
+          "candidate_count": 29,
+          "screen_s": 1.1808168069999283,
+          "acquire_s": 29.4747121339999,
+          "license": "CC0-1.0",
+          "original_sha1": "ad6ec1865ea49a27e0496d596d161441bd3ecb95",
+          "original_sha256": "27a0f634e2441f7913b63fca38d0e3c5a1c896b719670dfa9b15e84039bbc119"
+        }
+      ],
+      "train_originals_new": 1,
+      "split": "train_supervision_only",
+      "teacher_outputs": false
+    },
+    "verified_source_files": 3,
+    "originals_checked": 10,
+    "candidates": 87,
+    "automatic_screening_seconds": 9.481131988000016,
+    "unique_supervision_groups_project": 33,
+    "unique_training_sources_project": 20,
+    "branch_supervision_groups": 25,
+    "formal_teacher_groups": 0
   }
 }
