@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-09T22:49:39+09:00",
-  "phase": "FILM synthetic supplement ablation and separate real-video intake",
+  "jst": "2026-12-09T23:19:57+09:00",
+  "phase": "Real-only FILM paired continuation",
   "stats": {
     "by_scene": {
       "insect": {
@@ -1236,5 +1236,147 @@
     },
     "added_fees": 0,
     "gpu_steps": 0
+  },
+  "real_motion_batch": {
+    "jst": "2026-12-09T23:19:57+09:00",
+    "source_acquisition": {
+      "verified": 4,
+      "intended": [
+        "train_euro",
+        "wheel_ship",
+        "turning",
+        "linear",
+        "moving_walk",
+        "rail_cross"
+      ],
+      "issues": [
+        {
+          "source": "linear",
+          "error": "AssertionError",
+          "reason": "source is smaller than 256px"
+        },
+        {
+          "source": "moving_walk",
+          "error": "AssertionError",
+          "reason": "no verified own-work declaration"
+        }
+      ],
+      "rate_limit": null
+    },
+    "raw_files_distinct_new": 3,
+    "source_candidate_windows": 131,
+    "source_dispositions": {
+      "low_motion": 25,
+      "visual_rejected": 44,
+      "admitted": 10,
+      "cut_or_excess_motion": 14,
+      "already_known_source": 38
+    },
+    "screen_cpu_seconds": 17.64417939199984,
+    "verified_real_new": 10,
+    "verified_real_total": 44,
+    "verified_real_sources": 24,
+    "teacher_calls": 20,
+    "teacher_long_span_calls": 10,
+    "teacher_short_span_calls": 10,
+    "mean_teacher_s": 2.2791664398500417,
+    "teacher_cache_quality_s": 0.0695850745998996,
+    "teacher_decisions": {
+      "auto_reject": 10
+    },
+    "teacher_rejection_reasons": {
+      "psnr_below_28": 17,
+      "ssim_below_0.90": 19,
+      "motion_roi_psnr_below_21": 10
+    },
+    "real_teacher_new": 0,
+    "real_teacher_total": 5,
+    "kd_updates": 0,
+    "supervision_matched_updates": 0,
+    "supervision_standalone_updates": 3,
+    "checkpoint": {
+      "standalone_supervision": {
+        "mode": "supervision",
+        "parent_step": 36,
+        "parent_weights_sha256": "b6b41179abde47d8ecc2403498924bd8ef77ea325f9cacf2ab610c4b2ab376da",
+        "parent_optimizer_sha256": "15a97894af41c2f3507477df45a70b64ff8f0f2aa267c9d23a1b342cc13413ee",
+        "absolute_step": 39,
+        "actual_new_steps": 3,
+        "weights": "LeonFrame_V01_standalone_supervision_Step39_Weights.pt",
+        "resume": "LeonFrame_V01_standalone_supervision_Step39_Resume.pt",
+        "sha256": {
+          "weights": "9e87c65f59e8bac6b780a2ac8966d8b2e7c4c686c9258d5648d33512c94367c6",
+          "optimizer_rng_cursor": "fa9bb430828cfc69a468a9bba65e849e942f4e63b608f302026f6a23d9124797"
+        },
+        "runs": [
+          {
+            "absolute_step": 37,
+            "group": "rail_cross/0372",
+            "true_frame_l1": 0.052756453049369156,
+            "teacher_l1": null,
+            "weighted_loss": 0.052756453049369156,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.15713362395763397,
+            "seconds": 14.221769633999884,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 38,
+            "group": "train_euro/0264",
+            "true_frame_l1": 0.042284064169507474,
+            "teacher_l1": null,
+            "weighted_loss": 0.042284064169507474,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.1403573453426361,
+            "seconds": 8.27948997500016,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 39,
+            "group": "wheel_ship/0000",
+            "true_frame_l1": 0.11005318531533703,
+            "teacher_l1": null,
+            "weighted_loss": 0.11005318531533703,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.07831811904907227,
+            "seconds": 13.391399453999838,
+            "device": "CPU",
+            "teacher_output_used": false
+          }
+        ],
+        "reload_identical": true,
+        "wall_s": 47.778307497999776,
+        "peak_rss_mib": 1939.62890625
+      }
+    },
+    "compute_active_s": {
+      "standalone_supervision": 35.89265906299988
+    },
+    "regression": {
+      "standalone_supervision": [
+        24.80021986315909,
+        0.6583876589934031
+      ],
+      "step31": [
+        24.55575530567965,
+        0.6558766802151997
+      ],
+      "prior_kd": [
+        24.699850998055528,
+        0.6572789212067922
+      ],
+      "prior_supervision": [
+        24.63611225290503,
+        0.656526247660319
+      ],
+      "farneback": [
+        28.527316767167523,
+        0.7524156828721364
+      ]
+    },
+    "gpu_steps": 0,
+    "added_fees": 0
   }
 }

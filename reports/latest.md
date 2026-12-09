@@ -1,3 +1,13 @@
+# LeonFrame V0.1 | 2026-12-09T23:19:57+09:00
+- One bounded Commons source query, no new HTTP 429. Four file-level CC0 downloads verified by SHA1; three independent new source files (train-window parallax, static-view moving railcar, mechanical paddle wheel), one duplicate already in the corpus automatically quarantined by SHA-256. Two other source titles did not qualify on source quality/provenance.
+- 131 nonoverlapping candidate windows inspected by the CPU gates (17.64s automated screen), dispositions {'low_motion': 25, 'visual_rejected': 44, 'admitted': 10, 'cut_or_excess_motion': 14, 'already_known_source': 38}. Newly admitted actual real supervision: 10 windows from 3 raw videos, project total 44 / 24. 
+- Actual official FILM v1 CPU inferences 20 at 2.279s average; first 10 0.2s-span windows all failed. Retested 10 overlapping 0.1s-span alternatives (one group per family, quality thresholds unchanged); alternative decisions {'auto_reject': 10}; qualifying real teacher samples +0, cumulative 5/100, synthetic kept separate. No lowered threshold.
+- No new real teacher update. Real KD Step 36 remains the latest true-only branch; no rejected teacher labels entered the student.
+- Independent pure-supervision branch: 3 true CPU updates to Step 39, 35.89s active, verified reload. The previous matched control remains unchanged. Staged model comparison is not a KD result.
+- Same 15 fixed windows: standalone supervision 24.80022 dB / 0.65839; parent matched supervision 24.63611 dB / 0.65653; parent real KD 24.69985 dB; Farneback 28.52732 dB. No final product acceptance.
+- GPU 0 updates/seconds, no fees. FILM internal R&D permission unchanged, final commercial IP review open, December 18 target unchanged.
+
+## Previous verified record
 # LeonFrame V0.1 | 2026-12-09T22:49:39+09:00
 - Real footage: of 13 candidate files, 12 requests returned Commons HTTP 429; 1 uploaded-author CC0 paddle-wheel video was acquired and SHA1 verified. A 0.4 s frame span produced 13 excess-motion/cut rejects; a different 0.2 s span at the same quality thresholds produced 11 auto rejects, 1 visually near-duplicate reject, and 1 qualified true-supervision window. No new real training steps. Real supervision inventory: 34 distinct windows / 21 sources; real FILM target inventory remains 5 windows / 4 sources.
 - Actual pinned FILM v1 CPU inference on the one new real window failed (15.80 dB / 0.53691; motion ROI 13.57 dB). No real teacher admission and no progression toward 100 real groups this period. No failed sample was used in training.

@@ -182,5 +182,18 @@
     },
     "parent_weights_sha256": "b6b41179abde47d8ecc2403498924bd8ef77ea325f9cacf2ab610c4b2ab376da",
     "reloaded_identical": true
+  },
+  {
+    "profile": "film_real_motion_standalone_supervision",
+    "private_archive": true,
+    "step": 39,
+    "weights_file": "LeonFrame_V01_standalone_supervision_Step39_Weights.pt",
+    "optimizer_rng_cursor_file": "LeonFrame_V01_standalone_supervision_Step39_Resume.pt",
+    "sha256": {
+      "weights": "9e87c65f59e8bac6b780a2ac8966d8b2e7c4c686c9258d5648d33512c94367c6",
+      "optimizer_rng_cursor": "fa9bb430828cfc69a468a9bba65e849e942f4e63b608f302026f6a23d9124797"
+    },
+    "parent_weights_sha256": "b6b41179abde47d8ecc2403498924bd8ef77ea325f9cacf2ab610c4b2ab376da",
+    "reloaded_identical": true
   }
 ]

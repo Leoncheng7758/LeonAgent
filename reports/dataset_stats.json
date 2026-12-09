@@ -1372,5 +1372,256 @@
       "original_sha256": "850fad908177393fd7890b63432f5d411edb016de26566dfdee3d5180f190210",
       "original_sha1": "4bb8e39ecf184d045785db50d612ce40818d1fa6"
     }
+  },
+  "real_motion_batch": {
+    "source_acquisition": {
+      "verified": 4,
+      "intended": [
+        "train_euro",
+        "wheel_ship",
+        "turning",
+        "linear",
+        "moving_walk",
+        "rail_cross"
+      ],
+      "issues": [
+        {
+          "source": "linear",
+          "error": "AssertionError",
+          "reason": "source is smaller than 256px"
+        },
+        {
+          "source": "moving_walk",
+          "error": "AssertionError",
+          "reason": "no verified own-work declaration"
+        }
+      ],
+      "rate_limit": null
+    },
+    "raw_files_distinct_new": 3,
+    "source_candidate_windows": 131,
+    "source_dispositions": {
+      "low_motion": 25,
+      "visual_rejected": 44,
+      "admitted": 10,
+      "cut_or_excess_motion": 14,
+      "already_known_source": 38
+    },
+    "verified_real_new": 10,
+    "verified_real_total": 44,
+    "verified_real_sources": 24,
+    "teacher_calls": 20,
+    "teacher_decisions": {
+      "auto_reject": 10
+    },
+    "teacher_rejection_reasons": {
+      "psnr_below_28": 17,
+      "ssim_below_0.90": 19,
+      "motion_roi_psnr_below_21": 10
+    },
+    "real_teacher_new": 0,
+    "real_teacher_total": 5,
+    "accepted_supervision": [
+      {
+        "id": "rail_cross/0372",
+        "source_sha256": "e313c149179fd511a0ed452f96a1e18a64f7948c72d49367b851d01537a865ba",
+        "source_sha1": "0838006aac7d2dcbcddde6cca3c732a3701e41c9",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ARailway+crossing+near+Woodville.webm&oldid=809066277",
+        "author": "Tom Ackroyd",
+        "license": "CC0-1.0",
+        "files": {
+          "F0.png": "9e82c364e7c81e9185a2a89751a2f5fe73b8ba636d0c2ae8c63b8c13e937f77d",
+          "F1.png": "1353468d400993d7d63e6f3e26c9fdbc2647d388923766c02728366ec3395e9c",
+          "F2.png": "6748593f9b951342126fbf01287380f786f465ea3537556bae95612d26e5d0d8"
+        },
+        "frames_time": [
+          372,
+          374,
+          376
+        ],
+        "source_kind": "real_video",
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "rail_cross/0444",
+        "source_sha256": "e313c149179fd511a0ed452f96a1e18a64f7948c72d49367b851d01537a865ba",
+        "source_sha1": "0838006aac7d2dcbcddde6cca3c732a3701e41c9",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ARailway+crossing+near+Woodville.webm&oldid=809066277",
+        "author": "Tom Ackroyd",
+        "license": "CC0-1.0",
+        "files": {
+          "F0.png": "e75bb724ea5cff5f62c8d19b81780bfae1821ede0690efa005d53d726bffa9ce",
+          "F1.png": "9f555aa4e9e1c78467046882cd138db08c0cc58d7228ac3ece3684316794a1c0",
+          "F2.png": "3ef218ba7c43e26d9b905aee0eb293089405f7b0c6d135100574de5c52cc6b3a"
+        },
+        "frames_time": [
+          444,
+          446,
+          448
+        ],
+        "source_kind": "real_video",
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "train_euro/0036",
+        "source_sha256": "90de9c6b14739c2c1ed7cbba2d3567ff3511d25a1fb4a45b0d73a56b2709a110",
+        "source_sha1": "adc6553ae6de80db80e34219cf00c0cf9ffdfe22",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEurostar+train+speeding+towards+Liege+175756.webm&oldid=1177630752",
+        "author": "Quahadi",
+        "license": "CC0-1.0",
+        "files": {
+          "F0.png": "dd4199fac239935a1caa4192bba43eb3ee7334c9e20b048ec3cd164cae854651",
+          "F1.png": "18e6fe8bf3b45682d3b50fa1376460b734ca1dcc6f9be4f8f4158154a6f01676",
+          "F2.png": "330024dbd42211d85149d7468d97f19a18d3c233cf8b297f8ecd26b1957bd70b"
+        },
+        "frames_time": [
+          36,
+          38,
+          40
+        ],
+        "source_kind": "real_video",
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "train_euro/0108",
+        "source_sha256": "90de9c6b14739c2c1ed7cbba2d3567ff3511d25a1fb4a45b0d73a56b2709a110",
+        "source_sha1": "adc6553ae6de80db80e34219cf00c0cf9ffdfe22",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEurostar+train+speeding+towards+Liege+175756.webm&oldid=1177630752",
+        "author": "Quahadi",
+        "license": "CC0-1.0",
+        "files": {
+          "F0.png": "20e25eb0cb1c2e14b884ac3a8b99f6c356b9c4fdff4af9863ece9720212d5556",
+          "F1.png": "c371e0466739db62bbd1db293b887f45515731131bf36d0f95efb8fef0ec924b",
+          "F2.png": "d265424ddff0eaa2ebb0fe510e796775f1e3ecaf031ee2631bc6a74eebe54a73"
+        },
+        "frames_time": [
+          108,
+          110,
+          112
+        ],
+        "source_kind": "real_video",
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "train_euro/0180",
+        "source_sha256": "90de9c6b14739c2c1ed7cbba2d3567ff3511d25a1fb4a45b0d73a56b2709a110",
+        "source_sha1": "adc6553ae6de80db80e34219cf00c0cf9ffdfe22",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEurostar+train+speeding+towards+Liege+175756.webm&oldid=1177630752",
+        "author": "Quahadi",
+        "license": "CC0-1.0",
+        "files": {
+          "F0.png": "b84d3ab1c994d75cbf30475273bb95451bd142a953198974d84740420d19a8c2",
+          "F1.png": "154d69cfb525a66c6f6e8fdf20a218189030232c45d1a956e6e4fc8ba05af12c",
+          "F2.png": "aae25feb4bd400db85784d4aef2288f9833b2c7d57b6cd1c0cbea725203b6ae9"
+        },
+        "frames_time": [
+          180,
+          182,
+          184
+        ],
+        "source_kind": "real_video",
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "train_euro/0264",
+        "source_sha256": "90de9c6b14739c2c1ed7cbba2d3567ff3511d25a1fb4a45b0d73a56b2709a110",
+        "source_sha1": "adc6553ae6de80db80e34219cf00c0cf9ffdfe22",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEurostar+train+speeding+towards+Liege+175756.webm&oldid=1177630752",
+        "author": "Quahadi",
+        "license": "CC0-1.0",
+        "files": {
+          "F0.png": "514d4896361987e3442be07d3f6a5e254bd0f970577975cdc0b12710cce9b5ef",
+          "F1.png": "b86f24a05f983f312d8cb35050169c8f0c041bf682cd88001aa5295e2c4d6de3",
+          "F2.png": "41fa4d1ddeae502b3daa126aceb47bf3bfdee471f1929aac671c6c9ae351f380"
+        },
+        "frames_time": [
+          264,
+          266,
+          268
+        ],
+        "source_kind": "real_video",
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "train_euro/0336",
+        "source_sha256": "90de9c6b14739c2c1ed7cbba2d3567ff3511d25a1fb4a45b0d73a56b2709a110",
+        "source_sha1": "adc6553ae6de80db80e34219cf00c0cf9ffdfe22",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEurostar+train+speeding+towards+Liege+175756.webm&oldid=1177630752",
+        "author": "Quahadi",
+        "license": "CC0-1.0",
+        "files": {
+          "F0.png": "38a00d4645e0d22c0c70852f91847eaeb1fb228d6f3c4c6edd4b37f0ac935ff5",
+          "F1.png": "f878b507f00fbbadbf25f4d80ad9f41ea094a5a7b3849035646efa94868cfe14",
+          "F2.png": "e524c30c6b4821ff7d4c44f9a1ef149ab193f71fd6e2044efb9294ebaeaf18de"
+        },
+        "frames_time": [
+          336,
+          338,
+          340
+        ],
+        "source_kind": "real_video",
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "train_euro/0384",
+        "source_sha256": "90de9c6b14739c2c1ed7cbba2d3567ff3511d25a1fb4a45b0d73a56b2709a110",
+        "source_sha1": "adc6553ae6de80db80e34219cf00c0cf9ffdfe22",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEurostar+train+speeding+towards+Liege+175756.webm&oldid=1177630752",
+        "author": "Quahadi",
+        "license": "CC0-1.0",
+        "files": {
+          "F0.png": "2c116e192584de229ae19d874c2a7fc903fdee203b2598354721b48766391c21",
+          "F1.png": "3f0008ca5590b917a3ae51372a0d571ae5df8897a9a25b76264e5eb78790646b",
+          "F2.png": "0045f2af411a2d71a277da737704f2543faff52f55ffa46ea1e00188d8ed324c"
+        },
+        "frames_time": [
+          384,
+          386,
+          388
+        ],
+        "source_kind": "real_video",
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "wheel_ship/0000",
+        "source_sha256": "344a73f430057acc012fff09c45637c68824a2d404bc261aea60422c65deb768",
+        "source_sha1": "baa10a5b96f6928e8d08903067136da0f4e9f815",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AShip+Italie+Driving+Wheel.webm&oldid=1087067789",
+        "author": "Abxbay",
+        "license": "CC0-1.0",
+        "files": {
+          "F0.png": "0430e0e61aedd992de7a516130ea1ea9d148dc3241d76a68b31e8a86560be583",
+          "F1.png": "6a26c7fd3a582fe419fa836d9c92fc5be5929ca8ac5066c4cbf44e9710c8ba0a",
+          "F2.png": "3140aa7ed3a41838d50c0afde0e2b63b471e97bbd85f67a6696821c53f3b5332"
+        },
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "source_kind": "real_video",
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "wheel_ship/0036",
+        "source_sha256": "344a73f430057acc012fff09c45637c68824a2d404bc261aea60422c65deb768",
+        "source_sha1": "baa10a5b96f6928e8d08903067136da0f4e9f815",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AShip+Italie+Driving+Wheel.webm&oldid=1087067789",
+        "author": "Abxbay",
+        "license": "CC0-1.0",
+        "files": {
+          "F0.png": "8f993414d04577c22d66e5d1a47b4532c7815551a70fb7fb0563ca498734ffab",
+          "F1.png": "6b8a0af767ba3ba2ad2420fa08baa60dce0ca851bb36c187c80e057693f93b99",
+          "F2.png": "f7da3c876033ce36bb7e69b6d1af2bdfe068e0643d471e01dcba38c8dd914fd6"
+        },
+        "frames_time": [
+          36,
+          38,
+          40
+        ],
+        "source_kind": "real_video",
+        "changes": "cropped/resampled without audio"
+      }
+    ]
   }
 }

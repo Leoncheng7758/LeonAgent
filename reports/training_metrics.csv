@@ -93,3 +93,7 @@ film_synthetic_regression_film_kd,CPU,38,,,True,,24.619536297307942,0.6571933269
 film_synthetic_supervision,CPU,37,0.03542191750602797,,False,0.30402326583862305,,
 film_synthetic_supervision,CPU,38,0.03357827867148444,,False,0.28797832131385803,,
 film_synthetic_regression_supervision,CPU,38,,,False,,24.610647711018277,0.6571937243143717
+film_real_motion_standalone_supervision,CPU,37,0.052756453049369156,,False,0.15713362395763397,,
+film_real_motion_standalone_supervision,CPU,38,0.042284064169507474,,False,0.1403573453426361,,
+film_real_motion_standalone_supervision,CPU,39,0.11005318531533703,,False,0.07831811904907227,,
+film_real_motion_regression_standalone_supervision,CPU,39,,,False,,24.80021986315909,0.6583876589934031
