@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-09T23:19:57+09:00",
-  "phase": "Real-only FILM paired continuation",
+  "jst": "2026-12-09T23:38:02+09:00",
+  "phase": "FILM CC0 rotor batch: matched real-only continuation",
   "stats": {
     "by_scene": {
       "insect": {
@@ -1358,6 +1358,224 @@
       "standalone_supervision": [
         24.80021986315909,
         0.6583876589934031
+      ],
+      "step31": [
+        24.55575530567965,
+        0.6558766802151997
+      ],
+      "prior_kd": [
+        24.699850998055528,
+        0.6572789212067922
+      ],
+      "prior_supervision": [
+        24.63611225290503,
+        0.656526247660319
+      ],
+      "farneback": [
+        28.527316767167523,
+        0.7524156828721364
+      ]
+    },
+    "gpu_steps": 0,
+    "added_fees": 0
+  },
+  "rotor_actual": {
+    "jst": "2026-12-09T23:38:02+09:00",
+    "source_count": 4,
+    "candidates": 87,
+    "screen_dispositions": {
+      "admitted": 12,
+      "visual_rejected": 57,
+      "near_duplicate": 18
+    },
+    "supervision_groups_new": 12,
+    "supervision_groups_total": 56,
+    "source_total": 28,
+    "film_decisions": {
+      "auto_reject": 6,
+      "admit": 5,
+      "visual_rejected": 1
+    },
+    "film_inference_calls": 12,
+    "film_mean_cpu_s": 2.2017496842500086,
+    "film_screencache_s": 0.06191686341666506,
+    "kd_admitted_new": 5,
+    "kd_admitted_total": 10,
+    "kd_sources_new": 3,
+    "actual_new_cpu_updates_per_branch": 5,
+    "active_s": {
+      "film_kd": 77.33158765799999,
+      "supervision": 65.12599141799978
+    },
+    "last_step": 41,
+    "matched": {
+      "film_kd": {
+        "mode": "film_kd",
+        "parent_step": 36,
+        "parent_weights_sha256": "7239870221d6d6c7f279011a747811c7082825c984c3ea50b374cfde2ce8776b",
+        "parent_optimizer_sha256": "7c5bd5746c5898683ca0bb67e02c16d3b6c23b110fc67f628c62e0bd0bdbd5be",
+        "absolute_step": 41,
+        "actual_new_steps": 5,
+        "weights": "LeonFrame_V01_film_kd_Step41_Weights.pt",
+        "resume": "LeonFrame_V01_film_kd_Step41_Resume.pt",
+        "sha256": {
+          "weights": "4ec77f5e94843ec59f97680562c84b885b8309ab6b0bf5268f7b928ffadef474",
+          "optimizer_rng_cursor": "edc6048d65e398b18d4a8f0933d3d41707b51369011f3be5fd09a59aa0aaa138"
+        },
+        "runs": [
+          {
+            "absolute_step": 37,
+            "group": "wind_0/0024",
+            "true_frame_l1": 0.028456467960495502,
+            "teacher_l1": 0.027060759137384593,
+            "weighted_loss": 0.027933077479247004,
+            "teacher_output_gradient_norm_sum": 0.0023920312232803553,
+            "parameter_grad_norm": 0.23548105359077454,
+            "seconds": 14.776928311999882,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 38,
+            "group": "wind_0/0096",
+            "true_frame_l1": 0.026753119484055787,
+            "teacher_l1": 0.02410380233777687,
+            "weighted_loss": 0.025759624608326703,
+            "teacher_output_gradient_norm_sum": 0.0023918425431475043,
+            "parameter_grad_norm": 0.21398667991161346,
+            "seconds": 13.218206496999983,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 39,
+            "group": "wind_1/0048",
+            "true_frame_l1": 0.021752204396761954,
+            "teacher_l1": 0.01971135352505371,
+            "weighted_loss": 0.02098688529804349,
+            "teacher_output_gradient_norm_sum": 0.0023918973456602544,
+            "parameter_grad_norm": 0.2294142097234726,
+            "seconds": 30.0471089319999,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 40,
+            "group": "wind_3/0012",
+            "true_frame_l1": 0.02061583864269778,
+            "teacher_l1": 0.019448813807684928,
+            "weighted_loss": 0.020178204053081572,
+            "teacher_output_gradient_norm_sum": 0.0023919825325720012,
+            "parameter_grad_norm": 0.2988947331905365,
+            "seconds": 11.841685546000008,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 41,
+            "group": "wind_3/0024",
+            "true_frame_l1": 0.019310367933940142,
+            "teacher_l1": 0.018341242684982717,
+            "weighted_loss": 0.01894694595830515,
+            "teacher_output_gradient_norm_sum": 0.002392019028775394,
+            "parameter_grad_norm": 0.3157138228416443,
+            "seconds": 7.447658371000216,
+            "device": "CPU",
+            "teacher_output_used": true
+          }
+        ],
+        "reload_identical": true,
+        "wall_s": 93.3347380849998,
+        "peak_rss_mib": 1991.7109375
+      },
+      "supervision": {
+        "mode": "supervision",
+        "parent_step": 36,
+        "parent_weights_sha256": "b6b41179abde47d8ecc2403498924bd8ef77ea325f9cacf2ab610c4b2ab376da",
+        "parent_optimizer_sha256": "15a97894af41c2f3507477df45a70b64ff8f0f2aa267c9d23a1b342cc13413ee",
+        "absolute_step": 41,
+        "actual_new_steps": 5,
+        "weights": "LeonFrame_V01_supervision_Step41_Weights.pt",
+        "resume": "LeonFrame_V01_supervision_Step41_Resume.pt",
+        "sha256": {
+          "weights": "6651b0754cba347cefbfe6ba75ef4eb3b08e52a07440cfdf3a146c5ba615732f",
+          "optimizer_rng_cursor": "5e8164b22c2009a3a3a4da758e02adcdf09ed9f382b40b1dd84e0c10465e7d9a"
+        },
+        "runs": [
+          {
+            "absolute_step": 37,
+            "group": "wind_0/0024",
+            "true_frame_l1": 0.028399114788044244,
+            "teacher_l1": null,
+            "weighted_loss": 0.028399114788044244,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.2282751351594925,
+            "seconds": 17.642422014999966,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 38,
+            "group": "wind_0/0096",
+            "true_frame_l1": 0.026670630497392267,
+            "teacher_l1": null,
+            "weighted_loss": 0.026670630497392267,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.2023896425962448,
+            "seconds": 15.796351380000033,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 39,
+            "group": "wind_1/0048",
+            "true_frame_l1": 0.021829978155437857,
+            "teacher_l1": null,
+            "weighted_loss": 0.021829978155437857,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.21953371167182922,
+            "seconds": 14.20066196699986,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 40,
+            "group": "wind_3/0012",
+            "true_frame_l1": 0.02050501963822171,
+            "teacher_l1": null,
+            "weighted_loss": 0.02050501963822171,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.29021674394607544,
+            "seconds": 9.138682577000054,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 41,
+            "group": "wind_3/0024",
+            "true_frame_l1": 0.019127695297356695,
+            "teacher_l1": null,
+            "weighted_loss": 0.019127695297356695,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.3070355951786041,
+            "seconds": 8.347873478999873,
+            "device": "CPU",
+            "teacher_output_used": false
+          }
+        ],
+        "reload_identical": true,
+        "wall_s": 80.31649291199983,
+        "peak_rss_mib": 1986.1328125
+      }
+    },
+    "held_out": {
+      "film_kd": [
+        24.484314023075395,
+        0.651190992196401
+      ],
+      "supervision": [
+        24.495452738152085,
+        0.6514319399992625
       ],
       "step31": [
         24.55575530567965,

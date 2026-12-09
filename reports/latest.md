@@ -1,3 +1,12 @@
+# LeonFrame V0.1 | 2026-12-09T23:38:02+09:00
+- While the fixed private Step 36 SDK was packaged and independently run, the research branch continued. Step 36 SDK was not overwritten. Original SDK weights and optimizer remain private; this repo stores only code, metrics, and hashes.
+- Four new file-level CC0 original turbine sources passed SHA-1 verification and original-source separation. 87 candidate windows, disposition {'admitted': 12, 'visual_rejected': 57, 'near_duplicate': 18}. 12 new real supervised groups, project total 56/28 independent original videos.
+- Official FILM CPU produced 12 real predictions on the 4 sources, mean 2.202s/call and 0.062s validation/cache (excludes manual inspection). 6 fail machine thresholds and 1 fails visual blade geometry; 5 distinct teacher admissions from 3 originals; cumulative real 10/100. Same thresholds unchanged; rotor-only source variety remains a limitation.
+- Same data/order/optimizer budget added 5 true CPU updates to each real branch from their existing Step 36 checkpoints, now at **Step 41**; KD 77.33s and supervision 65.13s active, verified restart. Independent alternative branches are not totaled with the matched lines.
+- Same 15 verified regression windows: real KD 24.48431 dB / 0.65119; matched real supervision 24.49545 dB / 0.65143; prior KD 24.69985 dB / 0.65728; prior supervision 24.63611 dB / 0.65653; Farneback 28.52732 dB / 0.75242. This limited recurring set is not final acceptance.
+- GPU steps 0, zero new charges; the final IP review and product-quality gate remain open; December 18 stays the target.
+
+## Previous verified record
 # LeonFrame V0.1 | 2026-12-09T23:19:57+09:00
 - One bounded Commons source query, no new HTTP 429. Four file-level CC0 downloads verified by SHA1; three independent new source files (train-window parallax, static-view moving railcar, mechanical paddle wheel), one duplicate already in the corpus automatically quarantined by SHA-256. Two other source titles did not qualify on source quality/provenance.
 - 131 nonoverlapping candidate windows inspected by the CPU gates (17.64s automated screen), dispositions {'low_motion': 25, 'visual_rejected': 44, 'admitted': 10, 'cut_or_excess_motion': 14, 'already_known_source': 38}. Newly admitted actual real supervision: 10 windows from 3 raw videos, project total 44 / 24. 

@@ -1623,5 +1623,113 @@
         "changes": "cropped/resampled without audio"
       }
     ]
+  },
+  "rotor_actual": {
+    "jst": "2026-12-09T23:38:02+09:00",
+    "source_count": 4,
+    "candidates": 87,
+    "screen_dispositions": {
+      "admitted": 12,
+      "visual_rejected": 57,
+      "near_duplicate": 18
+    },
+    "supervision_groups_new": 12,
+    "supervision_groups_total": 56,
+    "source_total": 28,
+    "film_decisions": {
+      "auto_reject": 6,
+      "admit": 5,
+      "visual_rejected": 1
+    },
+    "film_inference_calls": 12,
+    "film_mean_cpu_s": 2.2017496842500086,
+    "film_screencache_s": 0.06191686341666506,
+    "kd_admitted_new": 5,
+    "kd_admitted_total": 10,
+    "kd_sources_new": 3,
+    "actual_new_cpu_updates_per_branch": 5,
+    "active_s": {
+      "film_kd": 77.33158765799999,
+      "supervision": 65.12599141799978
+    },
+    "last_step": 41,
+    "gpu_steps": 0,
+    "added_fees": 0,
+    "sources": [
+      {
+        "id": "wind_0",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AAerogenerador+abla.webm&oldid=785758906",
+        "author": "MdeVicente",
+        "license": "CC0-1.0",
+        "original_sha1": "b293afece27472a37105576a636fe416e9dbf7f7",
+        "original_sha256": "9d50be4a421dae081769e5756cb088c1228907ae695a7cb8e8a5c4338fed7985"
+      },
+      {
+        "id": "wind_1",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AEscullar+aerogen.webm&oldid=899260231",
+        "author": "MdeVicente",
+        "license": "CC0-1.0",
+        "original_sha1": "698ed097f1723b23f3c11b14a17a49832a368377",
+        "original_sha256": "aa00e20bcf8eb2f2bdde31ac72924f9af48ba5994915285ea5604b2ecd9622a3"
+      },
+      {
+        "id": "wind_2",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3APLTB+dari+bawah+dengan+bunyi.webm&oldid=882102754",
+        "author": "Taylor 49",
+        "license": "CC0-1.0",
+        "original_sha1": "8fcc1dfca1634cf8e6ead9127bfc5265fafda2db",
+        "original_sha256": "2731059bdecd0df512be6cc9daa7e3cdd8d97a52d142cfa022fc779c66866f92"
+      },
+      {
+        "id": "wind_3",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWind+turbine+near+Elbe+river.ogv&oldid=1116701975",
+        "author": "Tvabutzku1234",
+        "license": "CC0-1.0",
+        "original_sha1": "b0388ac9db156093b82db404fce377646a852c28",
+        "original_sha256": "918982c17bd61c477610d3f6f85fe8e6ace28053806a1d744ddf9c854d87d450"
+      }
+    ],
+    "teacher_admitted": [
+      {
+        "id": "wind_0/0024",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AAerogenerador+abla.webm&oldid=785758906",
+        "teacher_prediction_sha256": "905816bc8b82e1087ae21922df723de2a756fe9296382134e862a306b295dd09",
+        "psnr": 37.84474182128906,
+        "ssim": 0.986434280872345,
+        "roi": 29.052711486816406
+      },
+      {
+        "id": "wind_0/0096",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AAerogenerador+abla.webm&oldid=785758906",
+        "teacher_prediction_sha256": "fd058af8509d70bc2aedfb6e4451f7560c715f7df046afb8a8ee2ddfedfc6a40",
+        "psnr": 35.312076568603516,
+        "ssim": 0.9856500625610352,
+        "roi": 25.774938583374023
+      },
+      {
+        "id": "wind_1/0048",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEscullar+aerogen.webm&oldid=899260231",
+        "teacher_prediction_sha256": "482b6b5ae5db0fbf7e59177ab28338b7b355b31de04647484d20eb27b35c6916",
+        "psnr": 38.480255126953125,
+        "ssim": 0.9875207543373108,
+        "roi": 27.179824829101562
+      },
+      {
+        "id": "wind_3/0012",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWind+turbine+near+Elbe+river.ogv&oldid=1116701975",
+        "teacher_prediction_sha256": "f737097f66d0e9b451c9b65ff3f4dd5825fb01a8be796321df1e93bcd856e905",
+        "psnr": 34.962867736816406,
+        "ssim": 0.9804847836494446,
+        "roi": 23.84576988220215
+      },
+      {
+        "id": "wind_3/0024",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWind+turbine+near+Elbe+river.ogv&oldid=1116701975",
+        "teacher_prediction_sha256": "24897d9494f1e73e3f5715e8f358c40a1408b0e0e9a168e6ed837394feadb304",
+        "psnr": 37.97178268432617,
+        "ssim": 0.989484429359436,
+        "roi": 26.342973709106445
+      }
+    ]
   }
 }
