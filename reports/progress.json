@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-10T02:18:33+09:00",
-  "phase": "Restored teacher CPU; student checkpoint recovery blocked",
+  "jst": "2026-12-10T02:49:34+09:00",
+  "phase": "CPU data screening and durable candidate fingerprints; student restore still blocked",
   "stats": {
     "by_scene": {
       "insect": {
@@ -3109,5 +3109,65 @@
     "prior_full_perceptual_compare_available": false,
     "added_fees": 0,
     "commercial_release_approved": false
+  },
+  "real_motion_0243_inventory_pending": {
+    "jst": "2026-12-10T02:49:34+09:00",
+    "source_acquisition": {
+      "verified": 5,
+      "intended": [
+        "newton",
+        "labtimer",
+        "forage",
+        "hydrowheel",
+        "traincouple",
+        "fartrain",
+        "bkwind"
+      ],
+      "issues": [
+        {
+          "source": "newton",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "traincouple",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        }
+      ],
+      "rate_limit": null
+    },
+    "acquisition_to_pending_review_seconds": 250.83016395568848,
+    "source_screen_seconds": 54.57326047699985,
+    "screened": 143,
+    "rejection_breakdown": {
+      "visual_rejected": 76,
+      "near_duplicate": 17,
+      "admitted": 9,
+      "cut_or_excess_motion": 10,
+      "low_motion": 31
+    },
+    "independent_candidate_sources": 2,
+    "official_film_cpu_inference_calls": 13,
+    "official_film_mean_s": 3.116540839615377,
+    "official_film_average_QC_cache_s": 0.08365671853842006,
+    "official_film_numeric_pass": 8,
+    "official_film_visual_pass_pending": 5,
+    "official_film_rejection_reasons_overlap": {
+      "psnr_below_28": 5,
+      "motion_roi_psnr_below_21": 4
+    },
+    "new_supervision_candidates_pending": 9,
+    "certified_new_teacher_groups": 0,
+    "new_students_CPU_optimizer_steps": 0,
+    "new_students_GPU_optimizer_steps": 0,
+    "new_loss": null,
+    "cumulative_verified_historical_teacher_groups": 33,
+    "last_verified_historical_student_step": 64,
+    "cumulative_verified_historical_supervised": 103,
+    "cumulative_verified_historical_originals": 42,
+    "prior_workspace_restored": false,
+    "library_access_retried": false,
+    "additional_fees": 0
   }
 }

@@ -3094,5 +3094,662 @@
         "sampling_span": "0.10s"
       }
     ]
+  },
+  "real_motion_0243_inventory_pending": {
+    "jst": "2026-12-10T02:49:34+09:00",
+    "source_acquisition": {
+      "verified": 5,
+      "intended": [
+        "newton",
+        "labtimer",
+        "forage",
+        "hydrowheel",
+        "traincouple",
+        "fartrain",
+        "bkwind"
+      ],
+      "issues": [
+        {
+          "source": "newton",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "traincouple",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        }
+      ],
+      "rate_limit": null
+    },
+    "acquisition_to_pending_review_seconds": 250.83016395568848,
+    "source_screen_seconds": 54.57326047699985,
+    "screened": 143,
+    "rejection_breakdown": {
+      "visual_rejected": 76,
+      "near_duplicate": 17,
+      "admitted": 9,
+      "cut_or_excess_motion": 10,
+      "low_motion": 31
+    },
+    "independent_candidate_sources": 2,
+    "official_film_cpu_inference_calls": 13,
+    "official_film_mean_s": 3.116540839615377,
+    "official_film_average_QC_cache_s": 0.08365671853842006,
+    "official_film_numeric_pass": 8,
+    "official_film_visual_pass_pending": 5,
+    "official_film_rejection_reasons_overlap": {
+      "psnr_below_28": 5,
+      "motion_roi_psnr_below_21": 4
+    },
+    "new_supervision_candidates_pending": 9,
+    "certified_new_teacher_groups": 0,
+    "new_students_CPU_optimizer_steps": 0,
+    "new_students_GPU_optimizer_steps": 0,
+    "new_loss": null,
+    "cumulative_verified_historical_teacher_groups": 33,
+    "last_verified_historical_student_step": 64,
+    "cumulative_verified_historical_supervised": 103,
+    "cumulative_verified_historical_originals": 42,
+    "prior_workspace_restored": false,
+    "library_access_retried": false,
+    "additional_fees": 0,
+    "video_sources": [
+      {
+        "id": "labtimer",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AExperiment+with+Timer.webm&oldid=1274787405",
+        "author": "Kofani1997",
+        "license": "CC0-1.0",
+        "original_sha1": "f3c8d960fd18b25fb88142d4aa94242c1e2dedc0",
+        "original_sha256": "76f9d5bee5273b052a803bf1ca7d603fa508a85803ec44d2fc70ad09e2c27e38",
+        "isolation_reason": null
+      },
+      {
+        "id": "forage",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AForage+harvester+video.webm&oldid=1256900498",
+        "author": "Wikideas1",
+        "license": "CC0-1.0",
+        "original_sha1": "9777d9c8cd17d86d63cb684c9f35309ae2d176f3",
+        "original_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+        "isolation_reason": null
+      },
+      {
+        "id": "hydrowheel",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AHydroelectric+Power+Plant+3T+2026+Wheel.webm&oldid=1200605750",
+        "author": "Mojmir Churavy",
+        "license": "CC0-1.0",
+        "original_sha1": "98d990753468f46f943623e28b4562c2a05537d1",
+        "original_sha256": "fcced550794276019eb30aa71183bfad976dcb9569fc28f45b17ff53d032b8ea",
+        "isolation_reason": null
+      },
+      {
+        "id": "fartrain",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AA+WAG-9+changing+track+at+Dum+Dum+Junction.webm&oldid=996177370",
+        "author": "Projjalm",
+        "license": "CC0-1.0",
+        "original_sha1": "4765e6875450446a74094d4d64ef13fda1cc4498",
+        "original_sha256": "138a6b27880755acf14b817e12f8c2bd473a2be35a4e4fbee22a5eef0e763916",
+        "isolation_reason": null
+      },
+      {
+        "id": "bkwind",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ABrooklyn+Wind+Turbine.webm&oldid=835190676",
+        "author": "Tom Ackroyd",
+        "license": "CC0-1.0",
+        "original_sha1": "24ccf489ddd07e31b3a1f544ae5d62cd2e05aed4",
+        "original_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "isolation_reason": null
+      }
+    ],
+    "supervised_candidates": [
+      {
+        "id": "bkwind/0072",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "files": {
+          "F0.png": "b7abecddb5990a9d6e63a544183e23eb207d664b68c514391839d79c6c73fa2b",
+          "F1.png": "83402a03b836182537bdf32d7fde833343905924e5d6b146249e27fc084aa669",
+          "F2.png": "ef2877a365b93f99678a283ca3b3c15431affbdff845e6e56c71c93cf148cc03"
+        },
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "dct63bits": {
+          "F0.png": "c2391f87f1d80f42",
+          "F1.png": "e2391f8771980b5a",
+          "F2.png": "e2390f87719c0b5a"
+        }
+      },
+      {
+        "id": "bkwind/0096",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "files": {
+          "F0.png": "1d88be7f71430922f1297eb10814bed02bc0baca3e226fc993c1fa891c405ea0",
+          "F1.png": "750aca0d1de95a5705cefb169ded16eeb07ad96a7b2d933816d40c330bb099a7",
+          "F2.png": "c536694fa1063f4768a4709a4cb6a07802757fee321663e5d62f4e905400de58"
+        },
+        "frames_time": [
+          96,
+          98,
+          100
+        ],
+        "dct63bits": {
+          "F0.png": "e6398ff0108e78ac",
+          "F1.png": "e6398ff0180774ac",
+          "F2.png": "e23987f0488f79a8"
+        }
+      },
+      {
+        "id": "bkwind/0132",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "files": {
+          "F0.png": "5d6aafe249aad67b2e297315fd1ea1ddee95a35cc21eec0f8312f7a2e56b41fd",
+          "F1.png": "7fc2106fe839542dd193ebcd69cabb0f49d78281405e6feb457be95d9d8e16ed",
+          "F2.png": "4e90819c5d17fc26afddd6b7873dc5e4358ee9b793868dd6ff263612adbaacca"
+        },
+        "frames_time": [
+          132,
+          134,
+          136
+        ],
+        "dct63bits": {
+          "F0.png": "e61987f80cc6ecc4",
+          "F1.png": "e61987f80c84fccc",
+          "F2.png": "e21987f81c867ccc"
+        }
+      },
+      {
+        "id": "bkwind/0192",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "files": {
+          "F0.png": "c7e03145a4ed050165da85c780a46691ea1395e8fd3922806d1418bd737dab34",
+          "F1.png": "ae2ca685766a45bc1853f26b22fab88be3d9ddcbc4d0d00e3b9bb758dd08ae8c",
+          "F2.png": "eb17df6faaf99c0bea4e5d2b74af9521289df931205156b1d5840dd4dc7bb194"
+        },
+        "frames_time": [
+          192,
+          194,
+          196
+        ],
+        "dct63bits": {
+          "F0.png": "f21d01f13c8338de",
+          "F1.png": "f21d01f33a8338da",
+          "F2.png": "f21d01f33d83319a"
+        }
+      },
+      {
+        "id": "forage/0036",
+        "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+        "files": {
+          "F0.png": "b73dfbd1fca18c2f3ae51c5fa37a200f756132759db21c5730dcd284fd508bfe",
+          "F1.png": "a066ceb661def796ee597d51b04d263cb67deb1de010a6941a84a5e7c7c3520e",
+          "F2.png": "35b4ab25a8267698a36118b453ff45c75bf34e68423e3f84b3d1bde7ebf6c391"
+        },
+        "frames_time": [
+          36,
+          38,
+          40
+        ],
+        "dct63bits": {
+          "F0.png": "dba3609713aaac52",
+          "F1.png": "dba3609712aea552",
+          "F2.png": "dba2649712aca55a"
+        }
+      },
+      {
+        "id": "forage/0072",
+        "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+        "files": {
+          "F0.png": "2538972717c6171be98fdb738b15327eb131b1fa92e9f3222e5d7284d816f619",
+          "F1.png": "f8b39772490781d75061136e122c555d406a76efa1db01f05f593dea74299b3f",
+          "F2.png": "bf3272a1213de31a0837b289a16c2f198e933056f7b042e05caebb87092b342b"
+        },
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "dct63bits": {
+          "F0.png": "9b23669d12ae455a",
+          "F1.png": "9b25669d12ac555a",
+          "F2.png": "9b21669d12ae555a"
+        }
+      },
+      {
+        "id": "forage/0132",
+        "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+        "files": {
+          "F0.png": "a69944587971e052127a30ab662ee9335d2e0bb695c02b5544433f045fb4473d",
+          "F1.png": "d11eb0efe61769190c353695252bccf6d0cccc5946bfe41f19f6594ed96e45e0",
+          "F2.png": "3c81f0eee3098399a83ad0e6d2d672cb0c2a71ac7f1d51d0eaa7384821f37700"
+        },
+        "frames_time": [
+          132,
+          134,
+          136
+        ],
+        "dct63bits": {
+          "F0.png": "db212e3413ad716a",
+          "F1.png": "db212e3413ad716a",
+          "F2.png": "db212e3413ad716a"
+        }
+      },
+      {
+        "id": "forage/0192",
+        "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+        "files": {
+          "F0.png": "a58abd0cfe92ed27509914157480924f1cc27490f58360ef0c23ded4580ec9ce",
+          "F1.png": "6c68123d9d9228b483b750549a9cb617c70fddb79792db617440fed82db82fe9",
+          "F2.png": "5bf7475d08fa727d51e60627a02b22b255058c1bf3bb4c369c3be7a84de88fc2"
+        },
+        "frames_time": [
+          192,
+          194,
+          196
+        ],
+        "dct63bits": {
+          "F0.png": "d3622eb11b25555a",
+          "F1.png": "d3622eb11b25555a",
+          "F2.png": "d3622eb51a25555a"
+        }
+      },
+      {
+        "id": "forage/0228",
+        "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+        "files": {
+          "F0.png": "28d8254bf8682bf93b0fb3d067e4049dacf511aab7ea4194755bdc1aea1a501c",
+          "F1.png": "128dfc9848b2bc95dcfc782f46999fd4fd1ba6dad82c1da1b568a45093774f3d",
+          "F2.png": "79a9de701ed5fca131eedda940a29863ab3911fdf172b8decb5ba607122e118b"
+        },
+        "frames_time": [
+          228,
+          230,
+          232
+        ],
+        "dct63bits": {
+          "F0.png": "d3622cb5136d455a",
+          "F1.png": "d3622cb5136d455a",
+          "F2.png": "d36228b5136d655a"
+        }
+      }
+    ],
+    "teacher_candidates": [
+      {
+        "id": "bkwind/0072",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "prediction_sha256": "49bad86bba617d4413304a5279f9e02cc8b3ba1e67ef615bbafcf7f9a3e4b42d",
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "files": {
+          "F0.png": "b7abecddb5990a9d6e63a544183e23eb207d664b68c514391839d79c6c73fa2b",
+          "F1.png": "83402a03b836182537bdf32d7fde833343905924e5d6b146249e27fc084aa669",
+          "F2.png": "ef2877a365b93f99678a283ca3b3c15431affbdff845e6e56c71c93cf148cc03"
+        },
+        "psnr": 25.435462951660156,
+        "ssim": 0.9680035710334778,
+        "roi": 22.172975540161133,
+        "reasons": [
+          "psnr_below_28"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 6.875375915999939,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "forage/0036",
+        "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+        "prediction_sha256": "5f3f03f8bd0df02be4c8e9409daab71de8e9d81ef1de71699f4e180c9bb15ebc",
+        "frames_time": [
+          36,
+          38,
+          40
+        ],
+        "files": {
+          "F0.png": "b73dfbd1fca18c2f3ae51c5fa37a200f756132759db21c5730dcd284fd508bfe",
+          "F1.png": "a066ceb661def796ee597d51b04d263cb67deb1de010a6941a84a5e7c7c3520e",
+          "F2.png": "35b4ab25a8267698a36118b453ff45c75bf34e68423e3f84b3d1bde7ebf6c391"
+        },
+        "psnr": 35.676692962646484,
+        "ssim": 0.9579672813415527,
+        "roi": 30.449237823486328,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 3.3237893980001445,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Representative near-edge vehicle motion; outline retains shape at true midpoint without visible ghosting."
+        },
+        "dct63bits": {
+          "F0.png": "dba3609713aaac52",
+          "F1.png": "dba3609712aea552",
+          "F2.png": "dba2649712aca55a"
+        }
+      },
+      {
+        "id": "bkwind/0096",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "prediction_sha256": "d8c6217d7e4ce34de3ada3e7a410ef304a57271820117b5d61a093c390c29f44",
+        "frames_time": [
+          96,
+          98,
+          100
+        ],
+        "files": {
+          "F0.png": "1d88be7f71430922f1297eb10814bed02bc0baca3e226fc993c1fa891c405ea0",
+          "F1.png": "750aca0d1de95a5705cefb169ded16eeb07ad96a7b2d933816d40c330bb099a7",
+          "F2.png": "c536694fa1063f4768a4709a4cb6a07802757fee321663e5d62f4e905400de58"
+        },
+        "psnr": 24.636016845703125,
+        "ssim": 0.958366870880127,
+        "roi": 16.173742294311523,
+        "reasons": [
+          "psnr_below_28",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.5524738259998685,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "forage/0072",
+        "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+        "prediction_sha256": "79cdaf695c4fe99698424694e79c8a2978c85f17c7d8348819e743760a8b3025",
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "files": {
+          "F0.png": "2538972717c6171be98fdb738b15327eb131b1fa92e9f3222e5d7284d816f619",
+          "F1.png": "f8b39772490781d75061136e122c555d406a76efa1db01f05f593dea74299b3f",
+          "F2.png": "bf3272a1213de31a0837b289a16c2f198e933056f7b042e05caebb87092b342b"
+        },
+        "psnr": 34.60952377319336,
+        "ssim": 0.949793815612793,
+        "roi": 30.349933624267578,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.5097634459998517,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Same camera and near-redundant visible foreground arrangement as 0036; do not broaden sample count artificially."
+        }
+      },
+      {
+        "id": "bkwind/0132",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "prediction_sha256": "ec1ec7cd9af7525c4a0a3dc09587839a0512335a8390791ce1aa79f633eb6e06",
+        "frames_time": [
+          132,
+          134,
+          136
+        ],
+        "files": {
+          "F0.png": "5d6aafe249aad67b2e297315fd1ea1ddee95a35cc21eec0f8312f7a2e56b41fd",
+          "F1.png": "7fc2106fe839542dd193ebcd69cabb0f49d78281405e6feb457be95d9d8e16ed",
+          "F2.png": "4e90819c5d17fc26afddd6b7873dc5e4358ee9b793868dd6ff263612adbaacca"
+        },
+        "psnr": 25.893877029418945,
+        "ssim": 0.9652157425880432,
+        "roi": 19.104251861572266,
+        "reasons": [
+          "psnr_below_28",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.548413868000125,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "forage/0132",
+        "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+        "prediction_sha256": "33a16da33cffcb4bcca3de241bf07d3fa2d56d41eb4babcf63b61347a04d078f",
+        "frames_time": [
+          132,
+          134,
+          136
+        ],
+        "files": {
+          "F0.png": "a69944587971e052127a30ab662ee9335d2e0bb695c02b5544433f045fb4473d",
+          "F1.png": "d11eb0efe61769190c353695252bccf6d0cccc5946bfe41f19f6594ed96e45e0",
+          "F2.png": "3c81f0eee3098399a83ad0e6d2d672cb0c2a71ac7f1d51d0eaa7384821f37700"
+        },
+        "psnr": 37.93191146850586,
+        "ssim": 0.967778742313385,
+        "roi": 32.182735443115234,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.410396795999759,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Both distant vehicles maintain separation and the crop stream stays continuous during the centered viewpoint."
+        },
+        "dct63bits": {
+          "F0.png": "db212e3413ad716a",
+          "F1.png": "db212e3413ad716a",
+          "F2.png": "db212e3413ad716a"
+        }
+      },
+      {
+        "id": "bkwind/0192",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "prediction_sha256": "f72b9529a56bcb56bed3fc61429582f5158f063ee8fbd678987ea8963bd00492",
+        "frames_time": [
+          192,
+          194,
+          196
+        ],
+        "files": {
+          "F0.png": "c7e03145a4ed050165da85c780a46691ea1395e8fd3922806d1418bd737dab34",
+          "F1.png": "ae2ca685766a45bc1853f26b22fab88be3d9ddcbc4d0d00e3b9bb758dd08ae8c",
+          "F2.png": "eb17df6faaf99c0bea4e5d2b74af9521289df931205156b1d5840dd4dc7bb194"
+        },
+        "psnr": 26.68940544128418,
+        "ssim": 0.9764361381530762,
+        "roi": 20.20513153076172,
+        "reasons": [
+          "psnr_below_28",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.4860828770001717,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "forage/0192",
+        "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+        "prediction_sha256": "c7220130ea97a08d923da2cfc4120768029ed1144e4dfcb65b314b1765fa4c7a",
+        "frames_time": [
+          192,
+          194,
+          196
+        ],
+        "files": {
+          "F0.png": "a58abd0cfe92ed27509914157480924f1cc27490f58360ef0c23ded4580ec9ce",
+          "F1.png": "6c68123d9d9228b483b750549a9cb617c70fddb79792db617440fed82db82fe9",
+          "F2.png": "5bf7475d08fa727d51e60627a02b22b255058c1bf3bb4c369c3be7a84de88fc2"
+        },
+        "psnr": 36.23896408081055,
+        "ssim": 0.9567118883132935,
+        "roi": 30.85898208618164,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.4148044830003528,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Camera/vehicle arrangement too close to retained ending segment 0228."
+        }
+      },
+      {
+        "id": "forage/0228",
+        "source_sha256": "a465fdc986cf1f0bf371d20e72ab9a8e838b130ef3af357ebc415236a3372607",
+        "prediction_sha256": "d5b84943eab68c9152b7eca4530afec95e3c295efc7fb99d1fa8063030f0705d",
+        "frames_time": [
+          228,
+          230,
+          232
+        ],
+        "files": {
+          "F0.png": "28d8254bf8682bf93b0fb3d067e4049dacf511aab7ea4194755bdc1aea1a501c",
+          "F1.png": "128dfc9848b2bc95dcfc782f46999fd4fd1ba6dad82c1da1b568a45093774f3d",
+          "F2.png": "79a9de701ed5fca131eedda940a29863ab3911fdf172b8decb5ba607122e118b"
+        },
+        "psnr": 36.320587158203125,
+        "ssim": 0.9651081562042236,
+        "roi": 29.174470901489258,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.6041691860000356,
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Distinct farther field stripes and visible edge of the trailer behind the machine; no obvious double contours."
+        },
+        "dct63bits": {
+          "F0.png": "d3622cb5136d455a",
+          "F1.png": "d3622cb5136d455a",
+          "F2.png": "d36228b5136d655a"
+        }
+      },
+      {
+        "id": "bkwind/0072_half",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "prediction_sha256": "14836533664ccdfc1ecaf565550faa2764327f15fc5893a48e4583212f45ffa8",
+        "frames_time": [
+          73,
+          74,
+          75
+        ],
+        "files": {
+          "F0.png": "95a8509da310cc8c8bce3398c92e56042399e2109aa6778441a1a2cb72759427",
+          "F1.png": "83402a03b836182537bdf32d7fde833343905924e5d6b146249e27fc084aa669",
+          "F2.png": "1b7683f2759420cf470754d2a01e061b03ba28d5320c495cced04af280e14b09"
+        },
+        "psnr": 32.00588607788086,
+        "ssim": 0.9880179762840271,
+        "roi": 22.082483291625977,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 5.465388749999875,
+        "span_s": 0.1,
+        "visual_review": {
+          "pass": false,
+          "reason": "Observed rotor pose and occlusion boundaries too close to 0192 at half-span."
+        }
+      },
+      {
+        "id": "bkwind/0096_half",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "prediction_sha256": "439370615febde74474d706e2cb64ba43199e62a75429e21c6e25d44d6814d82",
+        "frames_time": [
+          97,
+          98,
+          99
+        ],
+        "files": {
+          "F0.png": "d4d4ec4bf9eddf2e65be7c142b25023d7a64fedea15e17dd6eb0aabef7d22501",
+          "F1.png": "750aca0d1de95a5705cefb169ded16eeb07ad96a7b2d933816d40c330bb099a7",
+          "F2.png": "36bb50355497f5ad939b0fe25c7604caa829c68128499709ec1e25d6bb19551e"
+        },
+        "psnr": 27.42351722717285,
+        "ssim": 0.977533221244812,
+        "roi": 19.032184600830078,
+        "reasons": [
+          "psnr_below_28",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.4138149679997696,
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "bkwind/0132_half",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "prediction_sha256": "dc59b03f5caa5ea5292d1a28b7f7f8c3f38ed2acf93f39354f69195c7e75f2a0",
+        "frames_time": [
+          133,
+          134,
+          135
+        ],
+        "files": {
+          "F0.png": "50a75be80d1d802a5a6b1a0310517e347b7311d54ba3e2f08ce82ec0b3742d10",
+          "F1.png": "7fc2106fe839542dd193ebcd69cabb0f49d78281405e6feb457be95d9d8e16ed",
+          "F2.png": "8039fff7a2e8fd8aa45f7093e0cc52d3e9f23fd808bbd575e1a73e66b77239b0"
+        },
+        "psnr": 33.01768112182617,
+        "ssim": 0.9868925213813782,
+        "roi": 22.033321380615234,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.421437292000064,
+        "span_s": 0.1,
+        "visual_review": {
+          "pass": true,
+          "reason": "Distinct wider rotor framing; visible blades and tower remain clean, without an obvious doubled blade."
+        },
+        "dct63bits": {
+          "F0.png": "e61987f80c84fccc",
+          "F1.png": "e61987f80c84fccc",
+          "F2.png": "e21987f80c86fccc"
+        }
+      },
+      {
+        "id": "bkwind/0192_half",
+        "source_sha256": "49f7eefe35ed9f770bc3f9a62d7ce5cd7a45d67bbf43147bb51a859254f6c74f",
+        "prediction_sha256": "f2a8d123a41f779a2c45a462299eb18380fe25c368b795763b3ab911426fb45c",
+        "frames_time": [
+          193,
+          194,
+          195
+        ],
+        "files": {
+          "F0.png": "ecc8cf90f453298a5606a2ffe2c081ae544d76fa1b82ca99d382befe9664b9c2",
+          "F1.png": "ae2ca685766a45bc1853f26b22fab88be3d9ddcbc4d0d00e3b9bb758dd08ae8c",
+          "F2.png": "7f994f219b774511c39ac4396995e0fdbc9e577e80da7e59f40e23aecfc42ae7"
+        },
+        "psnr": 35.6281852722168,
+        "ssim": 0.991034984588623,
+        "roi": 25.471485137939453,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.4891201089999413,
+        "span_s": 0.1,
+        "visual_review": {
+          "pass": true,
+          "reason": "Closer rotor framing with consistent midpoint and sharp blade edges; no duplicate tip or conspicuous ghosting."
+        },
+        "dct63bits": {
+          "F0.png": "f21d01f13a8338de",
+          "F1.png": "f21d01f33a8338da",
+          "F2.png": "f21d01f33e83319a"
+        }
+      }
+    ],
+    "reproduction": {
+      "video_frame_rate": 20,
+      "crop": "center square, scale 256x256 area, RGB24, no audio",
+      "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+      "opencv": "4.12.0",
+      "pillow": "13.0.0",
+      "frame_sha256_encoding": "Pillow PNG compress_level=2",
+      "fingerprint": "63 AC coefficients from DCT of 32x32 area grayscale, top-left 8x8 without DC, above median, big-endian packbits, final zero padding bit; near-match below .085 averaged over 3 frames",
+      "teacher_checkpoint": "google/film/TensorFlow2/film/1;Kaggle:1049",
+      "archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+      "teacher_framework": "tensorflow-cpu 2.19.1",
+      "release_clearance": false
+    }
   }
 }
