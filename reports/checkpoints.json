@@ -1,0 +1,28 @@
+[
+  {
+    "profile": "baseline_cpu_KD1",
+    "step": 1,
+    "weights_file": "weights.1.pt",
+    "weights_sha256": "93ea6216f561c7e75767ce970c245c0196d211575f8cbf8ad36b50775192d946",
+    "optimizer_sha256": "7142dfcbd7deb160a7d0697c093306b6a7f5145a131fdfb72b784d7595e1b555",
+    "private_archive": true
+  },
+  {
+    "profile": "supervision",
+    "step": 4,
+    "weights_file": "supervision.weights.pt",
+    "weights_sha256": "cd54fe3aedbed71157640ed9d5e2a39ff62a558aa2f48a6bce0f53cf9bd1fcb5",
+    "optimizer_sha256": "babd2f203e106ad0874813896348e243de5a26c386eb8df6929dc27a40e86ef3",
+    "private_archive": false,
+    "reloaded": true
+  },
+  {
+    "profile": "distillation",
+    "step": 4,
+    "weights_file": "distillation.weights.pt",
+    "weights_sha256": "c31e810ecfa3b76ba1f57c941077c51e01754da40b030d664e5de89b5134feba",
+    "optimizer_sha256": "c3f9c2743f58b0d19c9e9645e2194c77e0475e065151885029d48eb0488bd14c",
+    "private_archive": false,
+    "reloaded": true
+  }
+]

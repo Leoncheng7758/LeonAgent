@@ -1,0 +1,30 @@
+{
+  "date_jst": "2026-12-09T18:27:47+09:00",
+  "kd_baseline_steps": 1,
+  "matched_budget": 4,
+  "matched_four_way_means": {
+    "farneback": {
+      "psnr": 23.847250755670096,
+      "ssim": 0.7527889013290405
+    },
+    "teacher": {
+      "psnr": 24.111873360082924,
+      "ssim": 0.7656830350557963
+    },
+    "supervision": {
+      "psnr": 19.164527471066872,
+      "ssim": 0.4916369716326396
+    },
+    "distillation": {
+      "psnr": 19.163962036374677,
+      "ssim": 0.4915912051995595
+    }
+  },
+  "matched_holdout_source_count": 3,
+  "new_admitted_train_teacher_groups": 0,
+  "completed_teacher_inferences": 52,
+  "mean_inference_cpu_s": 0.16027546536537984,
+  "gpu_steps": 0,
+  "commercial_clearance": false,
+  "total_teacher_inferences_this_report": 64
+}

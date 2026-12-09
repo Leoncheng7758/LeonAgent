@@ -1,0 +1,112 @@
+{
+  "independent_new_originals": 5,
+  "sources": [
+    {
+      "id": "insect",
+      "author": "L. Shyamal",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File:Blaberidae_walking.webm&oldid=1027333383",
+      "sha256": "cb2cb4cf486cb57f7b1d7159b7b0ca7a4b38e504a4ab21db09850c31fde1e3a7",
+      "license": "CC0-1.0",
+      "declared_split": "eval",
+      "category": "articulated_occlusion"
+    },
+    {
+      "id": "water",
+      "author": "17davidsons",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File:Water_surface.webm&oldid=1305655836",
+      "sha256": "f9151005b131635b83d843b707364332874adacb66848a678ddad96b31779978",
+      "license": "CC0-1.0",
+      "declared_split": "eval",
+      "category": "deformation"
+    },
+    {
+      "id": "pool",
+      "author": "MarkBuckawicki",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File:Quick_Pool_Break.webm&oldid=462819491",
+      "sha256": "0f3520eb11d87ac39a3544e4e9082698a76b689abc9e830cdf4fdeb7903e4976",
+      "license": "CC0-1.0",
+      "declared_split": "train",
+      "category": "object_motion_occlusion"
+    },
+    {
+      "id": "street",
+      "author": "Ranch9613",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File:Hyperlapse_Frisco_Main_St_at_Toyota_Stadium.webm&oldid=1298293827",
+      "sha256": "39ff60f518756275abff61d79e51f6bc855a567c6073bcc6fd0a848515409662",
+      "license": "CC0-1.0",
+      "declared_split": "quarantine",
+      "category": "camera_vehicle_complex"
+    },
+    {
+      "id": "sands",
+      "author": "L. Shyamal",
+      "source_page": "https://commons.wikimedia.org/w/index.php?title=File:Teri_sands.webm&oldid=774390196",
+      "sha256": "e0c6f9d63f3d806331b52fbb6a8b4fa001286462ba341d5e8973debec6a9dcbe",
+      "license": "CC0-1.0",
+      "declared_split": "eval",
+      "category": "camera_motion"
+    }
+  ],
+  "usable_teacher_training_groups_in_initial_baseline": 1,
+  "qualifying_new_training_teacher_groups": 0,
+  "stage2_batch": {
+    "inputs": 4,
+    "windows": 84,
+    "executed_inferences": 52,
+    "seconds": 33.45336078599996,
+    "windows_per_second": 2.5109584814914476,
+    "acquire_seconds": 34.47549039399996,
+    "statuses": {
+      "metric_reject": 50,
+      "possible_cut_or_extreme_motion": 29,
+      "insufficient_motion": 3,
+      "pending_visual": 2
+    },
+    "grouped_family_scores": {
+      "insect:articulated_occlusion:high": {
+        "n": 7,
+        "numeric_pass": 0,
+        "mean_psnr": 20.112297373003273,
+        "mean_ssim": 0.6511497625282833,
+        "mean_cpu_s": 0.19544932971426274,
+        "ghosting_rate": null
+      },
+      "pool:object_motion_occlusion:high": {
+        "n": 1,
+        "numeric_pass": 0,
+        "mean_psnr": 21.993629797431314,
+        "mean_ssim": 0.9008603692054749,
+        "mean_cpu_s": 0.18434587700005522,
+        "ghosting_rate": null
+      },
+      "sands:camera_motion:high": {
+        "n": 28,
+        "numeric_pass": 2,
+        "mean_psnr": 27.22252232658729,
+        "mean_ssim": 0.7454893120697567,
+        "mean_cpu_s": 0.1512700884999926,
+        "ghosting_rate": null
+      },
+      "water:deformation:high": {
+        "n": 16,
+        "numeric_pass": 0,
+        "mean_psnr": 16.717377251011744,
+        "mean_ssim": 0.46704518236219883,
+        "mean_cpu_s": 0.1591419085000041,
+        "ghosting_rate": null
+      }
+    }
+  },
+  "separate_native_pool_diagnostic": {
+    "executed_teacher_inferences": 12,
+    "numeric_pass": 1,
+    "admitted": 0,
+    "reason": "numerical pass window lost moving balls from frame under camera blur; invalid motion content"
+  },
+  "qualitative_review": {
+    "n_fixed_eval_views": 3,
+    "noticeable_double_edges": 1,
+    "other_artifact": "water smears moving reflections",
+    "notes": "Three fixed evaluation windows only; not an estimate for the full batch."
+  }
+}
