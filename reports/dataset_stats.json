@@ -1731,5 +1731,168 @@
         "roi": 26.342973709106445
       }
     ]
+  },
+  "moderate_motion_actual": {
+    "jst": "2026-12-09T23:57:05+09:00",
+    "source_acquisition": {
+      "verified": 6,
+      "intended": [
+        "tram",
+        "catwheel",
+        "birdledge",
+        "lathe",
+        "ferris",
+        "bike",
+        "loop",
+        "mill"
+      ],
+      "issues": [
+        {
+          "source": "lathe",
+          "error": "AssertionError",
+          "reason": "source is smaller than 256px"
+        },
+        {
+          "source": "loop",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-3.0"
+        }
+      ],
+      "rate_limit": null
+    },
+    "source_count": 4,
+    "total_candidates": 116,
+    "screen_dispositions": {
+      "admitted": 15,
+      "near_duplicate": 20,
+      "visual_rejected": 66,
+      "low_motion": 4,
+      "cut_or_excess_motion": 11
+    },
+    "screen_cpu_s": 10.549158092999733,
+    "supervision_groups_new": 15,
+    "supervision_groups_total": 71,
+    "source_total": 32,
+    "teacher_calls": 16,
+    "teacher_mean_cpu_s": 0.6722560846875751,
+    "teacher_qa_s": 0.031561324249935296,
+    "teacher_decisions": {
+      "admit": 6,
+      "auto_reject": 9,
+      "visual_rejected": 1
+    },
+    "teacher_rejection_reasons": {
+      "psnr_below_28": 9,
+      "ssim_below_0.90": 9,
+      "motion_roi_psnr_below_21": 6
+    },
+    "kd_admitted_new": 6,
+    "kd_admitted_from_sources": 4,
+    "kd_admitted_total": 16,
+    "actual_cpu_kd": 6,
+    "actual_paired_cpu": 6,
+    "active_s": {
+      "film_kd": 27.011480647000553,
+      "supervision": 27.892028468000262
+    },
+    "last_step": 47,
+    "gpu_steps": 0,
+    "added_fees": 0,
+    "source_files": [
+      {
+        "id": "tram",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AGetty+Center+Tram+%28video%29+January+2026.webm&oldid=1298503312",
+        "author": "Alexis Doine",
+        "license": "CC0-1.0",
+        "original_sha1": "e9e3a70617349f53e6fc5a82316c67dbbb9e5967",
+        "original_sha256": "2ea1dcf9c0bf6b9630f920c5bf73ed5a6b1a774bb88d3119aede88205a4c485d"
+      },
+      {
+        "id": "catwheel",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AOcicat+on+Cat+Wheel.webm&oldid=773775809",
+        "author": "Oldperson",
+        "license": "CC0-1.0",
+        "original_sha1": "efdaac4669c26bb1bb8795b9db78a76a4211ad3b",
+        "original_sha256": "7f8397552787a0128981806d620910384997df4cf121f8eff28ee50e8218b120"
+      },
+      {
+        "id": "bike",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ABicycle+front+wheel+over+snow.webm&oldid=823251894",
+        "author": "Юрій Булка",
+        "license": "CC0-1.0",
+        "original_sha1": "6c8a96b800cf0263c563f7fcc76d805fe144b304",
+        "original_sha256": "6a6f70aeb9a73a1fdb4a662816ce6c9bda287d8d06bd3f8aef13d29b8a236d49"
+      },
+      {
+        "id": "mill",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AEllenroad+Ring+Mill+Engine%2C+Newhey%2C+Greater+Manchester%2C+England+in+operation+on+Sunday+03+Sep+2023+01.webm&oldid=1228054620",
+        "author": "Ridiculopathy",
+        "license": "CC0-1.0",
+        "original_sha1": "ea811414b563376ed699ed72bf10d9b235968a05",
+        "original_sha256": "eebedbfd83ddd4569ccc49381546ce1b5efae0feb73b54535352b7c3558139a2"
+      }
+    ],
+    "teacher_admitted": [
+      {
+        "id": "bike/0000",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ABicycle+front+wheel+over+snow.webm&oldid=823251894",
+        "source_sha256": "6a6f70aeb9a73a1fdb4a662816ce6c9bda287d8d06bd3f8aef13d29b8a236d49",
+        "license": "CC0-1.0",
+        "teacher_prediction_sha256": "d0520771b871e37a6cd517f1ea0eeec57219e2c4230ce7d82b562f00cb3339fb",
+        "psnr": 40.11785125732422,
+        "ssim": 0.9713525176048279,
+        "roi": 35.49488830566406
+      },
+      {
+        "id": "mill/0024",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEllenroad+Ring+Mill+Engine%2C+Newhey%2C+Greater+Manchester%2C+England+in+operation+on+Sunday+03+Sep+2023+01.webm&oldid=1228054620",
+        "source_sha256": "eebedbfd83ddd4569ccc49381546ce1b5efae0feb73b54535352b7c3558139a2",
+        "license": "CC0-1.0",
+        "teacher_prediction_sha256": "5f3344c78b09b2d7fa159eb95485e42cc2a607fe4979cb20f39e0a66158b33fa",
+        "psnr": 30.258453369140625,
+        "ssim": 0.9401501417160034,
+        "roi": 26.478134155273438
+      },
+      {
+        "id": "tram/0000",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AGetty+Center+Tram+%28video%29+January+2026.webm&oldid=1298503312",
+        "source_sha256": "2ea1dcf9c0bf6b9630f920c5bf73ed5a6b1a774bb88d3119aede88205a4c485d",
+        "license": "CC0-1.0",
+        "teacher_prediction_sha256": "1b20aa691cd5a4429c0163cf5e5fbb370b382dfbd9b91e51bb8389c04cd32299",
+        "psnr": 36.97359085083008,
+        "ssim": 0.9878132343292236,
+        "roi": 27.591014862060547
+      },
+      {
+        "id": "mill/0084",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEllenroad+Ring+Mill+Engine%2C+Newhey%2C+Greater+Manchester%2C+England+in+operation+on+Sunday+03+Sep+2023+01.webm&oldid=1228054620",
+        "source_sha256": "eebedbfd83ddd4569ccc49381546ce1b5efae0feb73b54535352b7c3558139a2",
+        "license": "CC0-1.0",
+        "teacher_prediction_sha256": "e24e1e5f6a1e6b3dcffee4415f2e5a3acf40059759487ed01fef8167c2c7e260",
+        "psnr": 31.225780487060547,
+        "ssim": 0.9399986267089844,
+        "roi": 29.995059967041016
+      },
+      {
+        "id": "bike/0384",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ABicycle+front+wheel+over+snow.webm&oldid=823251894",
+        "source_sha256": "6a6f70aeb9a73a1fdb4a662816ce6c9bda287d8d06bd3f8aef13d29b8a236d49",
+        "license": "CC0-1.0",
+        "teacher_prediction_sha256": "e0fd1f63a2751c17caef34c013a76e7930254995450cb382531407db082359ff",
+        "psnr": 30.763431549072266,
+        "ssim": 0.940141499042511,
+        "roi": 21.00813865661621
+      },
+      {
+        "id": "catwheel/0408",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AOcicat+on+Cat+Wheel.webm&oldid=773775809",
+        "source_sha256": "7f8397552787a0128981806d620910384997df4cf121f8eff28ee50e8218b120",
+        "license": "CC0-1.0",
+        "teacher_prediction_sha256": "80fb0ac0878da34d4c4cc14fa2895ba89f444f5f034eaa6967523ae1b3c86e7e",
+        "psnr": 28.679445266723633,
+        "ssim": 0.9095926880836487,
+        "roi": 23.5638427734375
+      }
+    ]
   }
 }

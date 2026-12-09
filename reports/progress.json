@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-09T23:38:02+09:00",
-  "phase": "FILM CC0 rotor batch: matched real-only continuation",
+  "jst": "2026-12-09T23:57:05+09:00",
+  "phase": "Real moderate motion FILM paired continuation",
   "stats": {
     "by_scene": {
       "insect": {
@@ -1588,6 +1588,283 @@
       "prior_supervision": [
         24.63611225290503,
         0.656526247660319
+      ],
+      "farneback": [
+        28.527316767167523,
+        0.7524156828721364
+      ]
+    },
+    "gpu_steps": 0,
+    "added_fees": 0
+  },
+  "moderate_motion_actual": {
+    "jst": "2026-12-09T23:57:05+09:00",
+    "source_acquisition": {
+      "verified": 6,
+      "intended": [
+        "tram",
+        "catwheel",
+        "birdledge",
+        "lathe",
+        "ferris",
+        "bike",
+        "loop",
+        "mill"
+      ],
+      "issues": [
+        {
+          "source": "lathe",
+          "error": "AssertionError",
+          "reason": "source is smaller than 256px"
+        },
+        {
+          "source": "loop",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-3.0"
+        }
+      ],
+      "rate_limit": null
+    },
+    "source_count": 4,
+    "total_candidates": 116,
+    "screen_dispositions": {
+      "admitted": 15,
+      "near_duplicate": 20,
+      "visual_rejected": 66,
+      "low_motion": 4,
+      "cut_or_excess_motion": 11
+    },
+    "screen_cpu_s": 10.549158092999733,
+    "supervision_groups_new": 15,
+    "supervision_groups_total": 71,
+    "source_total": 32,
+    "teacher_calls": 16,
+    "teacher_mean_cpu_s": 0.6722560846875751,
+    "teacher_qa_s": 0.031561324249935296,
+    "teacher_decisions": {
+      "admit": 6,
+      "auto_reject": 9,
+      "visual_rejected": 1
+    },
+    "teacher_rejection_reasons": {
+      "psnr_below_28": 9,
+      "ssim_below_0.90": 9,
+      "motion_roi_psnr_below_21": 6
+    },
+    "kd_admitted_new": 6,
+    "kd_admitted_from_sources": 4,
+    "kd_admitted_total": 16,
+    "actual_cpu_kd": 6,
+    "actual_paired_cpu": 6,
+    "active_s": {
+      "film_kd": 27.011480647000553,
+      "supervision": 27.892028468000262
+    },
+    "last_step": 47,
+    "checkpoint": {
+      "film_kd": {
+        "mode": "film_kd",
+        "parent_step": 41,
+        "parent_weights_sha256": "4ec77f5e94843ec59f97680562c84b885b8309ab6b0bf5268f7b928ffadef474",
+        "parent_optimizer_sha256": "edc6048d65e398b18d4a8f0933d3d41707b51369011f3be5fd09a59aa0aaa138",
+        "absolute_step": 47,
+        "actual_new_steps": 6,
+        "weights": "LeonFrame_V01_film_kd_Step47_Weights.pt",
+        "resume": "LeonFrame_V01_film_kd_Step47_Resume.pt",
+        "sha256": {
+          "weights": "45d2ec409dc8a7b21a64fe34274976c5430bc8ac223697c4e70c9bc0c127d486",
+          "optimizer_rng_cursor": "ebc34df5ce0b6650e66c960670f74c3843805fb842d5f17b9069baf411ecd269"
+        },
+        "runs": [
+          {
+            "absolute_step": 42,
+            "group": "bike/0000",
+            "true_frame_l1": 0.03901628835592419,
+            "teacher_l1": 0.037017885013483465,
+            "weighted_loss": 0.03826688672415912,
+            "teacher_output_gradient_norm_sum": 0.002391647722106427,
+            "parameter_grad_norm": 0.08584675937891006,
+            "seconds": 4.591412572000081,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 43,
+            "group": "mill/0024",
+            "true_frame_l1": 0.0402706996537745,
+            "teacher_l1": 0.013312836177647114,
+            "weighted_loss": 0.030161500675603747,
+            "teacher_output_gradient_norm_sum": 0.0023733926936984062,
+            "parameter_grad_norm": 0.1344403177499771,
+            "seconds": 4.614506084999903,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 44,
+            "group": "tram/0000",
+            "true_frame_l1": 0.018863822449930012,
+            "teacher_l1": 0.012175799231044948,
+            "weighted_loss": 0.01635581359732896,
+            "teacher_output_gradient_norm_sum": 0.0023910631716717035,
+            "parameter_grad_norm": 0.17403258383274078,
+            "seconds": 4.484700759000134,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 45,
+            "group": "mill/0084",
+            "true_frame_l1": 0.09687929367646575,
+            "teacher_l1": 0.08400718844495714,
+            "weighted_loss": 0.0920522534288466,
+            "teacher_output_gradient_norm_sum": 0.0023748506500851363,
+            "parameter_grad_norm": 0.0744338259100914,
+            "seconds": 4.512505490999956,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 46,
+            "group": "bike/0384",
+            "true_frame_l1": 0.026117256842553616,
+            "teacher_l1": 0.021175827481783926,
+            "weighted_loss": 0.024264220613986254,
+            "teacher_output_gradient_norm_sum": 0.002392061665887013,
+            "parameter_grad_norm": 0.12908409535884857,
+            "seconds": 4.426915175000431,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 47,
+            "group": "catwheel/0408",
+            "true_frame_l1": 0.06078122230246663,
+            "teacher_l1": 0.04966339189559221,
+            "weighted_loss": 0.05661203572526574,
+            "teacher_output_gradient_norm_sum": 0.0023281192989088595,
+            "parameter_grad_norm": 0.06691181659698486,
+            "seconds": 4.381440565000048,
+            "device": "CPU",
+            "teacher_output_used": true
+          }
+        ],
+        "reload_identical": true,
+        "wall_s": 31.273824131999845,
+        "peak_rss_mib": 1965.55859375
+      },
+      "supervision": {
+        "mode": "supervision",
+        "parent_step": 41,
+        "parent_weights_sha256": "6651b0754cba347cefbfe6ba75ef4eb3b08e52a07440cfdf3a146c5ba615732f",
+        "parent_optimizer_sha256": "5e8164b22c2009a3a3a4da758e02adcdf09ed9f382b40b1dd84e0c10465e7d9a",
+        "absolute_step": 47,
+        "actual_new_steps": 6,
+        "weights": "LeonFrame_V01_supervision_Step47_Weights.pt",
+        "resume": "LeonFrame_V01_supervision_Step47_Resume.pt",
+        "sha256": {
+          "weights": "b23753c2b9ec934ea1f5778a779f65978322699bdd7a38bf5ffd74a18a591b68",
+          "optimizer_rng_cursor": "faa4d511f17864cd0a81932b2cb901dafbd8736eda5cae6981cec761724a82a7"
+        },
+        "runs": [
+          {
+            "absolute_step": 42,
+            "group": "bike/0000",
+            "true_frame_l1": 0.03900709410663694,
+            "teacher_l1": null,
+            "weighted_loss": 0.03900709410663694,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.07881700992584229,
+            "seconds": 4.6487066120002964,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 43,
+            "group": "mill/0024",
+            "true_frame_l1": 0.04025887418538332,
+            "teacher_l1": null,
+            "weighted_loss": 0.04025887418538332,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.1087590754032135,
+            "seconds": 4.496237401999679,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 44,
+            "group": "tram/0000",
+            "true_frame_l1": 0.018879205686971545,
+            "teacher_l1": null,
+            "weighted_loss": 0.018879205686971545,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.1585506647825241,
+            "seconds": 4.463603773000159,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 45,
+            "group": "mill/0084",
+            "true_frame_l1": 0.0968959117308259,
+            "teacher_l1": null,
+            "weighted_loss": 0.0968959117308259,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.06593261659145355,
+            "seconds": 4.72790609599997,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 46,
+            "group": "bike/0384",
+            "true_frame_l1": 0.02616639668121934,
+            "teacher_l1": null,
+            "weighted_loss": 0.02616639668121934,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.11723731458187103,
+            "seconds": 4.619500328999948,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 47,
+            "group": "catwheel/0408",
+            "true_frame_l1": 0.060790058225393295,
+            "teacher_l1": null,
+            "weighted_loss": 0.060790058225393295,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.06172412261366844,
+            "seconds": 4.936074256000211,
+            "device": "CPU",
+            "teacher_output_used": false
+          }
+        ],
+        "reload_identical": true,
+        "wall_s": 31.46855196899969,
+        "peak_rss_mib": 1985.25390625
+      }
+    },
+    "regression": {
+      "film_kd": [
+        24.61580382925237,
+        0.6569967945416768
+      ],
+      "supervision": [
+        24.56494024474571,
+        0.6565826396147411
+      ],
+      "step31": [
+        24.55575530567965,
+        0.6558766802151997
+      ],
+      "prior_kd": [
+        24.484314023075395,
+        0.651190992196401
+      ],
+      "prior_supervision": [
+        24.495452738152085,
+        0.6514319399992625
       ],
       "farneback": [
         28.527316767167523,

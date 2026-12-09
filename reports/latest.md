@@ -1,3 +1,11 @@
+# LeonFrame V0.1 | 2026-12-09T23:57:05+09:00
+- Commons batch checked eight file titles and verified six file-level CC0 originals. One existing bird original was excluded by source SHA-256 and one ferris-wheel clip was excluded as gameplay containing third-party assets. Four new real sources passed source gating (distant tram, cat in wheel, bicycle-snow parallax, mill mechanism); no new HTTP 429.
+- 116 real candidate windows, automatic screening 10.55s, disposition {'admitted': 15, 'near_duplicate': 20, 'visual_rejected': 66, 'low_motion': 4, 'cut_or_excess_motion': 11}. 15 true-frame supervised candidates admitted from 4 source originals; project total 71 / 32. Verified no replay of the frozen sources.
+- Actual official FILM CPU predictions 16 from 4 sources, average 0.672s; QA/cache 0.032s, excluding human review. Decisions {'admit': 6, 'auto_reject': 9, 'visual_rejected': 1}, real teacher admissions +6 from 4 originals, total 16/100; the quality threshold is unchanged. 
+- Same samples/order/budget from the two Step 41 checkpoints: 6 real CPU KD updates (27.01s active) and 6 matched CPU supervision updates (27.89s), both at Step 47; checkpoint reloaded. Same 15 windows: KD 24.61580 dB / 0.65700, matched 24.56494 dB / 0.65658, prior KD 24.48431 dB / 0.65119, Farneback 28.52732 dB / 0.75242. Not a product signoff.
+- SDK remains fixed at private Step 36. GPU 0 updates/seconds, zero additional fees; rights check before release and December 18 target unchanged.
+
+## Previous verified record
 # LeonFrame V0.1 | 2026-12-09T23:38:02+09:00
 - While the fixed private Step 36 SDK was packaged and independently run, the research branch continued. Step 36 SDK was not overwritten. Original SDK weights and optimizer remain private; this repo stores only code, metrics, and hashes.
 - Four new file-level CC0 original turbine sources passed SHA-1 verification and original-source separation. 87 candidate windows, disposition {'admitted': 12, 'visual_rejected': 57, 'near_duplicate': 18}. 12 new real supervised groups, project total 56/28 independent original videos.
