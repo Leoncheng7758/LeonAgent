@@ -1,3 +1,10 @@
+# LeonVideo internal interpolation (LeonFrame 57M) | 2026-12-10T00:51:50+09:00
+- 4 source files verified, 4 proceeded to local screening. 122 real candidate windows: {'low_motion': 46, 'visual_rejected': 27, 'near_duplicate': 45, 'admitted': 4}. 4 newly admitted supervision groups from 2 independent originals, cumulative 83 / 36. Screen 6.09s; end-to-end batch 144.2s including acquisition and manual review.
+- Official FILM v1 on CPU: 4 predictions (0.9285350574998574s average). {'admit': 4}; overlapping failures {}. +4 actual teacher groups from 2 originals, cumulative 25/100. No lowered gates or held-out samples in training.
+- Paired Step 52 restarts ran 4 independent real CPU optimizer updates each, at Step 56. Both restored with identical output; active optimizer time {'film_kd': 18.512381103000735, 'supervision': 19.43795039000088}. Same 15-window regression: KD 24.64763 dB / 0.65863; supervision 24.65568 dB / 0.65865; prior KD 24.71950 dB; Farneback 28.52732 dB. Fixed regression is not final product acceptance.
+- The user's Step 36 SDK is unchanged. GPU 0 steps, zero additional fees. December 18 remains a target, not commercial release approval. Text-to-image work is separate.
+
+## Previous verified record
 # LeonFrame V0.1 | 2026-12-10T00:24:23+09:00
 - Commons checked 13 file titles, verified 11 eligible originals before isolation; 4 new source originals went through training-data screening. 7 were excluded or reserved prior to training. Acquisition and provenance exclusions: [{'source': 'braid', 'error': 'AssertionError', 'reason': 'size over bounded batch budget'}, {'source': 'stilt', 'error': 'AssertionError', 'reason': 'size over bounded batch budget'}].
 - 152 real candidate windows, automatic screening 14.47s, disposition {'visual_rejected': 58, 'near_duplicate': 39, 'low_motion': 36, 'admitted': 8, 'cut_or_excess_motion': 11}. 8 true-frame supervised candidates admitted from 2 source originals; project total 79 / 34. Verified no replay of the frozen sources. Observed wall-clock from first request through new training-sample acceptance: 551.4s; it includes the two bounded batches, quarantine and manual decisions.

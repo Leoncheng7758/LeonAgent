@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-10T00:24:23+09:00",
-  "phase": "Real moderate motion FILM paired continuation",
+  "jst": "2026-12-10T00:51:50+09:00",
+  "phase": "Real-source paired FILM continuation",
   "stats": {
     "by_scene": {
       "insect": {
@@ -2237,5 +2237,240 @@
     },
     "gpu_steps": 0,
     "added_fees": 0
+  },
+  "real_motion_0043_actual": {
+    "jst": "2026-12-10T00:51:50+09:00",
+    "acquisition": {
+      "verified": 4,
+      "intended": [
+        "tinybell",
+        "boatpan",
+        "ballroll",
+        "steamtractor",
+        "railarrival",
+        "yardtrain",
+        "airpan",
+        "dragonboat"
+      ],
+      "issues": [
+        {
+          "source": "boatpan",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "ballroll",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-3.0"
+        },
+        {
+          "source": "steamtractor",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        },
+        {
+          "source": "yardtrain",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: pd"
+        }
+      ],
+      "rate_limit": null
+    },
+    "filtered_source_count": 4,
+    "excluded_source_count": 0,
+    "screened_candidates": 122,
+    "candidate_disposition": {
+      "low_motion": 46,
+      "visual_rejected": 27,
+      "near_duplicate": 45,
+      "admitted": 4
+    },
+    "screen_cpu_s": 6.0901483719999305,
+    "observed_end_to_end_sample_admission_s": 144.2203505039215,
+    "accepted_supervised_groups_new": 4,
+    "accepted_supervised_groups_total": 83,
+    "new_independent_video_sources": 2,
+    "independent_video_sources_total": 36,
+    "official_cpu_film_calls": 4,
+    "official_cpu_film_average_s": 0.9285350574998574,
+    "official_cpu_film_qc_cache_s": 0.032113008250235,
+    "film_decisions": {
+      "admit": 4
+    },
+    "film_rejections_overlapping": {},
+    "new_true_kd_groups": 4,
+    "new_true_kd_sources": 2,
+    "total_true_kd_groups": 25,
+    "cpu_paired_updates_each": 4,
+    "active_optimizer_s": {
+      "film_kd": 18.512381103000735,
+      "supervision": 19.43795039000088
+    },
+    "recorded_absolute_step": 56,
+    "checkpoint": {
+      "film_kd": {
+        "mode": "film_kd",
+        "parent_step": 52,
+        "parent_weights_sha256": "ec72e17db00705abb9ff792e932bb6ce272215ea9288d9643ea374727c4d3a79",
+        "parent_optimizer_sha256": "7431788532219c2fdc1d710c3478bd1cddc7f0114fd3da058927c096cb78f5ea",
+        "absolute_step": 56,
+        "actual_new_steps": 4,
+        "weights": "LeonFrame_V01_film_kd_Step56_Weights.pt",
+        "resume": "LeonFrame_V01_film_kd_Step56_Resume.pt",
+        "sha256": {
+          "weights": "786fae66cf758b62bdba0c195c50a899f27674a6470279bce89e9a2daf2c743d",
+          "optimizer_rng_cursor": "2c3c1ca6146cb6118e81187afa4d8b668e0e0e1994f4882964beccc98f057585"
+        },
+        "runs": [
+          {
+            "absolute_step": 53,
+            "group": "airpan/0168",
+            "true_frame_l1": 0.022353789070621133,
+            "teacher_l1": 0.021411707857623696,
+            "weighted_loss": 0.02200050838291645,
+            "teacher_output_gradient_norm_sum": 0.0023920799139887094,
+            "parameter_grad_norm": 0.08473209291696548,
+            "seconds": 4.617370144000233,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 54,
+            "group": "dragonboat/0084",
+            "true_frame_l1": 0.022571311274077743,
+            "teacher_l1": 0.018275917565915734,
+            "weighted_loss": 0.0209605383570306,
+            "teacher_output_gradient_norm_sum": 0.002391879097558558,
+            "parameter_grad_norm": 0.12017133086919785,
+            "seconds": 4.49719049199939,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 55,
+            "group": "dragonboat/0312",
+            "true_frame_l1": 0.013817550090607256,
+            "teacher_l1": 0.011609748617047444,
+            "weighted_loss": 0.012989624170586467,
+            "teacher_output_gradient_norm_sum": 0.0023915929486975074,
+            "parameter_grad_norm": 0.13330601155757904,
+            "seconds": 4.777993047000564,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 56,
+            "group": "dragonboat/0432",
+            "true_frame_l1": 0.02114031376549974,
+            "teacher_l1": 0.019382888975087553,
+            "weighted_loss": 0.020481279294472188,
+            "teacher_output_gradient_norm_sum": 0.002391879097558558,
+            "parameter_grad_norm": 0.0905163586139679,
+            "seconds": 4.619827420000547,
+            "device": "CPU",
+            "teacher_output_used": true
+          }
+        ],
+        "reload_identical": true,
+        "wall_s": 23.651800973999343,
+        "peak_rss_mib": 1953.30859375
+      },
+      "supervision": {
+        "mode": "supervision",
+        "parent_step": 52,
+        "parent_weights_sha256": "8dd0d363b15f03d924ac127700b88fb39e0d75508016e1919e82595a6305bc5c",
+        "parent_optimizer_sha256": "e5f5d481a555c4977250bbc6a6ad7f37925d7054a79ee83c2549156b744086d3",
+        "absolute_step": 56,
+        "actual_new_steps": 4,
+        "weights": "LeonFrame_V01_supervision_Step56_Weights.pt",
+        "resume": "LeonFrame_V01_supervision_Step56_Resume.pt",
+        "sha256": {
+          "weights": "8480369c0e446b80ae81abd6737c258e83caa24a5014b5562a0f9eb0c90b2e48",
+          "optimizer_rng_cursor": "a1662bc0a0f8395c77c4bc44181ab89957dbc7ef3a6fc1f6f9c9ea9e8b051b6d"
+        },
+        "runs": [
+          {
+            "absolute_step": 53,
+            "group": "airpan/0168",
+            "true_frame_l1": 0.02236691629514098,
+            "teacher_l1": null,
+            "weighted_loss": 0.02236691629514098,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.08455314487218857,
+            "seconds": 4.971440987000278,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 54,
+            "group": "dragonboat/0084",
+            "true_frame_l1": 0.02255139494081959,
+            "teacher_l1": null,
+            "weighted_loss": 0.02255139494081959,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.10219467431306839,
+            "seconds": 4.512129200000345,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 55,
+            "group": "dragonboat/0312",
+            "true_frame_l1": 0.013774963328614831,
+            "teacher_l1": null,
+            "weighted_loss": 0.013774963328614831,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.12015790492296219,
+            "seconds": 5.098737250999875,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 56,
+            "group": "dragonboat/0432",
+            "true_frame_l1": 0.02114318881649524,
+            "teacher_l1": null,
+            "weighted_loss": 0.02114318881649524,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.08569218218326569,
+            "seconds": 4.85564295200038,
+            "device": "CPU",
+            "teacher_output_used": false
+          }
+        ],
+        "reload_identical": true,
+        "wall_s": 23.71618622099959,
+        "peak_rss_mib": 1946.6328125
+      }
+    },
+    "fixed_regression": {
+      "film_kd": [
+        24.647627209161584,
+        0.6586278518040974
+      ],
+      "supervision": [
+        24.655677024979763,
+        0.6586527407169342
+      ],
+      "step31": [
+        24.55575530567965,
+        0.6558766802151997
+      ],
+      "prior_kd": [
+        24.719502115554814,
+        0.6587538103262583
+      ],
+      "prior_supervision": [
+        24.67786716851713,
+        0.6585767507553101
+      ],
+      "farneback": [
+        28.527316767167523,
+        0.7524156828721364
+      ]
+    },
+    "gpu_steps": 0,
+    "added_fees": 0,
+    "commercial_release_approved": false
   }
 }

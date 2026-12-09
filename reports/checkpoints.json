@@ -286,5 +286,31 @@
     },
     "parent_weights_sha256": "b23753c2b9ec934ea1f5778a779f65978322699bdd7a38bf5ffd74a18a591b68",
     "reloaded_identical": true
+  },
+  {
+    "profile": "real_film_0043_film_kd",
+    "private_archive": true,
+    "step": 56,
+    "weights_file": "LeonFrame_V01_film_kd_Step56_Weights.pt",
+    "optimizer_rng_cursor_file": "LeonFrame_V01_film_kd_Step56_Resume.pt",
+    "sha256": {
+      "weights": "786fae66cf758b62bdba0c195c50a899f27674a6470279bce89e9a2daf2c743d",
+      "optimizer_rng_cursor": "2c3c1ca6146cb6118e81187afa4d8b668e0e0e1994f4882964beccc98f057585"
+    },
+    "parent_weights_sha256": "ec72e17db00705abb9ff792e932bb6ce272215ea9288d9643ea374727c4d3a79",
+    "reloaded_identical": true
+  },
+  {
+    "profile": "real_film_0043_supervision",
+    "private_archive": true,
+    "step": 56,
+    "weights_file": "LeonFrame_V01_supervision_Step56_Weights.pt",
+    "optimizer_rng_cursor_file": "LeonFrame_V01_supervision_Step56_Resume.pt",
+    "sha256": {
+      "weights": "8480369c0e446b80ae81abd6737c258e83caa24a5014b5562a0f9eb0c90b2e48",
+      "optimizer_rng_cursor": "a1662bc0a0f8395c77c4bc44181ab89957dbc7ef3a6fc1f6f9c9ea9e8b051b6d"
+    },
+    "parent_weights_sha256": "8dd0d363b15f03d924ac127700b88fb39e0d75508016e1919e82595a6305bc5c",
+    "reloaded_identical": true
   }
 ]

@@ -2150,5 +2150,184 @@
         "isolation_reason": "prospective final holdout; no inspection/model scoring or training"
       }
     ]
+  },
+  "real_motion_0043_actual": {
+    "jst": "2026-12-10T00:51:50+09:00",
+    "acquisition": {
+      "verified": 4,
+      "intended": [
+        "tinybell",
+        "boatpan",
+        "ballroll",
+        "steamtractor",
+        "railarrival",
+        "yardtrain",
+        "airpan",
+        "dragonboat"
+      ],
+      "issues": [
+        {
+          "source": "boatpan",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "ballroll",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-3.0"
+        },
+        {
+          "source": "steamtractor",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        },
+        {
+          "source": "yardtrain",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: pd"
+        }
+      ],
+      "rate_limit": null
+    },
+    "filtered_source_count": 4,
+    "excluded_source_count": 0,
+    "screened_candidates": 122,
+    "candidate_disposition": {
+      "low_motion": 46,
+      "visual_rejected": 27,
+      "near_duplicate": 45,
+      "admitted": 4
+    },
+    "screen_cpu_s": 6.0901483719999305,
+    "observed_end_to_end_sample_admission_s": 144.2203505039215,
+    "accepted_supervised_groups_new": 4,
+    "accepted_supervised_groups_total": 83,
+    "new_independent_video_sources": 2,
+    "independent_video_sources_total": 36,
+    "official_cpu_film_calls": 4,
+    "official_cpu_film_average_s": 0.9285350574998574,
+    "official_cpu_film_qc_cache_s": 0.032113008250235,
+    "film_decisions": {
+      "admit": 4
+    },
+    "film_rejections_overlapping": {},
+    "new_true_kd_groups": 4,
+    "new_true_kd_sources": 2,
+    "total_true_kd_groups": 25,
+    "cpu_paired_updates_each": 4,
+    "active_optimizer_s": {
+      "film_kd": 18.512381103000735,
+      "supervision": 19.43795039000088
+    },
+    "recorded_absolute_step": 56,
+    "gpu_steps": 0,
+    "added_fees": 0,
+    "commercial_release_approved": false,
+    "source_files": [
+      {
+        "id": "tinybell",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3A1307kleineKlapper.webm&oldid=1140140427",
+        "author": "HelgeRieder",
+        "license": "CC0-1.0",
+        "original_sha1": "e34f703ee0f572c4ac647cbf738714d205017121",
+        "original_sha256": "ca1721cd8fa0ad99da52e894ed6530effc92cb335e7bd8c0b072cf6f16103921"
+      },
+      {
+        "id": "railarrival",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3A20240625+CR400AF-2079%40G5618.webm&oldid=1014932171",
+        "author": "TrainGuyHK102",
+        "license": "CC0-1.0",
+        "original_sha1": "72d362a5196c8b7d114592080ba3979d37966707",
+        "original_sha256": "8f7e6c9278eb5132f272214a7aa4462232a93b6aef3395c4e662947bea47415e"
+      },
+      {
+        "id": "airpan",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ASecuencia+01.webm&oldid=1033172063",
+        "author": "Experienciausuario",
+        "license": "CC0-1.0",
+        "original_sha1": "ad42e911011d6f3a60e0c5c5982218981e13f83e",
+        "original_sha256": "46d165858e41e3a49fcf30262cd4876f5f65f8f9be2c5560f98b74aef602ee03"
+      },
+      {
+        "id": "dragonboat",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ADragon+boat+training+session+at+sunrise+on+a+cloudy+morning.webm&oldid=1198429521",
+        "author": "JaredMcKenzie",
+        "license": "CC0-1.0",
+        "original_sha1": "c4dc9ff10ca913f65afeb5c23fac1ead4630cd81",
+        "original_sha256": "c2384510bd1eb8dc9f109e7c725566e8bc5417a1af59c5dc0342c66be4f94734"
+      }
+    ],
+    "real_supervision_admitted": [
+      {
+        "id": "airpan/0168",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ASecuencia+01.webm&oldid=1033172063",
+        "source_sha256": "46d165858e41e3a49fcf30262cd4876f5f65f8f9be2c5560f98b74aef602ee03",
+        "files": {
+          "F0.png": "ddf8e0a662b8474f09ae7b10c8d754df07b1a3192ea3b1593ab678d1ddda5da4",
+          "F1.png": "eaf96931ffda2cb4ce74838efd5e35907caa750700083b79ce0cbd0369fef826",
+          "F2.png": "3e30523de5fd6f17c343a47d605c5019c84e3ebf601f63a0fa9fd5c9800d94f3"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "dragonboat/0084",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ADragon+boat+training+session+at+sunrise+on+a+cloudy+morning.webm&oldid=1198429521",
+        "source_sha256": "c2384510bd1eb8dc9f109e7c725566e8bc5417a1af59c5dc0342c66be4f94734",
+        "files": {
+          "F0.png": "c50d5a08857518c1029b8a9ba969e3e6c8e72a61d267ed240fca57f52ec012c5",
+          "F1.png": "bd51ec285c945fdb037a46e815ffe48d63c2a9bcc95e4972e56dcd99c98a2b35",
+          "F2.png": "235695b3f2f535482ab854a66c63de25138dfcf271d16418d89317f24e644d7d"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "dragonboat/0312",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ADragon+boat+training+session+at+sunrise+on+a+cloudy+morning.webm&oldid=1198429521",
+        "source_sha256": "c2384510bd1eb8dc9f109e7c725566e8bc5417a1af59c5dc0342c66be4f94734",
+        "files": {
+          "F0.png": "4bba09aab8630c9e8a2a52fccdead0efb1c075483ce70db9f17a5ac53849c329",
+          "F1.png": "d14154f5633fd7fcdf08a181ce425de7a052a471b6305c238e2cf489e3d64e8d",
+          "F2.png": "7b0a148b6ca60c0cf2499b0f9294ef14ee400ff065b4c767496ccd695440cee3"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "dragonboat/0432",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ADragon+boat+training+session+at+sunrise+on+a+cloudy+morning.webm&oldid=1198429521",
+        "source_sha256": "c2384510bd1eb8dc9f109e7c725566e8bc5417a1af59c5dc0342c66be4f94734",
+        "files": {
+          "F0.png": "e186bf9c969dfeafeb727720a08b130f41c9a5a34bed063c511a21cb67e98cd8",
+          "F1.png": "f040d185c576e83135656ea20515a9af932893a4e43eeb93b8a3454064644635",
+          "F2.png": "6a5726ef38f4bf2af2707b181ee0019c2817c5260b040aad9454e4168579b881"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "film_admitted": [
+      {
+        "id": "airpan/0168",
+        "source_sha256": "46d165858e41e3a49fcf30262cd4876f5f65f8f9be2c5560f98b74aef602ee03",
+        "license": "CC0-1.0",
+        "teacher_sha256": "4790e4b250cc4d10d639791ed4b7ebbe8dcea8657ee16cfc7720ad5b56e36913"
+      },
+      {
+        "id": "dragonboat/0084",
+        "source_sha256": "c2384510bd1eb8dc9f109e7c725566e8bc5417a1af59c5dc0342c66be4f94734",
+        "license": "CC0-1.0",
+        "teacher_sha256": "cf18236222c7508e57236ac772844a871624be3c0ec7bb870044ffe184a2bd47"
+      },
+      {
+        "id": "dragonboat/0312",
+        "source_sha256": "c2384510bd1eb8dc9f109e7c725566e8bc5417a1af59c5dc0342c66be4f94734",
+        "license": "CC0-1.0",
+        "teacher_sha256": "d51768e58e3c4e728eebe8844100f0c1bd2db4ea1e16487fa87b7b4d03e0028f"
+      },
+      {
+        "id": "dragonboat/0432",
+        "source_sha256": "c2384510bd1eb8dc9f109e7c725566e8bc5417a1af59c5dc0342c66be4f94734",
+        "license": "CC0-1.0",
+        "teacher_sha256": "d9aff5fc9d741bc258474ca5de525ea76e3ce468f8021a4777f897d949e746d9"
+      }
+    ]
   }
 }
