@@ -13,3 +13,9 @@ RIFE 4.25-lite 实际 CPU 可运行，最初严格加载报额外键，已按作
 - 本轮现有 CPU 有效；免费 GPU 未确认可用。文件级 CC0 视频提供 3 个有效窗口，但未实施端到端批量合格产能测试；不可推算。12月18日仍为目标。
 
 - 2026-12-09T19:20:09+09:00 FILM 完成100个冻结测试；23个综合过线集中在2类运动，保留独立新训练源，不使用留出作蒸馏补数。现有学生独立对照仍落后传统光流；下一轮需扩大训练源，再作匹配 A/B，而非对已有同一视频反复跑步数。
+
+## P0 免费 GPU 核查
+- Colab：已登录原项目会话，实际点击 Connect GPU。页面响应 200 但拒绝分配，错误标题 `Cannot connect to GPU backend`，正文 `You cannot currently connect to a GPU due to usage limits in Colab.` 未切换 CPU、未购买计算单元、未重跑旧 Wan。历史同项目早期100M试验记录曾显示 Tesla T4 和 80 步，不属于本次 57M V0.1。
+- Kaggle：已确认 Code 入口当前未登录，账户配额及加速器未验证、未启动。Google Cloud Billing：本会话访问返回 403/Site Unavailable；未验证实时赠金或 GPU 配额，未启动、升级、购买资源。
+- 当前 GPU 型号/显存/CUDA、Torch 与 TensorFlow GPU 检测、FILM GPU 耗时及加速比均未测；GPU运行 0 秒，GPU优化器 0 步，新增合格商用蒸馏 0。CPU 同窗最终参照 1.793711 秒/组；早期30窗的1.87不是完整100窗基准。
+- 独立 Notebook 支持免费T4手动确认、两框架实机检测、100固定窗推理、导入 CPU Step8 权重及优化器、AMP、动态批量/累积和真实步计数。完成静态编译、输入哈希隔离检查、无 GPU 的停止测试；不能代替 GPU 实测。私有文件不在本仓库。商用 KD 保持关闭。

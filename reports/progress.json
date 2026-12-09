@@ -171,5 +171,36 @@
   "new_teacher_qualified_for_commercial_train": 0,
   "new_teacher_distillation_cpu_steps": 0,
   "new_teacher_distillation_gpu_steps": 0,
-  "verified_production_throughput": null
+  "verified_production_throughput": null,
+  "gpu_p0": {
+    "status": "blocked",
+    "colab": {
+      "attempted": true,
+      "authenticated_existing_session": true,
+      "result": "usage_limit_gpu_backend_denial",
+      "ui_title": "Cannot connect to GPU backend",
+      "ui_message": "You cannot currently connect to a GPU due to usage limits in Colab.",
+      "cpu_fallback": false,
+      "purchased": false
+    },
+    "kaggle": {
+      "status": "not_signed_in",
+      "account_quota_verified": false
+    },
+    "google_cloud": {
+      "billing_console_status": 403,
+      "realtime_credits_verified": false,
+      "gpu_quota_verified": false,
+      "started": false
+    },
+    "gpu_model": null,
+    "vram_mib": null,
+    "cuda": null,
+    "gpu_seconds": 0,
+    "film_gpu_calls": 0,
+    "film_gpu_latency_s": null,
+    "matched_speedup": null,
+    "actual_gpu_optimizer_steps": 0,
+    "new_qualified_distill_train_groups": 0
+  }
 }
