@@ -7556,5 +7556,763 @@
     },
     "private_checkpoint_new": null,
     "throughput_formal": null
+  },
+  "real_motion_0713_inventory_pending": {
+    "jst": "2026-12-10T07:17:38+09:00",
+    "acquisition": {
+      "verified": 4,
+      "intended": [
+        "ballwim",
+        "friction",
+        "mass",
+        "escalator",
+        "stirlingmarble",
+        "traction",
+        "freight",
+        "stadler",
+        "lightvta",
+        "candleblue",
+        "candlecorona",
+        "candleled",
+        "deepfish",
+        "cloudybeach"
+      ],
+      "issues": [
+        {
+          "source": "ballwim",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        },
+        {
+          "source": "friction",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "mass",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        },
+        {
+          "source": "escalator",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-4.0"
+        },
+        {
+          "source": "stirlingmarble",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-3.0"
+        },
+        {
+          "source": "traction",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        },
+        {
+          "source": "freight",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        },
+        {
+          "source": "lightvta",
+          "error": "AssertionError",
+          "reason": "explicit license not in intake allowlist: cc-by-sa-4.0"
+        },
+        {
+          "source": "candleled",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "deepfish",
+          "error": "AssertionError",
+          "reason": "no verified own-work declaration"
+        }
+      ],
+      "rate_limit": null,
+      "api_batches": 2
+    },
+    "screened_candidate_count": 113,
+    "screen_disposition": {
+      "low_motion": 52,
+      "admitted": 10,
+      "visual_rejected": 31,
+      "near_duplicate": 17,
+      "blur": 1,
+      "cut_or_excess_motion": 2
+    },
+    "screen_wall_seconds": 8.782381124999802,
+    "recomputed_same_original_with_privacy_crop": false,
+    "redo_counted_as_additional_source_or_candidate": false,
+    "acquisition_to_review_elapsed_s": 163.2619593143463,
+    "new_supervised_pending": 10,
+    "new_supervised_sources_pending": 4,
+    "teacher_cpu_calls": 11,
+    "teacher_cpu_mean_s": 2.122754890090908,
+    "teacher_qc_mean_s": 0.05850597854545082,
+    "teacher_numeric_pass": 8,
+    "teacher_visual_pass_pending": 5,
+    "teacher_overlapping_rejection_reasons": {
+      "motion_roi_psnr_below_21": 3
+    },
+    "pending_cumulative_records": 27,
+    "historical_trained_true_KD": 33,
+    "historical_supervised_groups": 103,
+    "historical_independent_sources": 42,
+    "historical_latest_step": 64,
+    "new_formal_teacher_admission": 0,
+    "new_GPU_student_steps": 0,
+    "new_CPU_student_steps": 0,
+    "new_loss": null,
+    "new_regression": null,
+    "historical_checkpoint_readable": false,
+    "additional_fees": 0,
+    "cross_batch_dedup_audit": {
+      "historical_unique_triplet_fingerprints": 55,
+      "exact_frame_hashes": 386,
+      "known_exact_replays_detected": 55,
+      "complete_historical_dataset_available": false,
+      "note": "Same-signature positive control; not a test of transformed-video recall.",
+      "snapshot_sha256": "7e8be704e8245e3fef15008a0f168b98dc25a86738327396f5323930a747f7b7"
+    },
+    "teacher_temporal_span_diagnostic": {
+      "sampling_by_span": {
+        "0.10": {
+          "psnr": 33.00566864013672,
+          "ssim": 0.9856643676757812,
+          "roi": 18.274520874023438,
+          "calls": 1,
+          "numeric_pass": 0
+        },
+        "0.20": {
+          "psnr": 34.089219093322754,
+          "ssim": 0.9657117187976837,
+          "roi": 26.11135540008545,
+          "calls": 10,
+          "numeric_pass": 8
+        }
+      },
+      "paired_failed_fullspan_shortspan_comparisons": [
+        {
+          "id": "candleblue/0348",
+          "psnr_delta_db": 4.543811798095703,
+          "ssim_delta": 0.013598799705505371,
+          "motion_roi_delta_db": 0.9007472991943359
+        }
+      ],
+      "pair_mean_psnr_delta_db": 4.543811798095703,
+      "does_not_override_acceptance_thresholds": true
+    },
+    "source_manifest": [
+      {
+        "id": "stadler",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AStadler+FLIRT+train+C13+on+the+Trillium+Line.webm&oldid=1007968301",
+        "author": "Ahunt",
+        "license": "CC0-1.0",
+        "original_sha1": "27d7306b52a86e3764274abc7ff8334de68888ab",
+        "original_sha256": "b4d6f00d33796ce9edd9b6229071edb01bd056448fe73e029490caaf1d03f7dc",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "candleblue",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ABlue+candle+burning.webm&oldid=1161735083",
+        "author": "Jahobr",
+        "license": "CC0-1.0",
+        "original_sha1": "512b5434370414e8458e5b9ecdc1153b0dd2d80a",
+        "original_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "candlecorona",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ACorona.Candle.webm&oldid=1161735096",
+        "author": "Bautsch",
+        "license": "CC0-1.0",
+        "original_sha1": "d025abc28729fe93422e6b3ced7eb205e045c177",
+        "original_sha256": "44c00d648b28faa7d7938b1721dd87f727a017d996ff6f2038b657b2802bec65",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      },
+      {
+        "id": "cloudybeach",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ACloudy+Beach.webm&oldid=1128586786",
+        "author": "Dgao0204",
+        "license": "CC0-1.0",
+        "original_sha1": "65cf4faf6796ecc3eaa4f4bd13560bcb1d9d6337",
+        "original_sha256": "c1acd0d44af2186bfe03fa5340c271b126b1ae10858271aec5c84a510c194827",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      }
+    ],
+    "supervision_candidates": [
+      {
+        "id": "candleblue/0252",
+        "source_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+        "files": {
+          "F0.png": "f1f7707ef0c6e9b11562d7b4d27c2cf9c753b5315f31055c96f1addc0fb5ab78",
+          "F1.png": "3e011a73837c7c2d4e0091eac1e0c1bbba6f636b50beaaaf14c6771abb1638f0",
+          "F2.png": "9e1551583ac8d86ee3a0a75b53613009d11f9a423922a2a0bbfbd421c2d0b51b"
+        },
+        "frames_time": [
+          252,
+          254,
+          256
+        ],
+        "dct63bits": {
+          "F0.png": "327ccd033ab6e458",
+          "F1.png": "327ccd013ab6e4d8",
+          "F2.png": "3274cd093ab6e4d8"
+        }
+      },
+      {
+        "id": "candleblue/0348",
+        "source_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+        "files": {
+          "F0.png": "42bd03eac8229a3cc07e54c134c1f3f37614feb9810ebb8840f07e2042631a55",
+          "F1.png": "c20caec9a173e75b997ff745ab3ede5e825ab04a76bb4f1257910784b2cc7405",
+          "F2.png": "b61cffd6de9aea6f0f56d9949638d9e633ce34421cc16dc59f3458a4b49d9bd4"
+        },
+        "frames_time": [
+          348,
+          350,
+          352
+        ],
+        "dct63bits": {
+          "F0.png": "987c6783189ce666",
+          "F1.png": "987c6783189ce666",
+          "F2.png": "327ccd833a9cc466"
+        }
+      },
+      {
+        "id": "candleblue/0360",
+        "source_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+        "files": {
+          "F0.png": "086365bf117c567fe3a01cc060e819e4d9c07199ba00ffcff6d67f2f25545c08",
+          "F1.png": "439c2d1b8bcc6e3dfe2681e0ba7add3314423836f70ddbb2ba94a20607518e58",
+          "F2.png": "542eeb70a30424d01f886c035125b964c4155fb83f5ab7d2e40acccc30218a84"
+        },
+        "frames_time": [
+          360,
+          362,
+          364
+        ],
+        "dct63bits": {
+          "F0.png": "327ccd833ab8d0e4",
+          "F1.png": "3a7cc5833a9cc466",
+          "F2.png": "327ecd8932b2c4cc"
+        }
+      },
+      {
+        "id": "candleblue/0408",
+        "source_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+        "files": {
+          "F0.png": "8fc51e6f3d0590c55adcde7cd1097b47daa33be03896e4c6f09835e1283863a1",
+          "F1.png": "380cc709cc5e89d73c2608855deea4ed563ae712b74c08ade761daa7f4bf325f",
+          "F2.png": "5ad73de36d160c350b615b844726ab09fe7409f19360a295cfe382c36d4d7d27"
+        },
+        "frames_time": [
+          408,
+          410,
+          412
+        ],
+        "dct63bits": {
+          "F0.png": "986c67933878c4e6",
+          "F1.png": "327ccd833a7ac4c4",
+          "F2.png": "327ecd893272c4cc"
+        }
+      },
+      {
+        "id": "candlecorona/0072",
+        "source_sha256": "44c00d648b28faa7d7938b1721dd87f727a017d996ff6f2038b657b2802bec65",
+        "files": {
+          "F0.png": "cb5584e431c19e286e57734f656b831ca5ed3eb70b39e937116948eaf656ffcc",
+          "F1.png": "85a7a7d1c804eeac1e6b8eaef76fe7761ec0b66c04d58b4ebf9515a50d728151",
+          "F2.png": "95e48c5c6cf56ea0dbdbbda28d6df7c9ad464f1c7a5f500f1fe4eaffc1b59220"
+        },
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "dct63bits": {
+          "F0.png": "32cccd3332cccd32",
+          "F1.png": "32cccd3332cccd98",
+          "F2.png": "32eccd3332cccd18"
+        }
+      },
+      {
+        "id": "cloudybeach/0000",
+        "source_sha256": "c1acd0d44af2186bfe03fa5340c271b126b1ae10858271aec5c84a510c194827",
+        "files": {
+          "F0.png": "a385769f5f7212091249d64e5eff3fa85ddf737212e645172a32dd264d1fbf9b",
+          "F1.png": "39623c4d89c2dcec22d7b77cdda2202fe959b1745d6d5115b56d6bc0e713a7d3",
+          "F2.png": "3060e50de7262639f9e4e873d0e53b08bc77d531e9a2d01262faafbe5f5ca8b4"
+        },
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "dct63bits": {
+          "F0.png": "47f90e0ab15d4396",
+          "F1.png": "47fd064a915d4396",
+          "F2.png": "47f9064a955d4396"
+        }
+      },
+      {
+        "id": "cloudybeach/0192",
+        "source_sha256": "c1acd0d44af2186bfe03fa5340c271b126b1ae10858271aec5c84a510c194827",
+        "files": {
+          "F0.png": "4e9db8e70bac803ed68ff03b0b6de82a17e14861dc83c4a1f8e7ab863200a761",
+          "F1.png": "4ccf63b0f0591eab10027bf954b5da7a19ccf67a7aac63ff263881d7c76afee0",
+          "F2.png": "42fc87c81da59fea638d8089dfa1901a257b2e378ef9525adfb18fbb5103e59a"
+        },
+        "frames_time": [
+          192,
+          194,
+          196
+        ],
+        "dct63bits": {
+          "F0.png": "49f70c18a7515f8c",
+          "F1.png": "4df7081aa7515f84",
+          "F2.png": "4df7081ca7515f90"
+        }
+      },
+      {
+        "id": "stadler/0000",
+        "source_sha256": "b4d6f00d33796ce9edd9b6229071edb01bd056448fe73e029490caaf1d03f7dc",
+        "files": {
+          "F0.png": "9e88337fb2f12095ce7865ddf993814b9f68d09ce1e8e1e4a14e634898305659",
+          "F1.png": "1f585d077117897bf80ad6910ab0bf57a6c72324c4069819d65d476a9b3f0b94",
+          "F2.png": "09ac7e268213f98fb3c76f4192271e911f599540cedeb46fe6bf2f67f5dc4050"
+        },
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "dct63bits": {
+          "F0.png": "962cdbb448664b36",
+          "F1.png": "962cdbb4c8464b36",
+          "F2.png": "962cdbb4c8644b36"
+        }
+      },
+      {
+        "id": "stadler/0024",
+        "source_sha256": "b4d6f00d33796ce9edd9b6229071edb01bd056448fe73e029490caaf1d03f7dc",
+        "files": {
+          "F0.png": "b21510c051e6fdd976b32107f2dd685887cf99d1d6975968952de6ee41621efc",
+          "F1.png": "73efc0624f5b09ca3dad764846bb66ea60763cdc54305d4f65f7fb98d2d7cb6e",
+          "F2.png": "1b0ffaa9fe4038080261a6ca8975f5bb465b3244e9372ac3a2bf39a6b5127fd5"
+        },
+        "frames_time": [
+          24,
+          26,
+          28
+        ],
+        "dct63bits": {
+          "F0.png": "946a96a84a4d9bb6",
+          "F1.png": "844ab4aa4a4dbbb6",
+          "F2.png": "a44ab4aa484dbbb6"
+        }
+      },
+      {
+        "id": "stadler/0036",
+        "source_sha256": "b4d6f00d33796ce9edd9b6229071edb01bd056448fe73e029490caaf1d03f7dc",
+        "files": {
+          "F0.png": "bc8cb8183e19b8faff77ea69cdaff0a5ddd6c9a288b1ab26dea811b853e784d5",
+          "F1.png": "8c14d69a2c226b9a6ae983075e1c4e1d727ed1e00f13ba9613d4e5a4c85b8bd2",
+          "F2.png": "68b756d4922aa674b1992e48a4ec0bde3eb96a81b67554b3a4ccdba8d686063f"
+        },
+        "frames_time": [
+          36,
+          38,
+          40
+        ],
+        "dct63bits": {
+          "F0.png": "ac5ab4aa4c49b3a6",
+          "F1.png": "a85ab4aa4c49b3b6",
+          "F2.png": "a852b4aa4c79b3a6"
+        }
+      }
+    ],
+    "teacher_candidates": [
+      {
+        "id": "candleblue/0252",
+        "source_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+        "prediction_sha256": "59f85fbc70de994b98d9aa48c46cfaab33cf679fa378b9da67cbe5e7f95c2468",
+        "frames_time": [
+          252,
+          254,
+          256
+        ],
+        "files": {
+          "F0.png": "f1f7707ef0c6e9b11562d7b4d27c2cf9c753b5315f31055c96f1addc0fb5ab78",
+          "F1.png": "3e011a73837c7c2d4e0091eac1e0c1bbba6f636b50beaaaf14c6771abb1638f0",
+          "F2.png": "9e1551583ac8d86ee3a0a75b53613009d11f9a423922a2a0bbfbd421c2d0b51b"
+        },
+        "psnr": 37.981666564941406,
+        "ssim": 0.9859206676483154,
+        "roi": 22.532785415649414,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 4.152609459999894,
+        "teacher_cache_key": "329469f498fba478a86de2c4b738c6fd3396b9a381c8b2f8e6bae2504e06cd8b",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Stable bowl rim and visible narrow moving flame; no duplicate bright contour or legible marks."
+        },
+        "dct63bits": {
+          "F0.png": "327ccd033ab6e458",
+          "F1.png": "327ccd013ab6e4d8",
+          "F2.png": "3274cd093ab6e4d8"
+        }
+      },
+      {
+        "id": "candlecorona/0072",
+        "source_sha256": "44c00d648b28faa7d7938b1721dd87f727a017d996ff6f2038b657b2802bec65",
+        "prediction_sha256": "f81607d6be5638a69fb7a0c206f8b3dc2b7f5fedfc2f2ae6b85cdef8eda8ca39",
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "files": {
+          "F0.png": "cb5584e431c19e286e57734f656b831ca5ed3eb70b39e937116948eaf656ffcc",
+          "F1.png": "85a7a7d1c804eeac1e6b8eaef76fe7761ec0b66c04d58b4ebf9515a50d728151",
+          "F2.png": "95e48c5c6cf56ea0dbdbbda28d6df7c9ad464f1c7a5f500f1fe4eaffc1b59220"
+        },
+        "psnr": 35.4501953125,
+        "ssim": 0.966566264629364,
+        "roi": 22.131980895996094,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.033140384000035,
+        "teacher_cache_key": "ae147ff16c23e6f5526e63b4d5fde16c1176b9ecdb4fba5f4eace4579af7455d",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Full-size panel shows a partial human-colored contour at the upper-left; conservatively exclude the group rather than assuming the source has no people."
+        }
+      },
+      {
+        "id": "cloudybeach/0000",
+        "source_sha256": "c1acd0d44af2186bfe03fa5340c271b126b1ae10858271aec5c84a510c194827",
+        "prediction_sha256": "adc14f015fd589b2bae8d0a308beb7dd577bbb8060e146b61df8641371c32437",
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "files": {
+          "F0.png": "a385769f5f7212091249d64e5eff3fa85ddf737212e645172a32dd264d1fbf9b",
+          "F1.png": "39623c4d89c2dcec22d7b77cdda2202fe959b1745d6d5115b56d6bc0e713a7d3",
+          "F2.png": "3060e50de7262639f9e4e873d0e53b08bc77d531e9a2d01262faafbe5f5ca8b4"
+        },
+        "psnr": 34.257530212402344,
+        "ssim": 0.9534202218055725,
+        "roi": 30.629091262817383,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.1294880069999635,
+        "teacher_cache_key": "5320b8786953f15647631eed238da7cb1ecaf8fe7eb3ea2ae127644a9579c6a2",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Near-identical shoreline composition to 0192; keep one later wave group rather than count repeats."
+        }
+      },
+      {
+        "id": "stadler/0000",
+        "source_sha256": "b4d6f00d33796ce9edd9b6229071edb01bd056448fe73e029490caaf1d03f7dc",
+        "prediction_sha256": "4021402c0b33aa63eccc9954251e7412634037375c0cd901c6b597fa91fd6962",
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "files": {
+          "F0.png": "9e88337fb2f12095ce7865ddf993814b9f68d09ce1e8e1e4a14e634898305659",
+          "F1.png": "1f585d077117897bf80ad6910ab0bf57a6c72324c4069819d65d476a9b3f0b94",
+          "F2.png": "09ac7e268213f98fb3c76f4192271e911f599540cedeb46fe6bf2f67f5dc4050"
+        },
+        "psnr": 28.458616256713867,
+        "ssim": 0.9091987013816833,
+        "roi": 22.679058074951172,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 2.3222151940001368,
+        "teacher_cache_key": "7d9de3bf0231cde7c3abc09fd3480957483c82cbbd8d3f78ab18f5318d296fbc",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Distant moving train, rail and fence geometry remain coherent; no readable marks or faces."
+        },
+        "dct63bits": {
+          "F0.png": "962cdbb448664b36",
+          "F1.png": "962cdbb4c8464b36",
+          "F2.png": "962cdbb4c8644b36"
+        }
+      },
+      {
+        "id": "candleblue/0348",
+        "source_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+        "prediction_sha256": "c0538ac39dabe5e3914a3d5e03d14ea312bfb1e2e9ce0cd670f7b7b60ed79be3",
+        "frames_time": [
+          348,
+          350,
+          352
+        ],
+        "files": {
+          "F0.png": "42bd03eac8229a3cc07e54c134c1f3f37614feb9810ebb8840f07e2042631a55",
+          "F1.png": "c20caec9a173e75b997ff745ab3ede5e825ab04a76bb4f1257910784b2cc7405",
+          "F2.png": "b61cffd6de9aea6f0f56d9949638d9e633ce34421cc16dc59f3458a4b49d9bd4"
+        },
+        "psnr": 28.461856842041016,
+        "ssim": 0.9720655679702759,
+        "roi": 17.3737735748291,
+        "reasons": [
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.1083603870001753,
+        "teacher_cache_key": "e76b9518127c531ab598f1ed5fe1c5fed965d683d1b2a6bb0fbf6cc9549dbcc7",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "cloudybeach/0192",
+        "source_sha256": "c1acd0d44af2186bfe03fa5340c271b126b1ae10858271aec5c84a510c194827",
+        "prediction_sha256": "bde289fb323e1334bd6ad6ad229a9d2027e9e94d6ef14e5d797f6cfde9bb1273",
+        "frames_time": [
+          192,
+          194,
+          196
+        ],
+        "files": {
+          "F0.png": "4e9db8e70bac803ed68ff03b0b6de82a17e14861dc83c4a1f8e7ab863200a761",
+          "F1.png": "4ccf63b0f0591eab10027bf954b5da7a19ccf67a7aac63ff263881d7c76afee0",
+          "F2.png": "42fc87c81da59fea638d8089dfa1901a257b2e378ef9525adfb18fbb5103e59a"
+        },
+        "psnr": 36.134918212890625,
+        "ssim": 0.9707126617431641,
+        "roi": 31.647445678710938,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.4189635379998435,
+        "teacher_cache_key": "b8b0266d5c61b939cfdecb9dbdba6489b68ec6d90c05cd6d90eb92072abd0404",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Wave profile advances consistently without edge duplication on an unmarked shore, fixed viewpoint."
+        },
+        "dct63bits": {
+          "F0.png": "49f70c18a7515f8c",
+          "F1.png": "4df7081aa7515f84",
+          "F2.png": "4df7081ca7515f90"
+        }
+      },
+      {
+        "id": "stadler/0024",
+        "source_sha256": "b4d6f00d33796ce9edd9b6229071edb01bd056448fe73e029490caaf1d03f7dc",
+        "prediction_sha256": "19727eda49dd393e246a74a709089fe1f75a51370109a716cb7151d9a06bd51f",
+        "frames_time": [
+          24,
+          26,
+          28
+        ],
+        "files": {
+          "F0.png": "b21510c051e6fdd976b32107f2dd685887cf99d1d6975968952de6ee41621efc",
+          "F1.png": "73efc0624f5b09ca3dad764846bb66ea60763cdc54305d4f65f7fb98d2d7cb6e",
+          "F2.png": "1b0ffaa9fe4038080261a6ca8975f5bb465b3244e9372ac3a2bf39a6b5127fd5"
+        },
+        "psnr": 39.07649230957031,
+        "ssim": 0.9812955856323242,
+        "roi": 35.04823684692383,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.4085104759999467,
+        "teacher_cache_key": "96692a0eeab465ead9752a97dc72359418ed9783dafc74b703895c9c42de32bd",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": false,
+          "reason": "Qualitatively redundant train approach between retained far and nearer views."
+        }
+      },
+      {
+        "id": "candleblue/0360",
+        "source_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+        "prediction_sha256": "e885840a4fd9a0e5e7f78a70cdc89ffd19d21672a7be1f77f1b5df5091f324a3",
+        "frames_time": [
+          360,
+          362,
+          364
+        ],
+        "files": {
+          "F0.png": "086365bf117c567fe3a01cc060e819e4d9c07199ba00ffcff6d67f2f25545c08",
+          "F1.png": "439c2d1b8bcc6e3dfe2681e0ba7add3314423836f70ddbb2ba94a20607518e58",
+          "F2.png": "542eeb70a30424d01f886c035125b964c4155fb83f5ab7d2e40acccc30218a84"
+        },
+        "psnr": 28.00121307373047,
+        "ssim": 0.9620869159698486,
+        "roi": 20.331544876098633,
+        "reasons": [
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 1.3104180810000798,
+        "teacher_cache_key": "988d3909f1bb98ca421386ed22b97a3fb364ffe25eeebf116937d625587aadc4",
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "stadler/0036",
+        "source_sha256": "b4d6f00d33796ce9edd9b6229071edb01bd056448fe73e029490caaf1d03f7dc",
+        "prediction_sha256": "292458aa471f997506dd556e6b41c1fe619c2ac9179c124ee2bdbd44587cd4fb",
+        "frames_time": [
+          36,
+          38,
+          40
+        ],
+        "files": {
+          "F0.png": "bc8cb8183e19b8faff77ea69cdaff0a5ddd6c9a288b1ab26dea811b853e784d5",
+          "F1.png": "8c14d69a2c226b9a6ae983075e1c4e1d727ed1e00f13ba9613d4e5a4c85b8bd2",
+          "F2.png": "68b756d4922aa674b1992e48a4ec0bde3eb96a81b67554b3a4ccdba8d686063f"
+        },
+        "psnr": 36.57940673828125,
+        "ssim": 0.9720340967178345,
+        "roi": 31.054296493530273,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.3269887659998858,
+        "teacher_cache_key": "7979c37d4db6d20dc34c7351b322e5ae49b4fedd389a78537678a2367a419ec1",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Nearer red train while still no readable markings, coherent rail and snow geometry in prediction."
+        },
+        "dct63bits": {
+          "F0.png": "ac5ab4aa4c49b3a6",
+          "F1.png": "a85ab4aa4c49b3b6",
+          "F2.png": "a852b4aa4c79b3a6"
+        }
+      },
+      {
+        "id": "candleblue/0408",
+        "source_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+        "prediction_sha256": "82a785df30d496524bc32e8ac79997d090a82175530afb4ae44478b066e67015",
+        "frames_time": [
+          408,
+          410,
+          412
+        ],
+        "files": {
+          "F0.png": "8fc51e6f3d0590c55adcde7cd1097b47daa33be03896e4c6f09835e1283863a1",
+          "F1.png": "380cc709cc5e89d73c2608855deea4ed563ae712b74c08ade761daa7f4bf325f",
+          "F2.png": "5ad73de36d160c350b615b844726ab09fe7409f19360a295cfe382c36d4d7d27"
+        },
+        "psnr": 36.49029541015625,
+        "ssim": 0.9838165044784546,
+        "roi": 27.685340881347656,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 1.376749190000055,
+        "teacher_cache_key": "f004a7c713c526069cb30b6ceb4e003e6a5f2b660c9da05a43e5395f919331dd",
+        "span_s": 0.2,
+        "visual_review": {
+          "pass": true,
+          "reason": "Later exposure and leaning flicker differ from 0252, and the prediction preserves one flame without duplicate edges."
+        },
+        "dct63bits": {
+          "F0.png": "986c67933878c4e6",
+          "F1.png": "327ccd833a7ac4c4",
+          "F2.png": "327ecd893272c4cc"
+        }
+      },
+      {
+        "id": "candleblue/0348_half",
+        "source_sha256": "58c7134d0e990f303b01a2e13c85a4ebf2a59544528efc1b536dafa6361de884",
+        "prediction_sha256": "a9fe4806daf8d24b944871f1289c3f5d51d0909cea6baa3f788a00019682cbc4",
+        "frames_time": [
+          349,
+          350,
+          351
+        ],
+        "files": {
+          "F0.png": "3b90b5b52211bf86db85df9fc9ef8943c26fa59097985ce382b8124aee59c819",
+          "F1.png": "c20caec9a173e75b997ff745ab3ede5e825ab04a76bb4f1257910784b2cc7405",
+          "F2.png": "b28ee8471b920372a29b903cd4f7da17c25f785742f7c1ab83d26bb2def9223c"
+        },
+        "psnr": 33.00566864013672,
+        "ssim": 0.9856643676757812,
+        "roi": 18.274520874023438,
+        "reasons": [
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 3.762860307999972,
+        "teacher_cache_key": "9df0d61c70eb00f77a969abb1d999a1436422cca587bafd358b1c932b6096e32",
+        "span_s": 0.1,
+        "visual_review": null
+      }
+    ],
+    "source_visual_disposition": [
+      {
+        "id": "candleblue",
+        "advanced_to_teacher_candidate": true,
+        "screen_reject_reason": "Frames repeat flame pose or show less distinct shape change than selected windows."
+      },
+      {
+        "id": "candlecorona",
+        "advanced_to_teacher_candidate": true,
+        "screen_reject_reason": "Human face enters some groups; other groups too dark or visually redundant. Never pass identifiable faces."
+      },
+      {
+        "id": "cloudybeach",
+        "advanced_to_teacher_candidate": true,
+        "screen_reject_reason": "Repetitive wavefront and shoreline geometry or too little visible wave-shape novelty."
+      },
+      {
+        "id": "stadler",
+        "advanced_to_teacher_candidate": true,
+        "screen_reject_reason": "Nearby groups show visible train branding, readable identifiers, camera-shadow artefacts, or redundant nearby approaches."
+      }
+    ],
+    "reproduction_schema": {
+      "schema": "leonvideo.film.cpu.cache.v2.batch",
+      "teacher_archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+      "model_files_sha256": {
+        "keras_metadata.pb": "0291f451e35e62a042fa49a1341af1dc8a94632188a24a16b71a9516e9fc6853",
+        "variables/variables.index": "d19bb117eb9abe6121b5711649bb7d5d1c4fe1912b9deabbdafa2be3f5a273e5",
+        "saved_model.pb": "4df311e80e9a7282b362a7e93bef22a1ce4f84e7cdeda01f246894545eaaf985",
+        "variables/variables.data-00000-of-00001": "8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9"
+      },
+      "batch_script_sha256": "838ad3009388bb06ef6c24a0e0bf55f6ee4058e006f0a08509e456ccbf726021",
+      "hardware_signature": "5b1b67277c2323dde225c9b385b3241f969b74249ff152a92a5070133df80065",
+      "onednn": 1,
+      "deterministic_ops": true,
+      "interop": 1,
+      "intraop": 3,
+      "python": "3.12.16",
+      "png_compress": 6,
+      "zlib": "1.3.2",
+      "versions": {
+        "tensorflow-cpu": "2.19.1",
+        "keras": "3.16.0",
+        "numpy": "2.1.3",
+        "scipy": "1.17.0",
+        "Pillow": "13.0.0"
+      }
+    },
+    "teacher_calls_by_source": {
+      "candleblue": 5,
+      "candlecorona": 1,
+      "cloudybeach": 2,
+      "stadler": 3
+    },
+    "private_checkpoint_new": null,
+    "throughput_formal": null
   }
 }
