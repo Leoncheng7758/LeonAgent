@@ -1,3 +1,12 @@
+# LeonFrame V0.1 | 2026-12-09T20:47:33+09:00
+- Free Colab T4: one Connect T4 click opened **Google sign-in required**. This is an authentication blocker before allocation; a fresh quota denial cannot be inferred. No GPU identified, 0 GPU seconds/updates, GPU FILM time and acceleration unmeasured. Kaggle quota not verified; no paid resources used.
+- Four independently recorded file-level CC0 originals verified, 108 windows; **6 admitted from 3 sources**, cumulative **18 groups / 10 sources**. Automatic screening 21.90s; human acceptance excluded from the throughput measurement. This period: {'visual_rejected': 63, 'cut_or_excess_motion': 18, 'admitted': 6, 'near_duplicate': 21}.
+- 57,434,816-parameter FP32 CPU continuation from Step 20, **6 genuine supervised optimizer updates to Step 26** using the six previously unused groups once each. 42.26 s active compute, 7.04 s/update; peak process RSS 1973 MiB, 9 visible logical CPUs, four compute threads.
+- Paired, 15 frozen windows from five sources: Step 20 24.2949 dB / 0.65144; Step 26 24.4095 dB / 0.65247; Farneback 28.5273 dB / 0.75242. This is not production acceptance.
+- Private split checkpoint reload verified with identical inference output. Weight SHA-256: `a25109941680fa83c7cb18f195d59986c991ad7cbcacc7d271b205b0cb1e7004`; optimizer/RNG/cursor SHA-256: `b60db4159d5530333043ef3e2f8be0a055c6d8e31655e933d3dff581594281a5`.
+- New teacher runs 0, formal KD groups 0, KD updates 0. FILM commercial teacher authorization status unchanged. No change to Dec 18 target or zero-charge constraint.
+
+## Previous verified record
 # LeonFrame V0.1 | 2026-12-09T20:31:43+09:00
 - Verified **57,434,816 parameters**. Resumed both weights and AdamW optimizer at CPU step 8. **12 new real FP32 supervised optimizer steps, reached Step 20**; one pass over 12 admitted groups, including the four already queued and the three new groups. KD 0; GPU 0. Batch: two 64px tiles per microbatch, eight microbatches per 256px group, four CPU compute threads.
 - Active optimizer-step time 108.37 s (9.03 s/update). 9 visible logical CPUs; current phase process peak RSS 2187 MiB. Loss range 0.019525–0.187009, different groups.

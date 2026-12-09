@@ -31,3 +31,7 @@ RIFE 4.25-lite 实际 CPU 可运行，最初严格加载报额外键，已按作
 - Supersedes any prior pause of CPU training: 12 real supervision updates, Step 20 verified and reloaded. More source diversity is needed before the 100-update target; do not oversample 12 groups as a substitute.
 - FILM v1 formal production teacher path gated by unresolved provenance, not an explicit prohibition in Apache 2.0. Keep research outputs segregated. Do not use held-out windows for training. Separate KD counter remains zero.
 - When a real free GPU returns, diagnostics and benchmark may run without resetting training. Do not start the old Step-8 cell for a production continuation; update and verify the Step-20 model/optimizer/RNG/cursor integration first. Private Drive access remains limited to user-authorized action.
+
+## 2026-12-09T20:47:33+09:00 updated blockers
+- Free T4: the browser's sign-in gate stopped the allocation request. No quota finding, GPU model or timing exists for this period. Do not switch account, upgrade, use paid credits, or reconnect on a timer while still signed out. GPU training must resume the latest authenticated Step 26, never Step 8.
+- New sample diversity is progressing but 18 accepted groups do not warrant 100 updates from repeated exposures. FILM commercial labels remain blocked on third-party provenance; preserve the real supervision lane.

@@ -496,5 +496,190 @@
     ],
     "new_formal_teacher_groups": 0,
     "holdout_not_train": true
+  },
+  "wildlife_increment": {
+    "new_verified_originals": 4,
+    "new_training_originals": 3,
+    "new_supervised_groups": 6,
+    "cumulative_supervised_groups": 18,
+    "cumulative_supervised_originals": 10,
+    "candidates": 108,
+    "automatic_screen_wall_s": 21.896988301999983,
+    "automatic_candidates_per_second": 4.9321851256656934,
+    "reject_and_admit_counts": {
+      "visual_rejected": 63,
+      "cut_or_excess_motion": 18,
+      "admitted": 6,
+      "near_duplicate": 21
+    },
+    "resource_records": [
+      {
+        "id": "bird",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ACute+Colorful+Bird+on+Walking+on+Ledge.webm&oldid=1156467894",
+        "decoded": 435,
+        "candidate_count": 27,
+        "screen_s": 6.609565922999991,
+        "acquire_s": 10.106824870999986,
+        "license": "CC0-1.0",
+        "original_sha1": "eebd5371b5ffc3b2632ec072ce93ace6328e6c4e",
+        "original_sha256": "8b8030f05c7f13e6040ea1ea4f7182984dece53968c3116859838078e68a9b5b"
+      },
+      {
+        "id": "birdsong",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ABirdsong+at+the+Australian+Wildlife+Park%2C+Albany.webm&oldid=1297597562",
+        "decoded": 373,
+        "candidate_count": 23,
+        "screen_s": 6.11357205500002,
+        "acquire_s": 10.877609167999992,
+        "license": "CC0-1.0",
+        "original_sha1": "948dc31c9609fb4dd0d55125e05f446b65fb7253",
+        "original_sha256": "a185cc51cb3a8345f24f2c7e7ec1338b3da2d70b150a94d9bbd427f5d71a6cbf"
+      },
+      {
+        "id": "earthworm",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AEarthworm+video.webm&oldid=1222229493",
+        "decoded": 460,
+        "candidate_count": 29,
+        "screen_s": 1.497654448999981,
+        "acquire_s": 12.021153056000003,
+        "license": "CC0-1.0",
+        "original_sha1": "d3d26f9406aa1236de02aae7410b1913705a1493",
+        "original_sha256": "7a3e7f7f88fa7385b2cd97228b08cb7f4476039c2291f1010d47075d96a11150"
+      },
+      {
+        "id": "tortoise",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ATortoises+walk.webm&oldid=1188380012",
+        "decoded": 460,
+        "candidate_count": 29,
+        "screen_s": 7.672460041000022,
+        "acquire_s": 20.735609175000008,
+        "license": "CC0-1.0",
+        "original_sha1": "006d26372d9905a66a3538a211fb3c13764acd61",
+        "original_sha256": "158b8cf8df17d85d9eb8a16bcdb5a3542971cac03d1d92cbd939d5a0c0d68b1e"
+      }
+    ],
+    "new_groups": [
+      {
+        "id": "bird/0160",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ACute+Colorful+Bird+on+Walking+on+Ledge.webm&oldid=1156467894",
+        "author": "Yourusernamewillbepublic2",
+        "source_sha256": "8b8030f05c7f13e6040ea1ea4f7182984dece53968c3116859838078e68a9b5b",
+        "source_sha1": "eebd5371b5ffc3b2632ec072ce93ace6328e6c4e",
+        "files": {
+          "F0.png": "27784ef1e0a92d73cc2c7b5b040ace21f7ef023bcd8b5a5da51a06b36d5d5ac9",
+          "F1.png": "d27268a99eb0c8e83216bfca7e76537522b123ae15c82bb6b84843faa08e720d",
+          "F2.png": "82d3063765cc96d48471bba9c938d64958da1ed6fed3ef8c7d0a45f0586f9656"
+        },
+        "frames_20fps": [
+          160,
+          164,
+          168
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "earthworm/0256",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEarthworm+video.webm&oldid=1222229493",
+        "author": "Tvabutzku1234",
+        "source_sha256": "7a3e7f7f88fa7385b2cd97228b08cb7f4476039c2291f1010d47075d96a11150",
+        "source_sha1": "d3d26f9406aa1236de02aae7410b1913705a1493",
+        "files": {
+          "F0.png": "abc9d5cca1a8a29c8b8f582d35136f43d94cfd594486ec0cc2e4c3da95612cbf",
+          "F1.png": "fc81b12b07746fd4316b47318e272f57485638d868b2b59b465a81cdc40926fd",
+          "F2.png": "167a7170e62bfce7517eb8f828f46bce257b0a6964567dd1877386a8485c6669"
+        },
+        "frames_20fps": [
+          256,
+          260,
+          264
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "earthworm/0432",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEarthworm+video.webm&oldid=1222229493",
+        "author": "Tvabutzku1234",
+        "source_sha256": "7a3e7f7f88fa7385b2cd97228b08cb7f4476039c2291f1010d47075d96a11150",
+        "source_sha1": "d3d26f9406aa1236de02aae7410b1913705a1493",
+        "files": {
+          "F0.png": "4c7b222b806cec2bc19fa2ea7303dbede5eb422716c42c19fb959b313ab3d6a4",
+          "F1.png": "ad302cc8d753687a6bb719d0160431fb53639acf0e61bafbcce9956c44aa1098",
+          "F2.png": "b807c7e86d67a4ab23f5422def15a225d61c55b32b90bac221b43e4184f0d643"
+        },
+        "frames_20fps": [
+          432,
+          436,
+          440
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "tortoise/0112",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ATortoises+walk.webm&oldid=1188380012",
+        "author": "Kasyap",
+        "source_sha256": "158b8cf8df17d85d9eb8a16bcdb5a3542971cac03d1d92cbd939d5a0c0d68b1e",
+        "source_sha1": "006d26372d9905a66a3538a211fb3c13764acd61",
+        "files": {
+          "F0.png": "26b3b5d02ee33a1d196078250c0d83ce8acc6b16e5a49101c10ae12253e9ab4c",
+          "F1.png": "9b37afad0c86e4a414ecbcb60896fa40c5140d08ddcf0a8f0e2f16b0e34110b5",
+          "F2.png": "008cc251bb7e7f73ef368fe7584cbe4c4d1d3e15b21ce70d6cba2bd272d642bf"
+        },
+        "frames_20fps": [
+          112,
+          116,
+          120
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "tortoise/0256",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ATortoises+walk.webm&oldid=1188380012",
+        "author": "Kasyap",
+        "source_sha256": "158b8cf8df17d85d9eb8a16bcdb5a3542971cac03d1d92cbd939d5a0c0d68b1e",
+        "source_sha1": "006d26372d9905a66a3538a211fb3c13764acd61",
+        "files": {
+          "F0.png": "688d266c9ae6da9bb4ad9ab4fc6b0ca78d2bbff04ab67c62f00ce5d0e57c63df",
+          "F1.png": "99580973fb8e1ed43fbc832843591d7e3180d4a316472587bb8821ab534fe83d",
+          "F2.png": "45842da1d33d9c9b3fdf7a4a5178ed847aace22a7596086ea53536115b5ce09e"
+        },
+        "frames_20fps": [
+          256,
+          260,
+          264
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      },
+      {
+        "id": "tortoise/0416",
+        "status": "admitted",
+        "license": "CC0-1.0",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ATortoises+walk.webm&oldid=1188380012",
+        "author": "Kasyap",
+        "source_sha256": "158b8cf8df17d85d9eb8a16bcdb5a3542971cac03d1d92cbd939d5a0c0d68b1e",
+        "source_sha1": "006d26372d9905a66a3538a211fb3c13764acd61",
+        "files": {
+          "F0.png": "c40e9018fadc6f00dd20f1f0824d5460239b92a3e88df8cbea2badd731b9b587",
+          "F1.png": "0c9cc789f863ce965f1de19a6b38f7cac9e988228d28b98b8f73d23a2f197fa4",
+          "F2.png": "d5bbb6b783e39f76562d83422e1c550f4005790e1adffbc99b956bd4cfa3f0db"
+        },
+        "frames_20fps": [
+          416,
+          420,
+          424
+        ],
+        "modifications": "crop, resize, fps resample, no audio"
+      }
+    ],
+    "formal_distillation_new": 0
   }
 }
