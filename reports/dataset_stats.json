@@ -213,8 +213,8 @@
     }
   ],
   "new_gear_real_supervision_groups": 1,
-  "latest_checked_jst": "2026-12-09T20:13:00+09:00",
-  "new_independent_originals_this_period": 1,
+  "latest_checked_jst": "2026-12-10T05:18:15+09:00",
+  "new_independent_originals_this_period": 0,
   "latest_train_source": {
     "author": "AdamLynnMcGill007",
     "license": "CC0-1.0",
@@ -5810,5 +5810,49 @@
         "screen_reject_reason": "Human subject and overlaid app graphics; no teacher inference."
       }
     ]
+  },
+  "real_motion_0513_reproduction": {
+    "jst": "2026-12-10T05:18:15+09:00",
+    "phase": "pending_candidate_reconstruction_and_teacher_replay",
+    "pending_teacher_records": 15,
+    "new_independent_originals": 0,
+    "known_originals_refetched": 8,
+    "verified_input_triplets": 13,
+    "legacy_input_triplets_with_no_prior_frame_hash": 2,
+    "teacher_replay": {
+      "device": "CPU",
+      "tensorflow": "2.19.1",
+      "numpy": "2.1.3",
+      "pillow": "13.0.0",
+      "keras": "3.16.0",
+      "calls": 15,
+      "numeric_pass": 15,
+      "prediction_hash_matches": 0,
+      "mean_inference_s": 1.445687939933335,
+      "max_score_absolute_delta": {
+        "psnr": 0.00002288818359375,
+        "ssim": 4.76837158203125e-7,
+        "roi": 0.000141143798828125
+      },
+      "model_archive_hash_verified": true,
+      "cache_replacement_approved": false,
+      "wall_seconds_exact_input_batch": 18.39692143299999,
+      "wall_seconds_provisional_batch": 3.895883327999968
+    },
+    "new_formal_teacher_admissions": 0,
+    "new_formal_supervision_admissions": 0,
+    "historical_teacher_groups_already_trained": 33,
+    "historical_admitted_supervision_groups": 103,
+    "historical_admitted_supervision_originals": 42,
+    "historical_latest_cpu_step": 64,
+    "new_cpu_student_optimizer_steps": 0,
+    "new_gpu_student_optimizer_steps": 0,
+    "new_loss": null,
+    "new_heldout_test": null,
+    "student_checkpoint_available": false,
+    "production_throughput": null,
+    "gpu_runtime_s": 0,
+    "cost_added_jpy": 0,
+    "metadata_index": "reports/pending_recovery_index.json"
   }
 }
