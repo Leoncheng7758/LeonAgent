@@ -53,3 +53,11 @@ cpu_supervision_wildlife_increment,CPU,26,0.18085015378892422,,false,0.027611320
 paired_s15_step20,CPU,,,,false,,24.294933164221707,0.6514414608478546
 paired_s15_continued,CPU,,,,false,,24.40947347602899,0.6524652500947317
 paired_s15_farneback,CPU,,,,false,,28.527316767167523,0.7524156828721364
+cpu_supervision_mechanical_and_camera_increment,CPU,27,0.013001454644836485,,false,0.21225734055042267,,
+cpu_supervision_mechanical_and_camera_increment,CPU,28,0.03793639352079481,,false,0.10236098617315292,,
+cpu_supervision_mechanical_and_camera_increment,CPU,29,0.03476014651823789,,false,0.09909681230783463,,
+cpu_supervision_mechanical_and_camera_increment,CPU,30,0.02349820383824408,,false,0.11964837461709976,,
+cpu_supervision_mechanical_and_camera_increment,CPU,31,0.05907392536755651,,false,0.1496770828962326,24.55575530567965,0.6558766802151997
+paired_s15_step26,CPU,,,,false,,24.40947347602899,0.6524652500947317
+paired_s15_continued,CPU,,,,false,,24.55575530567965,0.6558766802151997
+paired_s15_farneback,CPU,,,,false,,28.527316767167523,0.7524156828721364

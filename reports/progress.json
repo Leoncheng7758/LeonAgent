@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-09T20:47:33+09:00",
-  "phase": "cpu_continuation_wildlife_and_free_t4_signin_gate",
+  "jst": "2026-12-09T21:16:57+09:00",
+  "phase": "cpu_continuation_mechanical_and_camera_motion",
   "stats": {
     "by_scene": {
       "insect": {
@@ -162,12 +162,12 @@
     "teacher_rife_cached": true,
     "all_eval_frozen": true
   },
-  "new_independent_originals": 4,
-  "new_real_supervision": 6,
-  "cumulative_real_supervision": 18,
-  "cumulative_supervised_originals": 10,
-  "new_supervision_cpu_steps": 6,
-  "current_resumed_cpu_run_step": 26,
+  "new_independent_originals": 9,
+  "new_real_supervision": 5,
+  "cumulative_real_supervision": 23,
+  "cumulative_supervised_originals": 14,
+  "new_supervision_cpu_steps": 5,
+  "current_resumed_cpu_run_step": 31,
   "new_teacher_qualified_for_commercial_train": 0,
   "new_teacher_distillation_cpu_steps": 0,
   "new_teacher_distillation_gpu_steps": 0,
@@ -218,15 +218,11 @@
     "new_qualified_distill_train_groups": 0
   },
   "period_check": {
-    "jst": "2026-12-09T20:47:33+09:00",
+    "jst": "2026-12-09T21:16:57+09:00",
     "gpu_current_period": {
-      "checked_at_jst_scheduled": "2026-12-09T20:43:00+09:00",
-      "surface": "Dedicated free-T4 Colab notebook",
-      "ui_action": "Connect T4 (single click)",
-      "result": "Google sign-in required",
-      "ui_text": "You must be logged in with a Google Account to continue.",
-      "gpu_allocation_request_sent": false,
-      "free_quota_verified": false,
+      "last_live_check_jst": "2026-12-09T20:43:00+09:00",
+      "new_request": false,
+      "status": "Waiting for an existing account sign-in; no login change verified. No new GPU allocation or quota finding.",
       "gpu_model": null,
       "vram_mib": null,
       "cuda": null,
@@ -239,179 +235,137 @@
       "paid_resources_started": false
     },
     "data_current_period": {
-      "new_verified_originals": 4,
-      "new_training_originals": 3,
-      "new_supervised_groups": 6,
-      "cumulative_supervised_groups": 18,
-      "cumulative_supervised_originals": 10,
-      "candidates": 108,
-      "automatic_screen_wall_s": 21.896988301999983,
-      "automatic_candidates_per_second": 4.9321851256656934,
+      "new_verified_originals": 9,
+      "new_training_originals": 4,
+      "new_supervised_groups": 5,
+      "cumulative_supervised_groups": 23,
+      "cumulative_supervised_originals": 14,
+      "candidates": 168,
+      "automatic_screen_wall_s": 22.942546259999972,
+      "automatic_candidates_per_second": 7.322639697273088,
       "reject_and_admit_counts": {
-        "visual_rejected": 63,
-        "cut_or_excess_motion": 18,
-        "admitted": 6,
-        "near_duplicate": 21
+        "low_motion": 81,
+        "admitted": 5,
+        "near_duplicate": 49,
+        "visual_rejected": 33
+      },
+      "source_file_exclusions_before_admission": {
+        "smoke": "File-page provenance did not meet the own work CC0 gate; no training use."
       },
       "resource_records": [
         {
-          "id": "bird",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3ACute+Colorful+Bird+on+Walking+on+Ledge.webm&oldid=1156467894",
-          "decoded": 435,
-          "candidate_count": 27,
-          "screen_s": 6.609565922999991,
-          "acquire_s": 10.106824870999986,
-          "license": "CC0-1.0",
-          "original_sha1": "eebd5371b5ffc3b2632ec072ce93ace6328e6c4e",
-          "original_sha256": "8b8030f05c7f13e6040ea1ea4f7182984dece53968c3116859838078e68a9b5b"
-        },
-        {
-          "id": "birdsong",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3ABirdsong+at+the+Australian+Wildlife+Park%2C+Albany.webm&oldid=1297597562",
-          "decoded": 373,
-          "candidate_count": 23,
-          "screen_s": 6.11357205500002,
-          "acquire_s": 10.877609167999992,
-          "license": "CC0-1.0",
-          "original_sha1": "948dc31c9609fb4dd0d55125e05f446b65fb7253",
-          "original_sha256": "a185cc51cb3a8345f24f2c7e7ec1338b3da2d70b150a94d9bbd427f5d71a6cbf"
-        },
-        {
-          "id": "earthworm",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AEarthworm+video.webm&oldid=1222229493",
+          "id": "candle",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWhite+candle+video.webm&oldid=1161734477",
           "decoded": 460,
           "candidate_count": 29,
-          "screen_s": 1.497654448999981,
-          "acquire_s": 12.021153056000003,
+          "screen_s": 1.1410657879999917,
+          "acquire_s": 7.728948678000052,
           "license": "CC0-1.0",
-          "original_sha1": "d3d26f9406aa1236de02aae7410b1913705a1493",
-          "original_sha256": "7a3e7f7f88fa7385b2cd97228b08cb7f4476039c2291f1010d47075d96a11150"
+          "original_sha1": "17ea5fd7309ab50ecfdb1c4d80cb870585e66260",
+          "original_sha256": "7b78a3e8ddd95f3a6ee8d7abda1da589d67234b17774eebe1f81c4b4ad504636"
         },
         {
-          "id": "tortoise",
-          "source": "https://commons.wikimedia.org/w/index.php?title=File%3ATortoises+walk.webm&oldid=1188380012",
+          "id": "chipper",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWoodchipper.webm&oldid=799824862",
           "decoded": 460,
           "candidate_count": 29,
-          "screen_s": 7.672460041000022,
-          "acquire_s": 20.735609175000008,
+          "screen_s": 7.670504800999993,
+          "acquire_s": 17.289034712000102,
           "license": "CC0-1.0",
-          "original_sha1": "006d26372d9905a66a3538a211fb3c13764acd61",
-          "original_sha256": "158b8cf8df17d85d9eb8a16bcdb5a3542971cac03d1d92cbd939d5a0c0d68b1e"
+          "original_sha1": "d6d96d53ca41e321b9b8dabe18e86ed18b746ca2",
+          "original_sha256": "3c9426ad36a418c60f07bebe71ee45f76ad7a42c0d3ef0a53a232759e67c7e8a"
+        },
+        {
+          "id": "cloud",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AFlight+over+clouds.webm&oldid=1254797405",
+          "decoded": 249,
+          "candidate_count": 16,
+          "screen_s": 2.1424366889999646,
+          "acquire_s": 8.445133414999987,
+          "license": "CC0-1.0",
+          "original_sha1": "1842a7d21ee5e8f26d7bc75a61bf620c67a136dd",
+          "original_sha256": "b9fb9f05b919a6f45248fdfd463bde2421fbd1c33d31560a8c3d124d232298f2"
+        },
+        {
+          "id": "fan",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AFlameless+candle+1.webm&oldid=1185790822",
+          "decoded": 174,
+          "candidate_count": 11,
+          "screen_s": 0.7037152910000941,
+          "acquire_s": 7.823757777000083,
+          "license": "CC0-1.0",
+          "original_sha1": "24fcf8a37e9661346bfcc5d55a64d2e7a67f0dd2",
+          "original_sha256": "a1d02d0ffbcbe4973586d0a2a11efdef544ba0cd678b7640daa8eaaa6a284f3a"
+        },
+        {
+          "id": "turbine",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWind+turbines+in+operation.webm&oldid=460940501",
+          "decoded": 101,
+          "candidate_count": 6,
+          "screen_s": 0.48825722999993104,
+          "acquire_s": 8.023287193999977,
+          "license": "CC0-1.0",
+          "original_sha1": "eb381f13ae9a5b95151d07825f9aa1a4bade20f0",
+          "original_sha256": "26f051ac61f4ac73824cfc6d2736526a93c9357ff2c8e94fbd59e28eb3ef2ea4"
+        },
+        {
+          "id": "windfarm",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWind+farm+video.webm&oldid=946841330",
+          "decoded": 267,
+          "candidate_count": 17,
+          "screen_s": 5.333314725000037,
+          "acquire_s": 8.956964038000024,
+          "license": "CC0-1.0",
+          "original_sha1": "d01359396565ccba269cfedb4829509e724e41e9",
+          "original_sha256": "bd2e3536a077d4111c1272f75687ccc3ce8859277f06ea396379b32680d7c8a0"
+        },
+        {
+          "id": "gearshot",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3AZeitlupenaufnahme+%28960+fps+nach+30+fps%2C+32-fach%29+des+Antriebszahnrads+%28Motorachse%29+eines+Uhrwerks+mit+modifizierter+Ansteuerung+der+Spule+%281-1-1-1+Tastverh%C3%A4ltnis%29.webm&oldid=1189545986",
+          "decoded": 337,
+          "candidate_count": 21,
+          "screen_s": 1.77943629899994,
+          "acquire_s": 9.191699889999995,
+          "license": "CC0-1.0",
+          "original_sha1": "a04aa21529352cd3dee2ecd3624571f82e4f02e8",
+          "original_sha256": "8b5b7d51e6018be20c531c91189946525a3d9ea624467ef1abe948d1dd3e3aef"
+        },
+        {
+          "id": "kite",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3A22+August+2026+%28Kite-flying%29.webm&oldid=1297315107",
+          "decoded": 347,
+          "candidate_count": 22,
+          "screen_s": 2.459654310000019,
+          "acquire_s": 9.324175582999942,
+          "license": "CC0-1.0",
+          "original_sha1": "3d3223a2bc3c814e6dfcf966bf50ed1fbdbb46b1",
+          "original_sha256": "74872c314ff196226683f24d426c2e80c31216df7cfdab7042a3e7d39fe7528c"
+        },
+        {
+          "id": "vapor",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File%3ABoiling+water+thrown+into+cold+air.webm&oldid=854510888",
+          "decoded": 267,
+          "candidate_count": 17,
+          "screen_s": 1.2175395790000039,
+          "acquire_s": 9.07262906699998,
+          "license": "CC0-1.0",
+          "original_sha1": "404841576b665cee60f84638a250391eee09f32a",
+          "original_sha256": "090cdf609917c5af12a146b2a8fc499607e43b9a7f40046d5b6ea03ee80f0375"
         }
       ],
       "new_groups": [
         {
-          "id": "bird/0160",
+          "id": "candle/0416",
           "status": "admitted",
           "license": "CC0-1.0",
-          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ACute+Colorful+Bird+on+Walking+on+Ledge.webm&oldid=1156467894",
-          "author": "Yourusernamewillbepublic2",
-          "source_sha256": "8b8030f05c7f13e6040ea1ea4f7182984dece53968c3116859838078e68a9b5b",
-          "source_sha1": "eebd5371b5ffc3b2632ec072ce93ace6328e6c4e",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWhite+candle+video.webm&oldid=1161734477",
+          "author": "Jahobr",
+          "source_sha256": "7b78a3e8ddd95f3a6ee8d7abda1da589d67234b17774eebe1f81c4b4ad504636",
+          "source_sha1": "17ea5fd7309ab50ecfdb1c4d80cb870585e66260",
           "files": {
-            "F0.png": "27784ef1e0a92d73cc2c7b5b040ace21f7ef023bcd8b5a5da51a06b36d5d5ac9",
-            "F1.png": "d27268a99eb0c8e83216bfca7e76537522b123ae15c82bb6b84843faa08e720d",
-            "F2.png": "82d3063765cc96d48471bba9c938d64958da1ed6fed3ef8c7d0a45f0586f9656"
-          },
-          "frames_20fps": [
-            160,
-            164,
-            168
-          ],
-          "modifications": "crop, resize, fps resample, no audio"
-        },
-        {
-          "id": "earthworm/0256",
-          "status": "admitted",
-          "license": "CC0-1.0",
-          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEarthworm+video.webm&oldid=1222229493",
-          "author": "Tvabutzku1234",
-          "source_sha256": "7a3e7f7f88fa7385b2cd97228b08cb7f4476039c2291f1010d47075d96a11150",
-          "source_sha1": "d3d26f9406aa1236de02aae7410b1913705a1493",
-          "files": {
-            "F0.png": "abc9d5cca1a8a29c8b8f582d35136f43d94cfd594486ec0cc2e4c3da95612cbf",
-            "F1.png": "fc81b12b07746fd4316b47318e272f57485638d868b2b59b465a81cdc40926fd",
-            "F2.png": "167a7170e62bfce7517eb8f828f46bce257b0a6964567dd1877386a8485c6669"
-          },
-          "frames_20fps": [
-            256,
-            260,
-            264
-          ],
-          "modifications": "crop, resize, fps resample, no audio"
-        },
-        {
-          "id": "earthworm/0432",
-          "status": "admitted",
-          "license": "CC0-1.0",
-          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AEarthworm+video.webm&oldid=1222229493",
-          "author": "Tvabutzku1234",
-          "source_sha256": "7a3e7f7f88fa7385b2cd97228b08cb7f4476039c2291f1010d47075d96a11150",
-          "source_sha1": "d3d26f9406aa1236de02aae7410b1913705a1493",
-          "files": {
-            "F0.png": "4c7b222b806cec2bc19fa2ea7303dbede5eb422716c42c19fb959b313ab3d6a4",
-            "F1.png": "ad302cc8d753687a6bb719d0160431fb53639acf0e61bafbcce9956c44aa1098",
-            "F2.png": "b807c7e86d67a4ab23f5422def15a225d61c55b32b90bac221b43e4184f0d643"
-          },
-          "frames_20fps": [
-            432,
-            436,
-            440
-          ],
-          "modifications": "crop, resize, fps resample, no audio"
-        },
-        {
-          "id": "tortoise/0112",
-          "status": "admitted",
-          "license": "CC0-1.0",
-          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ATortoises+walk.webm&oldid=1188380012",
-          "author": "Kasyap",
-          "source_sha256": "158b8cf8df17d85d9eb8a16bcdb5a3542971cac03d1d92cbd939d5a0c0d68b1e",
-          "source_sha1": "006d26372d9905a66a3538a211fb3c13764acd61",
-          "files": {
-            "F0.png": "26b3b5d02ee33a1d196078250c0d83ce8acc6b16e5a49101c10ae12253e9ab4c",
-            "F1.png": "9b37afad0c86e4a414ecbcb60896fa40c5140d08ddcf0a8f0e2f16b0e34110b5",
-            "F2.png": "008cc251bb7e7f73ef368fe7584cbe4c4d1d3e15b21ce70d6cba2bd272d642bf"
-          },
-          "frames_20fps": [
-            112,
-            116,
-            120
-          ],
-          "modifications": "crop, resize, fps resample, no audio"
-        },
-        {
-          "id": "tortoise/0256",
-          "status": "admitted",
-          "license": "CC0-1.0",
-          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ATortoises+walk.webm&oldid=1188380012",
-          "author": "Kasyap",
-          "source_sha256": "158b8cf8df17d85d9eb8a16bcdb5a3542971cac03d1d92cbd939d5a0c0d68b1e",
-          "source_sha1": "006d26372d9905a66a3538a211fb3c13764acd61",
-          "files": {
-            "F0.png": "688d266c9ae6da9bb4ad9ab4fc6b0ca78d2bbff04ab67c62f00ce5d0e57c63df",
-            "F1.png": "99580973fb8e1ed43fbc832843591d7e3180d4a316472587bb8821ab534fe83d",
-            "F2.png": "45842da1d33d9c9b3fdf7a4a5178ed847aace22a7596086ea53536115b5ce09e"
-          },
-          "frames_20fps": [
-            256,
-            260,
-            264
-          ],
-          "modifications": "crop, resize, fps resample, no audio"
-        },
-        {
-          "id": "tortoise/0416",
-          "status": "admitted",
-          "license": "CC0-1.0",
-          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ATortoises+walk.webm&oldid=1188380012",
-          "author": "Kasyap",
-          "source_sha256": "158b8cf8df17d85d9eb8a16bcdb5a3542971cac03d1d92cbd939d5a0c0d68b1e",
-          "source_sha1": "006d26372d9905a66a3538a211fb3c13764acd61",
-          "files": {
-            "F0.png": "c40e9018fadc6f00dd20f1f0824d5460239b92a3e88df8cbea2badd731b9b587",
-            "F1.png": "0c9cc789f863ce965f1de19a6b38f7cac9e988228d28b98b8f73d23a2f197fa4",
-            "F2.png": "d5bbb6b783e39f76562d83422e1c550f4005790e1adffbc99b956bd4cfa3f0db"
+            "F0.png": "32a3ec95ce5549f054e9538765ef28fb840f8046c643b457ee82c136e208c9d5",
+            "F1.png": "7cbd02bb69e9046c99d7261352c72a35cda4321d8c3664cfcb7ea5fc701930e1",
+            "F2.png": "414b11b7dae64bb5e6b5b6f119dfd7543308f2ba752f40fa1e2ecceab9721326"
           },
           "frames_20fps": [
             416,
@@ -419,36 +373,116 @@
             424
           ],
           "modifications": "crop, resize, fps resample, no audio"
+        },
+        {
+          "id": "chipper/0000",
+          "status": "admitted",
+          "license": "CC0-1.0",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWoodchipper.webm&oldid=799824862",
+          "author": "Wikideas1",
+          "source_sha256": "3c9426ad36a418c60f07bebe71ee45f76ad7a42c0d3ef0a53a232759e67c7e8a",
+          "source_sha1": "d6d96d53ca41e321b9b8dabe18e86ed18b746ca2",
+          "files": {
+            "F0.png": "995ad1df54d0e69e181d1b7429813ea7f1a6193514ce77271f41015567aad8c8",
+            "F1.png": "43bcfe79e5b15bb4c6cdee4c5e781e7aab06abb24645bd8fa37da41f4e9fd338",
+            "F2.png": "0893b5c393debc836aec434335b574b1453a9634ef2e8d5554ed59f845e972ce"
+          },
+          "frames_20fps": [
+            0,
+            4,
+            8
+          ],
+          "modifications": "crop, resize, fps resample, no audio"
+        },
+        {
+          "id": "chipper/0288",
+          "status": "admitted",
+          "license": "CC0-1.0",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWoodchipper.webm&oldid=799824862",
+          "author": "Wikideas1",
+          "source_sha256": "3c9426ad36a418c60f07bebe71ee45f76ad7a42c0d3ef0a53a232759e67c7e8a",
+          "source_sha1": "d6d96d53ca41e321b9b8dabe18e86ed18b746ca2",
+          "files": {
+            "F0.png": "c6b961eab29b7d379e7db1fad9ae6c8e7196833012a5cc87db1c8472c0703a5f",
+            "F1.png": "73a5f283b8e5fca41cdc4bdb46ae6f53162d55caf1ba3ec57ce1d31e3f63b313",
+            "F2.png": "fcc9ca7ed003738508cdcfa99fd311585a32ecd9845987cce10e7be9912d0908"
+          },
+          "frames_20fps": [
+            288,
+            292,
+            296
+          ],
+          "modifications": "crop, resize, fps resample, no audio"
+        },
+        {
+          "id": "gearshot/0080",
+          "status": "admitted",
+          "license": "CC0-1.0",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AZeitlupenaufnahme+%28960+fps+nach+30+fps%2C+32-fach%29+des+Antriebszahnrads+%28Motorachse%29+eines+Uhrwerks+mit+modifizierter+Ansteuerung+der+Spule+%281-1-1-1+Tastverh%C3%A4ltnis%29.webm&oldid=1189545986",
+          "author": "Bitschieber",
+          "source_sha256": "8b5b7d51e6018be20c531c91189946525a3d9ea624467ef1abe948d1dd3e3aef",
+          "source_sha1": "a04aa21529352cd3dee2ecd3624571f82e4f02e8",
+          "files": {
+            "F0.png": "775546de4ed45db28b63b1a745e60f54c63aa241c06a959ced34b372b3a6a4c3",
+            "F1.png": "0d5171a5bfff37e3a29c353e1e8a99905a3030ad7621bf4a63feb148c34ce8c6",
+            "F2.png": "e7f33f1b04c6ee87b4789958f02db41b86de08349c02163ac05f88d684b8328f"
+          },
+          "frames_20fps": [
+            80,
+            84,
+            88
+          ],
+          "modifications": "crop, resize, fps resample, no audio"
+        },
+        {
+          "id": "kite/0080",
+          "status": "admitted",
+          "license": "CC0-1.0",
+          "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3A22+August+2026+%28Kite-flying%29.webm&oldid=1297315107",
+          "author": "NoPhysicist",
+          "source_sha256": "74872c314ff196226683f24d426c2e80c31216df7cfdab7042a3e7d39fe7528c",
+          "source_sha1": "3d3223a2bc3c814e6dfcf966bf50ed1fbdbb46b1",
+          "files": {
+            "F0.png": "8f170933a4bf828b8dd4e01bab8780ece6cda30ee55a5c59ef632510944b86a3",
+            "F1.png": "0c5e60ddaf24eb1989ea70c941c967f36f3f9b9701222885544087f84c92c336",
+            "F2.png": "b889a083d4fe93e533e4a48195c9b744c51cb4f913bab2c01b767ecff3d60c93"
+          },
+          "frames_20fps": [
+            80,
+            84,
+            88
+          ],
+          "modifications": "crop, resize, fps resample, no audio"
         }
       ],
       "formal_distillation_new": 0
     },
     "training_current_period": {
-      "step": 26,
-      "weights_file": "LeonFrame_V01_CPU_Step26_Weights.pt",
-      "weights_sha256": "a25109941680fa83c7cb18f195d59986c991ad7cbcacc7d271b205b0cb1e7004",
-      "optimizer_rng_cursor_file": "LeonFrame_V01_CPU_Step26_Resume_State.pt",
-      "optimizer_resume_sha256": "b60db4159d5530333043ef3e2f8be0a055c6d8e31655e933d3dff581594281a5",
-      "dataset_sha256": "074003bef00b382aed33eda122e4cbf7571805a28c6193ca9768439921f057e9",
-      "actual_new_steps": 6,
-      "supervised_groups_total": 18,
-      "supervised_sources_total": 10,
-      "active_s": 42.259316033999994,
-      "mean_step_s": 7.043219338999999,
-      "wall_s": 49.333613162999995,
+      "step": 31,
+      "weights_file": "LeonFrame_V01_CPU_Step31_Weights.pt",
+      "weights_sha256": "a7b035a03c957e92a696684336cf2e87af7235c86bd523e542febd4ceef0b4ea",
+      "optimizer_rng_cursor_file": "LeonFrame_V01_CPU_Step31_Resume_State.pt",
+      "optimizer_resume_sha256": "4fdd1c1894d458939cbce0adb49c5ea8723098838163a14b1de87caa31488c1e",
+      "dataset_sha256": "4d4bdd78093aea3e61401c433a9a8cb6d2e99bf04f7314d8ecc312a144672db5",
+      "actual_new_steps": 5,
+      "supervised_groups_total": 23,
+      "supervised_sources_total": 14,
+      "active_s": 37.022050259000025,
+      "mean_step_s": 7.404410051800005,
+      "wall_s": 44.31597512799999,
       "visible_cpus": 9,
       "threads": 4,
-      "peak_rss_mib": 1973.21875,
+      "peak_rss_mib": 1993.79296875,
       "reloaded_identical": true
     },
     "paired_heldout_metrics": {
-      "step20": [
-        24.294933164221707,
-        0.6514414608478546
-      ],
-      "after": [
+      "step26": [
         24.40947347602899,
         0.6524652500947317
+      ],
+      "after": [
+        24.55575530567965,
+        0.6558766802151997
       ],
       "farneback": [
         28.527316767167523,

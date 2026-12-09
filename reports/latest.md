@@ -1,3 +1,11 @@
+# LeonFrame V0.1 | 2026-12-09T21:16:57+09:00
+- Free GPU: no sign-in confirmation since the last live Colab check; no repeat allocation attempt. Fresh quota unknown, GPU 0 seconds/updates and latency/speedup unmeasured. No new fee. Kaggle quota remains unverified.
+- Nine new verified CC0 originals, 168 windows; five admitted from four originals, total 23 groups / 14 train sources. Automatic screening 22.94s (sum of both runs; excludes download and human assessment). Quality decisions: {'low_motion': 81, 'admitted': 5, 'near_duplicate': 49, 'visual_rejected': 33}. Airborne cloud footage was quarantined, though file-level CC0 passed, because the same author contributes to the frozen set.
+- 57,434,816-parameter CPU Step 26 to Step 31, 5 verified new FP32 supervisory optimizer updates, once for each new group; 37.02 s active, 7.40 s/update, 4 compute threads, 1994 MiB peak RSS. KD 0, no new teacher runs.
+- Paired 15 frozen windows / five sources: Step 26 24.4095 dB / 0.65247, Step 31 24.5558 dB / 0.65588, Farneback 28.5273 dB / 0.75242. Still below traditional optical flow and not ready for production.
+- Verified reloaded split checkpoint; private weights SHA-256 `a7b035a03c957e92a696684336cf2e87af7235c86bd523e542febd4ceef0b4ea`, optimizer/RNG/cursor SHA-256 `4fdd1c1894d458939cbce0adb49c5ea8723098838163a14b1de87caa31488c1e`. Deadline Dec 18 unchanged.
+
+## Previous verified record
 # LeonFrame V0.1 | 2026-12-09T20:47:33+09:00
 - Free Colab T4: one Connect T4 click opened **Google sign-in required**. This is an authentication blocker before allocation; a fresh quota denial cannot be inferred. No GPU identified, 0 GPU seconds/updates, GPU FILM time and acceleration unmeasured. Kaggle quota not verified; no paid resources used.
 - Four independently recorded file-level CC0 originals verified, 108 windows; **6 admitted from 3 sources**, cumulative **18 groups / 10 sources**. Automatic screening 21.90s; human acceptance excluded from the throughput measurement. This period: {'visual_rejected': 63, 'cut_or_excess_motion': 18, 'admitted': 6, 'near_duplicate': 21}.

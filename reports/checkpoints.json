@@ -63,5 +63,16 @@
     "optimizer_resume_sha256": "b60db4159d5530333043ef3e2f8be0a055c6d8e31655e933d3dff581594281a5",
     "dataset_sha256": "074003bef00b382aed33eda122e4cbf7571805a28c6193ca9768439921f057e9",
     "reloaded_identical": true
+  },
+  {
+    "profile": "cpu_supervision_mechanical_and_camera_increment",
+    "private_archive": true,
+    "step": 31,
+    "weights_file": "LeonFrame_V01_CPU_Step31_Weights.pt",
+    "weights_sha256": "a7b035a03c957e92a696684336cf2e87af7235c86bd523e542febd4ceef0b4ea",
+    "optimizer_rng_cursor_file": "LeonFrame_V01_CPU_Step31_Resume_State.pt",
+    "optimizer_resume_sha256": "4fdd1c1894d458939cbce0adb49c5ea8723098838163a14b1de87caa31488c1e",
+    "dataset_sha256": "4d4bdd78093aea3e61401c433a9a8cb6d2e99bf04f7314d8ecc312a144672db5",
+    "reloaded_identical": true
   }
 ]

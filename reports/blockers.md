@@ -35,3 +35,7 @@ RIFE 4.25-lite 实际 CPU 可运行，最初严格加载报额外键，已按作
 ## 2026-12-09T20:47:33+09:00 updated blockers
 - Free T4: the browser's sign-in gate stopped the allocation request. No quota finding, GPU model or timing exists for this period. Do not switch account, upgrade, use paid credits, or reconnect on a timer while still signed out. GPU training must resume the latest authenticated Step 26, never Step 8.
 - New sample diversity is progressing but 18 accepted groups do not warrant 100 updates from repeated exposures. FILM commercial labels remain blocked on third-party provenance; preserve the real supervision lane.
+
+## 2026-12-09T21:16:57+09:00
+- No new sign-in response or actual free GPU; do not repeat. Any restored GPU continuation must load Step 31, not older Step 8/20/26.
+- Signed-off commercial FILM teacher targets remain 0. The student does not beat the optical-flow baseline on the fixed set, and training data diversity still needs growth.
