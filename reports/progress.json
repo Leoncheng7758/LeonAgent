@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-09T18:44:10+09:00",
-  "phase": "pretrained_teacher_rife425lite_isolated",
+  "jst": "2026-12-09T19:17:54+09:00",
+  "phase": "film_isolated_benchmark_and_real_cpu_resume",
   "stats": {
     "by_scene": {
       "insect": {
@@ -68,5 +68,60 @@
   "commercial_rife_distill_groups": 0,
   "new_rife_kd_steps": 0,
   "supervision_gear_new_cpu_steps": 4,
-  "gpu_steps": 0
+  "gpu_steps": 0,
+  "film": {
+    "model": "google/film/TensorFlow2/film/1",
+    "archive_sha256": "f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2",
+    "variables_sha256": "8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9",
+    "saved_model_sha256": "4df311e80e9a7282b362a7e93bef22a1ce4f84e7cdeda01f246894545eaaf985",
+    "weights_license": "Apache 2.0 (Kaggle instance 902, version 1049)",
+    "device": "CPU",
+    "holdout_only": true,
+    "wall_s": 61.02517784299994,
+    "verified": 30,
+    "target": 100,
+    "scenes": [
+      "insect",
+      "mobile"
+    ],
+    "mean_seconds": 1.8735062258000046,
+    "numeric": 10,
+    "screen": 9
+  },
+  "student_fixed15": {
+    "mean": {
+      "prior": [
+        23.062005335368788,
+        0.593939170312566
+      ],
+      "after": [
+        23.02923132959295,
+        0.594738019417173
+      ],
+      "farneback": [
+        25.62479461399598,
+        0.666573252060892
+      ],
+      "rife_cached": [
+        25.393015414460248,
+        0.6829607541438253
+      ]
+    },
+    "n": 15,
+    "source_videos": 5,
+    "wall_s": 68.82665850700005,
+    "student_uses_64px_nonoverlap_tiles": true,
+    "teacher_rife_cached": true,
+    "all_eval_frozen": true
+  },
+  "new_independent_originals": 1,
+  "new_real_supervision": 3,
+  "cumulative_real_supervision": 5,
+  "cumulative_supervised_originals": 3,
+  "new_supervision_cpu_steps": 4,
+  "current_resumed_cpu_run_step": 8,
+  "new_teacher_qualified_for_commercial_train": 0,
+  "new_teacher_distillation_cpu_steps": 0,
+  "new_teacher_distillation_gpu_steps": 0,
+  "verified_production_throughput": null
 }

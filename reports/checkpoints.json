@@ -31,5 +31,14 @@
     "weights_sha256": "be8a1cd810acd25051d1a02a7852c7196a4de963f63fc67f9e6d7220a68f1a16",
     "optimizer_sha256": "0d3bed7b1f748ea745a0cd608416520d8e01adbcc0984b5d2b5fba10322c8dcc",
     "reload": true
+  },
+  {
+    "profile": "real_only_cpu_resume",
+    "step": 8,
+    "weights_file": "weights.8.pt",
+    "weights_sha256": "23d234cc32ff4547a3134a0e5aaf1f70b41b941c6ca7769c711ae551f29a726b",
+    "optimizer_sha256": "4e5a2da8f9464a186ffaa175dc4cebeb055f2bc21d3b238afcb9e30b9c8939f0",
+    "private_archive": true,
+    "reloaded": true
   }
 ]

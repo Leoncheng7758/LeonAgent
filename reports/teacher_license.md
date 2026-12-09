@@ -14,3 +14,6 @@
 
 ## 纠偏更新：RIFE 4.25-lite
 [官方发布说明](https://github.com/hzwer/Practical-RIFE/blob/bbfd2ea90910789a860ea3e2b32a240cd577b75e/README.md#trained-model)对该预训练下载明确 MIT，本轮实际使用发布者官方 Google Drive 归档；权重 SHA256 `81cdba223fe72a120130cc8552e5d2ecac824259d406f0c15323b3decf96b8b1`，不是第三方转换权重。MIT 是明确的代码和权重使用依据；尚未查到对该二进制的明确非商用条款。训练数据未完全披露属于透明度和潜在第三方风险，不等于权重被判不可商用。现只用于隔离评估；商业学生准入尚未放行。FILM、GMFlow、RAFT 单独审计不变，未实际部署。
+
+## 已核实 Google FILM 权重：2026-12-09T19:17:54+09:00
+[Google TensorFlow2 / film / 1](https://www.kaggle.com/models/google/film/TensorFlow2/film/1) 的 Kaggle 发布元数据明确标注 Apache 2.0（实例 902、版本 ID 1049）。本次实际下载该版本压缩包 SHA256 `f1d044762913d2dba32a927c12b8b03384c04efe9bc9dd4cf6cbc13f98c3ded2`、变量 SHA256 `8c47323923bc4826b730dd882c8c7700761aa3ac03b2c8180d3ffc82d18111f9`，仅适用于该精确工件，不能推及其他镜像或变体。[同版官方文档](https://github.com/tensorflow/tfhub.dev/blob/master/assets/docs/google/models/film/1.md) 标记 Vimeo-90K。尚无完整的第三方素材权利记录及商业学生准入结论；这不是权重禁止商用的结论。FILM 已部署，只用于冻结留出评测。

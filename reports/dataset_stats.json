@@ -212,5 +212,83 @@
       "split": "eval_frozen"
     }
   ],
-  "new_gear_real_supervision_groups": 1
+  "new_gear_real_supervision_groups": 1,
+  "latest_checked_jst": "2026-12-09T19:17:54+09:00",
+  "new_independent_originals_this_period": 1,
+  "latest_train_source": {
+    "author": "AdamLynnMcGill007",
+    "license": "CC0-1.0",
+    "url": "https://commons.wikimedia.org/w/index.php?title=File:S%C3%A9quence_de_puiser_de_l%27eau_dans_un_sceau_000.webm&oldid=1304511683",
+    "source_sha256": "e99d117d7a8e9a017d9638ab0d06101373b642a28b496c28690717293064cb4b",
+    "split": "train_supervision_only",
+    "teacher_outputs": false,
+    "resolution": 256,
+    "fps": 30,
+    "crop": "720:720:0:100",
+    "audio_used": false,
+    "visual_review": "continuous tap-water and camera movement; no identifiable person/plate/branding visible in selected frames",
+    "rows": [
+      {
+        "frames": [
+          8,
+          10,
+          12
+        ],
+        "status": "admitted",
+        "motion": [
+          0.0542144775390625,
+          0.0594635009765625,
+          0.072998046875
+        ],
+        "dhash_min_distance": 64,
+        "frames_sha256": {
+          "10-F0.png": "db9fab87fc0b2059b70e58e9e51fbbd2380a2e08fbea59be810ec46344a46580",
+          "10-F1.png": "5094e8afe503d18b3f0ae1c1ca9188f7333d99e0bc2a545363fec27864df6cbc",
+          "10-F2.png": "99f225e587a490ef92ed78e9a82a8755470d5b8868e99a8eefd1a53cf045d3c2"
+        }
+      },
+      {
+        "frames": [
+          32,
+          34,
+          36
+        ],
+        "status": "admitted",
+        "motion": [
+          0.30767822265625,
+          0.2734375,
+          0.4031829833984375
+        ],
+        "dhash_min_distance": 28,
+        "frames_sha256": {
+          "34-F0.png": "27e6aa9377eb7a20638c6933aa2330c2055cee6033817c9a522a7e141efbc63c",
+          "34-F1.png": "fdcf1c33b59b366e33ba9656b64a1b8687bde9a7ce911ed0398f0c32eecb27b5",
+          "34-F2.png": "6cd52674a3c5abdd13c9d47e8c6b76f613f206033756aa7a47a7a01da3904fcc"
+        }
+      },
+      {
+        "frames": [
+          56,
+          58,
+          60
+        ],
+        "status": "admitted",
+        "motion": [
+          0.129547119140625,
+          0.094024658203125,
+          0.0888214111328125
+        ],
+        "dhash_min_distance": 24,
+        "frames_sha256": {
+          "58-F0.png": "20179229daac2157e0c98bb8f08fe474573ebf45de09e19f9a792a28bf05accf",
+          "58-F1.png": "34a10e37ab138d497bc77d79aecb656bed0e742168cf43288456444111237043",
+          "58-F2.png": "265af364c147b565a6c48157867d924d5dce11b9ca283064f6123da0ba49ee07"
+        }
+      }
+    ]
+  },
+  "continuation_real_supervision_groups": 3,
+  "cumulative_admitted_real_supervised_groups": 5,
+  "commercial_teacher_groups_new": 0,
+  "film_holdout_only_verified": 30
 }
