@@ -1,6 +1,6 @@
 {
-  "jst": "2026-12-10T03:17:17+09:00",
-  "phase": "Cross-run pending fingerprint verification; student checkpoint still unavailable",
+  "jst": "2026-12-10T03:47:16+09:00",
+  "phase": "Audited data candidates; student checkpoint inaccessible",
   "stats": {
     "by_scene": {
       "insect": {
@@ -3298,6 +3298,147 @@
         }
       ],
       "not_full_33_group_history": true
+    }
+  },
+  "real_motion_0343_inventory_pending": {
+    "jst": "2026-12-10T03:47:16+09:00",
+    "acquisition": {
+      "verified": 2,
+      "intended": [
+        "escul",
+        "monument",
+        "windset",
+        "bulbrot",
+        "woodchipper",
+        "okanagan",
+        "labing"
+      ],
+      "issues": [
+        {
+          "source": "escul",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "windset",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "bulbrot",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "woodchipper",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "okanagan",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        }
+      ],
+      "rate_limit": null
+    },
+    "screened_candidate_count": 53,
+    "screen_disposition": {
+      "visual_rejected": 27,
+      "cut_or_excess_motion": 17,
+      "admitted": 5,
+      "near_duplicate": 4
+    },
+    "screen_wall_seconds": 19.488509844999953,
+    "recomputed_same_original_with_privacy_crop": true,
+    "redo_counted_as_additional_source_or_candidate": false,
+    "acquisition_to_review_elapsed_s": 177.18161010742188,
+    "new_supervised_pending": 5,
+    "new_supervised_sources_pending": 1,
+    "teacher_cpu_calls": 10,
+    "teacher_cpu_mean_s": 2.795103955700006,
+    "teacher_qc_mean_s": 0.05818454120001206,
+    "teacher_numeric_pass": 1,
+    "teacher_visual_pass_pending": 1,
+    "teacher_overlapping_rejection_reasons": {
+      "psnr_below_28": 9,
+      "motion_roi_psnr_below_21": 4,
+      "ssim_below_0.90": 8
+    },
+    "pending_cumulative_records": 9,
+    "historical_trained_true_KD": 33,
+    "historical_supervised_groups": 103,
+    "historical_independent_sources": 42,
+    "historical_latest_step": 64,
+    "new_formal_teacher_admission": 0,
+    "new_GPU_student_steps": 0,
+    "new_CPU_student_steps": 0,
+    "new_loss": null,
+    "new_regression": null,
+    "historical_checkpoint_readable": false,
+    "additional_fees": 0,
+    "cross_batch_dedup_audit": {
+      "historical_unique_triplet_fingerprints": 18,
+      "exact_signature_replay_controls_identified": 18,
+      "boundary_16_of_189_is_near_duplicate": true,
+      "boundary_17_of_189_is_near_duplicate": false,
+      "prior_report_sections": [
+        "real_motion_0243_inventory_pending",
+        "real_motion_0313_inventory_pending"
+      ],
+      "does_not_represent_complete_training_archive": true
+    },
+    "teacher_temporal_span_diagnostic": {
+      "sampling_by_span": {
+        "0.10": {
+          "psnr": 23.354163360595702,
+          "ssim": 0.565839983522892,
+          "roi": 20.58180389404297,
+          "calls": 5,
+          "numeric_pass": 1
+        },
+        "0.20": {
+          "psnr": 22.70481300354004,
+          "ssim": 0.6956032395362854,
+          "roi": 19.964001274108888,
+          "calls": 5,
+          "numeric_pass": 0
+        }
+      },
+      "paired_failed_fullspan_shortspan_comparisons": [
+        {
+          "id": "monument/0000",
+          "psnr_delta_db": 5.055700302124023,
+          "ssim_delta": 0.043757617473602295,
+          "motion_roi_delta_db": 6.096325874328613
+        },
+        {
+          "id": "monument/0024",
+          "psnr_delta_db": 0.9044933319091797,
+          "ssim_delta": -0.0799715518951416,
+          "motion_roi_delta_db": 0.15131568908691406
+        },
+        {
+          "id": "monument/0048",
+          "psnr_delta_db": -3.8305721282958984,
+          "ssim_delta": -0.5532731935381889,
+          "motion_roi_delta_db": -3.8905029296875
+        },
+        {
+          "id": "monument/0060",
+          "psnr_delta_db": -2.952596664428711,
+          "ssim_delta": -0.4410216808319092,
+          "motion_roi_delta_db": -2.426237106323242
+        },
+        {
+          "id": "monument/0072",
+          "psnr_delta_db": 4.069726943969727,
+          "ssim_delta": 0.3816925287246704,
+          "motion_roi_delta_db": 3.158111572265625
+        }
+      ],
+      "pair_mean_psnr_delta_db": 0.649350357055664,
+      "does_not_override_acceptance_thresholds": true
     }
   }
 }

@@ -4419,5 +4419,535 @@
       "tensor": "RGB uint8",
       "teacher": "google/film/TensorFlow2/film/1;Kaggle:1049"
     }
+  },
+  "real_motion_0343_inventory_pending": {
+    "jst": "2026-12-10T03:47:16+09:00",
+    "acquisition": {
+      "verified": 2,
+      "intended": [
+        "escul",
+        "monument",
+        "windset",
+        "bulbrot",
+        "woodchipper",
+        "okanagan",
+        "labing"
+      ],
+      "issues": [
+        {
+          "source": "escul",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "windset",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "bulbrot",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        },
+        {
+          "source": "woodchipper",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "okanagan",
+          "error": "AssertionError",
+          "reason": "size over bounded batch budget"
+        }
+      ],
+      "rate_limit": null
+    },
+    "screened_candidate_count": 53,
+    "screen_disposition": {
+      "visual_rejected": 27,
+      "cut_or_excess_motion": 17,
+      "admitted": 5,
+      "near_duplicate": 4
+    },
+    "screen_wall_seconds": 19.488509844999953,
+    "recomputed_same_original_with_privacy_crop": true,
+    "redo_counted_as_additional_source_or_candidate": false,
+    "acquisition_to_review_elapsed_s": 177.18161010742188,
+    "new_supervised_pending": 5,
+    "new_supervised_sources_pending": 1,
+    "teacher_cpu_calls": 10,
+    "teacher_cpu_mean_s": 2.795103955700006,
+    "teacher_qc_mean_s": 0.05818454120001206,
+    "teacher_numeric_pass": 1,
+    "teacher_visual_pass_pending": 1,
+    "teacher_overlapping_rejection_reasons": {
+      "psnr_below_28": 9,
+      "motion_roi_psnr_below_21": 4,
+      "ssim_below_0.90": 8
+    },
+    "pending_cumulative_records": 9,
+    "historical_trained_true_KD": 33,
+    "historical_supervised_groups": 103,
+    "historical_independent_sources": 42,
+    "historical_latest_step": 64,
+    "new_formal_teacher_admission": 0,
+    "new_GPU_student_steps": 0,
+    "new_CPU_student_steps": 0,
+    "new_loss": null,
+    "new_regression": null,
+    "historical_checkpoint_readable": false,
+    "additional_fees": 0,
+    "cross_batch_dedup_audit": {
+      "historical_unique_triplet_fingerprints": 18,
+      "exact_signature_replay_controls_identified": 18,
+      "boundary_16_of_189_is_near_duplicate": true,
+      "boundary_17_of_189_is_near_duplicate": false,
+      "prior_report_sections": [
+        "real_motion_0243_inventory_pending",
+        "real_motion_0313_inventory_pending"
+      ],
+      "does_not_represent_complete_training_archive": true
+    },
+    "teacher_temporal_span_diagnostic": {
+      "sampling_by_span": {
+        "0.10": {
+          "psnr": 23.354163360595702,
+          "ssim": 0.565839983522892,
+          "roi": 20.58180389404297,
+          "calls": 5,
+          "numeric_pass": 1
+        },
+        "0.20": {
+          "psnr": 22.70481300354004,
+          "ssim": 0.6956032395362854,
+          "roi": 19.964001274108888,
+          "calls": 5,
+          "numeric_pass": 0
+        }
+      },
+      "paired_failed_fullspan_shortspan_comparisons": [
+        {
+          "id": "monument/0000",
+          "psnr_delta_db": 5.055700302124023,
+          "ssim_delta": 0.043757617473602295,
+          "motion_roi_delta_db": 6.096325874328613
+        },
+        {
+          "id": "monument/0024",
+          "psnr_delta_db": 0.9044933319091797,
+          "ssim_delta": -0.0799715518951416,
+          "motion_roi_delta_db": 0.15131568908691406
+        },
+        {
+          "id": "monument/0048",
+          "psnr_delta_db": -3.8305721282958984,
+          "ssim_delta": -0.5532731935381889,
+          "motion_roi_delta_db": -3.8905029296875
+        },
+        {
+          "id": "monument/0060",
+          "psnr_delta_db": -2.952596664428711,
+          "ssim_delta": -0.4410216808319092,
+          "motion_roi_delta_db": -2.426237106323242
+        },
+        {
+          "id": "monument/0072",
+          "psnr_delta_db": 4.069726943969727,
+          "ssim_delta": 0.3816925287246704,
+          "motion_roi_delta_db": 3.158111572265625
+        }
+      ],
+      "pair_mean_psnr_delta_db": 0.649350357055664,
+      "does_not_override_acceptance_thresholds": true
+    },
+    "source_manifest": [
+      {
+        "id": "monument",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AMonument+aux+morts+Louvatange+et+vent.webm&oldid=955166377",
+        "author": "Benoît Prieur",
+        "license": "CC0-1.0",
+        "original_sha1": "b5a1ef83e036202f756fbe309f219f5618b3b422",
+        "original_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "isolation_reason": null,
+        "changes": "Fixed 512x512 crop at x=1184,y=128 (1920x1080 native) then area scale to 256x256; 20fps, without audio; removes text-containing memorial from ROI."
+      },
+      {
+        "id": "labing",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ALab+ing+1.webm&oldid=985518019",
+        "author": "Experienciausuario",
+        "license": "CC0-1.0",
+        "original_sha1": "10da372a63e923614846f54fb833c431a29aa347",
+        "original_sha256": "e1b9bc58d4bdc6cd326b57fd2c1593984013859f817ab8c12cb812813aad6fa6",
+        "isolation_reason": null,
+        "changes": "cropped/resampled without audio"
+      }
+    ],
+    "supervision_candidates": [
+      {
+        "id": "monument/0000",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "files": {
+          "F0.png": "e46bbb5deba49ef686241ef9979923051ae4e0d44631d9fb202bd56c5bc95418",
+          "F1.png": "aa7268d092701b48298143b7b8cc356813668f436263f3edbcbc68c1737809b9",
+          "F2.png": "c8bd8bd48e1f23e01711da83d3f2e1aae4987304cc31634af4a832898b2b2b33"
+        },
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "dct63bits": {
+          "F0.png": "2f70e3e0035e0f2e",
+          "F1.png": "2722e3f0e1f40f0e",
+          "F2.png": "2f36e3e0c1e00f1e"
+        }
+      },
+      {
+        "id": "monument/0024",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "files": {
+          "F0.png": "d316c1aa5473d6f219df65f85ee71ec927b59b8533ac10d32fb3a566f4c8f2d0",
+          "F1.png": "afae593a3f2ecd172574731b15ba0243666e9ac9135de13b82fdaf0777cd4bf9",
+          "F2.png": "8fb6c98e075a9cfc7c8c01ee926fc6e1746fd32d9e2ae82eec60649dc6f08b21"
+        },
+        "frames_time": [
+          24,
+          26,
+          28
+        ],
+        "dct63bits": {
+          "F0.png": "3f72e3c0c3c40d3c",
+          "F1.png": "2f36c782c7c0a978",
+          "F2.png": "3f3ee7c287c081d0"
+        }
+      },
+      {
+        "id": "monument/0048",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "files": {
+          "F0.png": "7b690797313398c98f55e81303adb8c0502e90adcd159fc9358d57e08f516d1f",
+          "F1.png": "93a7bcab2007ac549ed0638d9ece11ab438fade89011b01783ec78fb0a661a5a",
+          "F2.png": "156d1351dfedd3c338cb9405f602aa10fbb0d344e0b7839f0449658ccedd0f54"
+        },
+        "frames_time": [
+          48,
+          50,
+          52
+        ],
+        "dct63bits": {
+          "F0.png": "79cd8e3c7103866c",
+          "F1.png": "7b8d8e7871078e60",
+          "F2.png": "7f8c8a71318eec60"
+        }
+      },
+      {
+        "id": "monument/0060",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "files": {
+          "F0.png": "847018c47c3aca6fcdd0971a1cf1b823eccedb465d3f092e9fc58833d7fc7a40",
+          "F1.png": "a3785fe4e47934f1b1a91de21e68c81d3daebd90a28fe8864de9cbd20a9cb060",
+          "F2.png": "af4e257ea172a98ec11b4a8169817006f09a8a0a920fa89b218cc30275d664d6"
+        },
+        "frames_time": [
+          60,
+          62,
+          64
+        ],
+        "dct63bits": {
+          "F0.png": "739b9c6463899872",
+          "F1.png": "73939c6063999af0",
+          "F2.png": "639f18606f9196e4"
+        }
+      },
+      {
+        "id": "monument/0072",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "files": {
+          "F0.png": "43724d910a67dbbc0535981ad36f51e59359628ebd17cbf22634000f4333ffd6",
+          "F1.png": "e64e134dc763af3b37987ba098d67551f3228b4e60b04a57756d1e01c365869e",
+          "F2.png": "15ad12856f423075bcf970db3ac6b1b4059219e36dcde2e06eb286b8bb67bd15"
+        },
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "dct63bits": {
+          "F0.png": "41bd2a4b35b4ccca",
+          "F1.png": "c53d424f36a4cd92",
+          "F2.png": "c13f605b36a4c9b2"
+        }
+      }
+    ],
+    "teacher_candidates": [
+      {
+        "id": "monument/0000",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "prediction_sha256": "9e6ec2a70f0c833bc1391e36e5d4c4be4a5a3d630447a868ded79eb5509ebfb3",
+        "frames_time": [
+          0,
+          2,
+          4
+        ],
+        "files": {
+          "F0.png": "e46bbb5deba49ef686241ef9979923051ae4e0d44631d9fb202bd56c5bc95418",
+          "F1.png": "aa7268d092701b48298143b7b8cc356813668f436263f3edbcbc68c1737809b9",
+          "F2.png": "c8bd8bd48e1f23e01711da83d3f2e1aae4987304cc31634af4a832898b2b2b33"
+        },
+        "psnr": 26.17418670654297,
+        "ssim": 0.9160928726196289,
+        "roi": 15.829668998718262,
+        "reasons": [
+          "psnr_below_28",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 4.66373326300004,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "monument/0024",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "prediction_sha256": "d0e7b9bb941a46a064563c61560ed23d0289271676b5552d15eeed4eb18efc50",
+        "frames_time": [
+          24,
+          26,
+          28
+        ],
+        "files": {
+          "F0.png": "d316c1aa5473d6f219df65f85ee71ec927b59b8533ac10d32fb3a566f4c8f2d0",
+          "F1.png": "afae593a3f2ecd172574731b15ba0243666e9ac9135de13b82fdaf0777cd4bf9",
+          "F2.png": "8fb6c98e075a9cfc7c8c01ee926fc6e1746fd32d9e2ae82eec60649dc6f08b21"
+        },
+        "psnr": 22.92961883544922,
+        "ssim": 0.7763619422912598,
+        "roi": 21.506765365600586,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.2741738659999555,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "monument/0048",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "prediction_sha256": "9406e19762c45bd06547db71fbb159e36175157c535260b921362aad3a4247a2",
+        "frames_time": [
+          48,
+          50,
+          52
+        ],
+        "files": {
+          "F0.png": "7b690797313398c98f55e81303adb8c0502e90adcd159fc9358d57e08f516d1f",
+          "F1.png": "93a7bcab2007ac549ed0638d9ece11ab438fade89011b01783ec78fb0a661a5a",
+          "F2.png": "156d1351dfedd3c338cb9405f602aa10fbb0d344e0b7839f0449658ccedd0f54"
+        },
+        "psnr": 22.770591735839844,
+        "ssim": 0.653244137763977,
+        "roi": 22.253368377685547,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.2956742050000685,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "monument/0060",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "prediction_sha256": "3811d0902890da11d564be4c7f0f85579f9de22f3a2406a71f5f5729d0cad803",
+        "frames_time": [
+          60,
+          62,
+          64
+        ],
+        "files": {
+          "F0.png": "847018c47c3aca6fcdd0971a1cf1b823eccedb465d3f092e9fc58833d7fc7a40",
+          "F1.png": "a3785fe4e47934f1b1a91de21e68c81d3daebd90a28fe8864de9cbd20a9cb060",
+          "F2.png": "af4e257ea172a98ec11b4a8169817006f09a8a0a920fa89b218cc30275d664d6"
+        },
+        "psnr": 22.047042846679688,
+        "ssim": 0.7178992629051208,
+        "roi": 21.100624084472656,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.1918630349998693,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "monument/0072",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "prediction_sha256": "6edfb957401f15894719aaf417f00ac44dad8c6131ebdbdc89b7053c15f79e80",
+        "frames_time": [
+          72,
+          74,
+          76
+        ],
+        "files": {
+          "F0.png": "43724d910a67dbbc0535981ad36f51e59359628ebd17cbf22634000f4333ffd6",
+          "F1.png": "e64e134dc763af3b37987ba098d67551f3228b4e60b04a57756d1e01c365869e",
+          "F2.png": "15ad12856f423075bcf970db3ac6b1b4059219e36dcde2e06eb286b8bb67bd15"
+        },
+        "psnr": 19.602624893188477,
+        "ssim": 0.41441798210144043,
+        "roi": 19.129579544067383,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.0492117180001514,
+        "span_s": 0.2,
+        "visual_review": null
+      },
+      {
+        "id": "monument/0000_half",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "prediction_sha256": "cbdfc5b3956ef0e68e2a595102cabf18748409f7a7636df414838aba68cb4fb0",
+        "frames_time": [
+          1,
+          2,
+          3
+        ],
+        "files": {
+          "F0.png": "acc578129f47f872e5e30b4c5589e5ecbaae09002db708793e35f4ccf5addc64",
+          "F1.png": "aa7268d092701b48298143b7b8cc356813668f436263f3edbcbc68c1737809b9",
+          "F2.png": "71eb116d9d0df3eb306ea40116b18e24da943a2b0c26d5b7393149e739434415"
+        },
+        "psnr": 31.229887008666992,
+        "ssim": 0.9598504900932312,
+        "roi": 21.925994873046875,
+        "reasons": [],
+        "decision": "await_visual",
+        "inference_s": 5.525132757000165,
+        "span_s": 0.1,
+        "visual_review": {
+          "pass": true,
+          "reason": "The fixed crop excludes the inscription entirely. Visible midpoint cloth silhouette retains its red edge and fold without obvious doubling. Awaiting complete historical de-duplication, no training use yet."
+        },
+        "dct63bits": {
+          "F0.png": "2722e3f0e1f40f0e",
+          "F1.png": "2722e3f0e1f40f0e",
+          "F2.png": "2732e3f0c1f40f0e"
+        }
+      },
+      {
+        "id": "monument/0024_half",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "prediction_sha256": "260b8b67963ad006f57ab67503c118d09beeaa9b62d58f593e104ca83e1e3d48",
+        "frames_time": [
+          25,
+          26,
+          27
+        ],
+        "files": {
+          "F0.png": "a88e72fd95687f4751e0a2f49266b697b69c551c5cf91805de945b1eb72bc4bf",
+          "F1.png": "afae593a3f2ecd172574731b15ba0243666e9ac9135de13b82fdaf0777cd4bf9",
+          "F2.png": "2a2219169ed2098f0ff609c1efd0562da39cccd283bd86f7be3aaa894bf023b9"
+        },
+        "psnr": 23.8341121673584,
+        "ssim": 0.6963903903961182,
+        "roi": 21.6580810546875,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.0702844329998698,
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "monument/0048_half",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "prediction_sha256": "9b9b08f004662a3ca7f6c20c35a0dc0221ac7026c317705ff7dd99de7fdc82da",
+        "frames_time": [
+          49,
+          50,
+          51
+        ],
+        "files": {
+          "F0.png": "589713d688b7411057f5aaba0ff3ca72ff75488f054803d0ec913f38665a7ec7",
+          "F1.png": "93a7bcab2007ac549ed0638d9ece11ab438fade89011b01783ec78fb0a661a5a",
+          "F2.png": "bae82fc542c1eb84ff184e4ba9fcc50905c21ac061c33a2182407305481e5a39"
+        },
+        "psnr": 18.940019607543945,
+        "ssim": 0.09997094422578812,
+        "roi": 18.362865447998047,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.191715703,
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "monument/0060_half",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "prediction_sha256": "d43db0e97bef11e2d731b01bf6c57e69b8a86cf1b3adea206d3a91593711dff0",
+        "frames_time": [
+          61,
+          62,
+          63
+        ],
+        "files": {
+          "F0.png": "10146fe56531d635bfb27cf1aad589eaf1492c54bf190904041de0884e9ae1a7",
+          "F1.png": "a3785fe4e47934f1b1a91de21e68c81d3daebd90a28fe8864de9cbd20a9cb060",
+          "F2.png": "08143dcb4c129e1b0422685c702e412b72b924cdbed4fb035902fd8ad434fa43"
+        },
+        "psnr": 19.094446182250977,
+        "ssim": 0.27687758207321167,
+        "roi": 18.674386978149414,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90",
+          "motion_roi_psnr_below_21"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.191501333999895,
+        "span_s": 0.1,
+        "visual_review": null
+      },
+      {
+        "id": "monument/0072_half",
+        "source_sha256": "c3fa1f2984dd3ef5368a5328b88e9621d8344d15462d4842e72e7e6a7a8ccbe7",
+        "prediction_sha256": "262c8f6727c278fea53e1d8045ee088bb6580bf2de50a77588d3a32c8a411191",
+        "frames_time": [
+          73,
+          74,
+          75
+        ],
+        "files": {
+          "F0.png": "5c85e7e3f15d30afe9cd5ceea05257cac7a88bff7bac0bb8c261833d45d38d0c",
+          "F1.png": "e64e134dc763af3b37987ba098d67551f3228b4e60b04a57756d1e01c365869e",
+          "F2.png": "2067e77d19cc978a6bf9b4044ec1b58ff71241a0778fc19a8d26c9ed06d847bc"
+        },
+        "psnr": 23.672351837158203,
+        "ssim": 0.7961105108261108,
+        "roi": 22.287691116333008,
+        "reasons": [
+          "psnr_below_28",
+          "ssim_below_0.90"
+        ],
+        "decision": "auto_reject",
+        "inference_s": 2.497749243000044,
+        "span_s": 0.1,
+        "visual_review": null
+      }
+    ]
   }
 }
