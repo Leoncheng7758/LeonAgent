@@ -2329,5 +2329,220 @@
         "teacher_sha256": "d9aff5fc9d741bc258474ca5de525ea76e3ce468f8021a4777f897d949e746d9"
       }
     ]
+  },
+  "real_motion_0113_actual": {
+    "jst": "2026-12-10T01:19:38+09:00",
+    "acquisition": {
+      "verified": 6,
+      "intended": [
+        "finlathe",
+        "drillgear",
+        "ants",
+        "snail",
+        "wasp",
+        "birds",
+        "spring",
+        "clockdrive"
+      ],
+      "issues": [
+        {
+          "source": "snail",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "clockdrive",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        }
+      ],
+      "rate_limit": null
+    },
+    "filtered_source_count": 5,
+    "excluded_source_count": 1,
+    "screened_candidates": 182,
+    "candidate_disposition": {
+      "visual_rejected": 95,
+      "near_duplicate": 42,
+      "cut_or_excess_motion": 35,
+      "admitted": 8,
+      "low_motion": 2
+    },
+    "screen_cpu_s": 10.200008654000158,
+    "observed_end_to_end_sample_admission_s": 262.33465456962585,
+    "accepted_supervised_groups_new": 8,
+    "accepted_supervised_groups_total": 91,
+    "new_independent_video_sources": 3,
+    "independent_video_sources_total": 39,
+    "official_cpu_film_calls": 14,
+    "official_cpu_film_average_s": 0.7891992265001265,
+    "official_cpu_film_qc_cache_s": 0.029399243142831568,
+    "film_decisions": {
+      "admit": 2,
+      "auto_reject": 12
+    },
+    "film_rejections_overlapping": {
+      "motion_roi_psnr_below_21": 12,
+      "psnr_below_28": 10,
+      "ssim_below_0.90": 7
+    },
+    "new_true_kd_groups": 2,
+    "new_true_kd_sources": 2,
+    "total_true_kd_groups": 27,
+    "cpu_paired_updates_each": 2,
+    "active_optimizer_s": {
+      "film_kd": 9.164914652999869,
+      "supervision": 9.646242783000162
+    },
+    "recorded_absolute_step": 58,
+    "gpu_steps": 0,
+    "added_fees": 0,
+    "commercial_release_approved": false,
+    "source_files": [
+      {
+        "id": "finlathe",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ALathe+in+Finland.webm&oldid=1102896139",
+        "author": "Vikebe",
+        "license": "CC0-1.0",
+        "original_sha1": "ac028bebf36f5bf2e4bd756941df3f1ec18b7feb",
+        "original_sha256": "49c1aeb39b3786b0de734dbe73768eb5e482447d49cb8f6648c220007ffb8473"
+      },
+      {
+        "id": "drillgear",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ADrilling+a+gear+wheel+on+a+turning+machine.WebM&oldid=1210150837",
+        "author": "Musicaloris",
+        "license": "CC0-1.0",
+        "original_sha1": "dcd9a2aecd06dc1b4835513b51b023a4167a5aa7",
+        "original_sha256": "25b1448fb5bcfa750a5b4bf0c5ba5a8be769f3340c351db5c6e12b50ae987824"
+      },
+      {
+        "id": "ants",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3ARote+waldameise+%28hummel-transport%29.webm&oldid=1310256098",
+        "author": "Rhetos, Sabine Heim",
+        "license": "CC0-1.0",
+        "original_sha1": "263b2d5488da3fe4963d893283aa3a7b1376e79a",
+        "original_sha256": "ad19fa3254df13ff3c898bae361494f5344cbe7ad6591f8787f08170846b12e7"
+      },
+      {
+        "id": "wasp",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AWasps+entering+and+leaving.webm&oldid=452609868",
+        "author": "GR8DAN",
+        "license": "CC0-1.0",
+        "original_sha1": "55e944af84dba96046cd338e8ffeab27d4ba195c",
+        "original_sha256": "de16f86562bd331f5c6dd87b22ae4ffe01ee0d6b726ef0cf5c9ce4111fd375fe"
+      },
+      {
+        "id": "birds",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File%3AImage+of+birds+chirping+in+a+farm.webm&oldid=1118307395",
+        "author": "Akum20",
+        "license": "CC0-1.0",
+        "original_sha1": "21c4d54d80c877fb76c946c798eeaca7bd78fc46",
+        "original_sha256": "9a1f036f81c0b4548214d886c5b736ef12f60f05ac673dced80f201888594e74"
+      }
+    ],
+    "real_supervision_admitted": [
+      {
+        "id": "drillgear/0000",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ADrilling+a+gear+wheel+on+a+turning+machine.WebM&oldid=1210150837",
+        "source_sha256": "25b1448fb5bcfa750a5b4bf0c5ba5a8be769f3340c351db5c6e12b50ae987824",
+        "files": {
+          "F0.png": "33e1df0d85a65f5ce5542aeee722137fe171b9f147cf04ab6112e3f69ed85dc4",
+          "F1.png": "e78bf9c9d57fbfe667c258d9396b923a81c9936021d28042e06b2ff8dd77abda",
+          "F2.png": "a3bed6485a27a4678833c4fad064a62851f31c43928e9fd56418c61516ee58b6"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "drillgear/0156",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ADrilling+a+gear+wheel+on+a+turning+machine.WebM&oldid=1210150837",
+        "source_sha256": "25b1448fb5bcfa750a5b4bf0c5ba5a8be769f3340c351db5c6e12b50ae987824",
+        "files": {
+          "F0.png": "dd3a6ff0ac2935d557998a5328154447e412832a87224da297ff598645f53f61",
+          "F1.png": "fd5d0f50478145219c5b41ccf5740805b7a90c1a067adb8bd5696be40a01dcbb",
+          "F2.png": "24809961681a5c8e8c3c5a9777c10a0bb964cae7e40c0b2d4defdd4f7a47ccf4"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "drillgear/0228",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ADrilling+a+gear+wheel+on+a+turning+machine.WebM&oldid=1210150837",
+        "source_sha256": "25b1448fb5bcfa750a5b4bf0c5ba5a8be769f3340c351db5c6e12b50ae987824",
+        "files": {
+          "F0.png": "d4833b9cb91febdea31b94a2669060aa39cee0ce66b7c33ad1d50d1a0bad9b92",
+          "F1.png": "1352d15141a27f0c6a320506147f9c78ce9ca9451bd7d8ce543858a090fd98ca",
+          "F2.png": "d6d03f0bacd5ece0dba1b1bb98826de4b95e1ee935b037f4f0dfaa8184129676"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "drillgear/0264",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ADrilling+a+gear+wheel+on+a+turning+machine.WebM&oldid=1210150837",
+        "source_sha256": "25b1448fb5bcfa750a5b4bf0c5ba5a8be769f3340c351db5c6e12b50ae987824",
+        "files": {
+          "F0.png": "7e26698cc71f31694922448dd3c355383dd55e1db8095080aa98c5b7ee64320a",
+          "F1.png": "68dfa6523ee1f4a262eab9288b86325999f39862b3dd9cedea3633bca1dbe988",
+          "F2.png": "eb9e14945673bf6c648035fbba32f03f3d903fb5a3473f2480337b1ad791b8a2"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "drillgear/0360",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ADrilling+a+gear+wheel+on+a+turning+machine.WebM&oldid=1210150837",
+        "source_sha256": "25b1448fb5bcfa750a5b4bf0c5ba5a8be769f3340c351db5c6e12b50ae987824",
+        "files": {
+          "F0.png": "5db6eb64f477ac03f7a76c14b28d3597de7247068384ee4d798c9b0d135a73d8",
+          "F1.png": "46878ea6c08c18f513572acfe9dfc56dc3f5d9f4679cdb03d26eed35c0b1cb0c",
+          "F2.png": "d9b37a357f6aa6c90771e30be4f0a4a2debad28772c415578bb532e295489467"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "finlathe/0132",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3ALathe+in+Finland.webm&oldid=1102896139",
+        "source_sha256": "49c1aeb39b3786b0de734dbe73768eb5e482447d49cb8f6648c220007ffb8473",
+        "files": {
+          "F0.png": "b3e223d9f6dda44ee146724cf71b5ec8260c39d8a843c8a762ca465f08326e93",
+          "F1.png": "64836884642c41966e9aa7fe8bed0d05b5614ccc15e21e014c115ddb1f266c4c",
+          "F2.png": "74a516f8ca0cc083f0ea1bbf5537157e0abaded21b8596127a076292660a3f89"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "wasp/0156",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWasps+entering+and+leaving.webm&oldid=452609868",
+        "source_sha256": "de16f86562bd331f5c6dd87b22ae4ffe01ee0d6b726ef0cf5c9ce4111fd375fe",
+        "files": {
+          "F0.png": "e3561d7054528b50a27ec31a82cf7a77a3620db411f1cc386f8505ec232b9e7c",
+          "F1.png": "ee51e25ab3f6b36f0e8fbb5dbea8f8cdbf5a70b78efa8dafe06eae79fa1cac28",
+          "F2.png": "775290f4acbde6aa36f3f9ade6cf6a9934069ba6adacbac8b254c4b165ec0c42"
+        },
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "wasp/0180",
+        "source_url": "https://commons.wikimedia.org/w/index.php?title=File%3AWasps+entering+and+leaving.webm&oldid=452609868",
+        "source_sha256": "de16f86562bd331f5c6dd87b22ae4ffe01ee0d6b726ef0cf5c9ce4111fd375fe",
+        "files": {
+          "F0.png": "9812078450cbaa14fed68b5783fc7852bb74b053d7ebca6303721ae93de84114",
+          "F1.png": "c6ffb406c8d913c7d1a9679ec7d11a92245528824afe92a2f571db03898cabb6",
+          "F2.png": "11ef79dbcaad79b0a489f688814b2433b5f1574709ee8922d8cb9ecd80b5d07b"
+        },
+        "license": "CC0-1.0"
+      }
+    ],
+    "film_admitted": [
+      {
+        "id": "drillgear/0000",
+        "source_sha256": "25b1448fb5bcfa750a5b4bf0c5ba5a8be769f3340c351db5c6e12b50ae987824",
+        "license": "CC0-1.0",
+        "teacher_sha256": "4055af7c280d8d06b2c40a7045147e72630ab530b3e7059c65feca230db06759"
+      },
+      {
+        "id": "wasp/0156",
+        "source_sha256": "de16f86562bd331f5c6dd87b22ae4ffe01ee0d6b726ef0cf5c9ce4111fd375fe",
+        "license": "CC0-1.0",
+        "teacher_sha256": "3012f5c290a91d33f6cb744596aac91c7a80b981328e5d4722671fa42cdaf7eb"
+      }
+    ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "jst": "2026-12-10T00:51:50+09:00",
+  "jst": "2026-12-10T01:19:38+09:00",
   "phase": "Real-source paired FILM continuation",
   "stats": {
     "by_scene": {
@@ -2468,6 +2468,239 @@
         28.527316767167523,
         0.7524156828721364
       ]
+    },
+    "gpu_steps": 0,
+    "added_fees": 0,
+    "commercial_release_approved": false
+  },
+  "real_motion_0113_actual": {
+    "jst": "2026-12-10T01:19:38+09:00",
+    "acquisition": {
+      "verified": 6,
+      "intended": [
+        "finlathe",
+        "drillgear",
+        "ants",
+        "snail",
+        "wasp",
+        "birds",
+        "spring",
+        "clockdrive"
+      ],
+      "issues": [
+        {
+          "source": "snail",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        },
+        {
+          "source": "clockdrive",
+          "error": "AssertionError",
+          "reason": "original SHA-1 already registered; skipped before download"
+        }
+      ],
+      "rate_limit": null
+    },
+    "filtered_source_count": 5,
+    "excluded_source_count": 1,
+    "screened_candidates": 182,
+    "candidate_disposition": {
+      "visual_rejected": 95,
+      "near_duplicate": 42,
+      "cut_or_excess_motion": 35,
+      "admitted": 8,
+      "low_motion": 2
+    },
+    "screen_cpu_s": 10.200008654000158,
+    "observed_end_to_end_sample_admission_s": 262.33465456962585,
+    "accepted_supervised_groups_new": 8,
+    "accepted_supervised_groups_total": 91,
+    "new_independent_video_sources": 3,
+    "independent_video_sources_total": 39,
+    "official_cpu_film_calls": 14,
+    "official_cpu_film_average_s": 0.7891992265001265,
+    "official_cpu_film_qc_cache_s": 0.029399243142831568,
+    "film_decisions": {
+      "admit": 2,
+      "auto_reject": 12
+    },
+    "film_rejections_overlapping": {
+      "motion_roi_psnr_below_21": 12,
+      "psnr_below_28": 10,
+      "ssim_below_0.90": 7
+    },
+    "new_true_kd_groups": 2,
+    "new_true_kd_sources": 2,
+    "total_true_kd_groups": 27,
+    "cpu_paired_updates_each": 2,
+    "active_optimizer_s": {
+      "film_kd": 9.164914652999869,
+      "supervision": 9.646242783000162
+    },
+    "recorded_absolute_step": 58,
+    "checkpoint": {
+      "film_kd": {
+        "mode": "film_kd",
+        "parent_step": 56,
+        "parent_weights_sha256": "786fae66cf758b62bdba0c195c50a899f27674a6470279bce89e9a2daf2c743d",
+        "parent_optimizer_sha256": "2c3c1ca6146cb6118e81187afa4d8b668e0e0e1994f4882964beccc98f057585",
+        "absolute_step": 58,
+        "actual_new_steps": 2,
+        "weights": "LeonFrame_V01_film_kd_Step58_Weights.pt",
+        "resume": "LeonFrame_V01_film_kd_Step58_Resume.pt",
+        "sha256": {
+          "weights": "a6da2737b84d653e825ef17ca92dbfe3f9707d9b4a42f5724fa7877541a5a548",
+          "optimizer_rng_cursor": "1754e8d505901ad5ac9997d41c128585e247c50b7e7bc9d75dd7e9d9ad85cedd"
+        },
+        "runs": [
+          {
+            "absolute_step": 57,
+            "group": "drillgear/0000",
+            "true_frame_l1": 0.017580054060090333,
+            "teacher_l1": 0.014659380831290036,
+            "weighted_loss": 0.016484801308251917,
+            "teacher_output_gradient_norm_sum": 0.0023909538867883384,
+            "parameter_grad_norm": 0.15607987344264984,
+            "seconds": 4.748561379000421,
+            "device": "CPU",
+            "teacher_output_used": true
+          },
+          {
+            "absolute_step": 58,
+            "group": "wasp/0156",
+            "true_frame_l1": 0.0580012951977551,
+            "teacher_l1": 0.05704841041006148,
+            "weighted_loss": 0.057643963722512126,
+            "teacher_output_gradient_norm_sum": 0.0023910134041216224,
+            "parameter_grad_norm": 0.06731997430324554,
+            "seconds": 4.416353273999448,
+            "device": "CPU",
+            "teacher_output_used": true
+          }
+        ],
+        "reload_identical": true,
+        "wall_s": 14.983466643999236,
+        "peak_rss_mib": 1967.2734375
+      },
+      "supervision": {
+        "mode": "supervision",
+        "parent_step": 56,
+        "parent_weights_sha256": "8480369c0e446b80ae81abd6737c258e83caa24a5014b5562a0f9eb0c90b2e48",
+        "parent_optimizer_sha256": "a1662bc0a0f8395c77c4bc44181ab89957dbc7ef3a6fc1f6f9c9ea9e8b051b6d",
+        "absolute_step": 58,
+        "actual_new_steps": 2,
+        "weights": "LeonFrame_V01_supervision_Step58_Weights.pt",
+        "resume": "LeonFrame_V01_supervision_Step58_Resume.pt",
+        "sha256": {
+          "weights": "4ad5be17d5aa150da167af320a8413dcd4b199f8a0aec655901da770f44af75d",
+          "optimizer_rng_cursor": "83ae5401e78f94b61093d577d37cfbfa13e29c12f9a9ebd44e728c3170d813db"
+        },
+        "runs": [
+          {
+            "absolute_step": 57,
+            "group": "drillgear/0000",
+            "true_frame_l1": 0.01755551079986617,
+            "teacher_l1": null,
+            "weighted_loss": 0.01755551079986617,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.1482376754283905,
+            "seconds": 4.875372565000362,
+            "device": "CPU",
+            "teacher_output_used": false
+          },
+          {
+            "absolute_step": 58,
+            "group": "wasp/0156",
+            "true_frame_l1": 0.05797939118929207,
+            "teacher_l1": null,
+            "weighted_loss": 0.05797939118929207,
+            "teacher_output_gradient_norm_sum": null,
+            "parameter_grad_norm": 0.05535298213362694,
+            "seconds": 4.7708702179998,
+            "device": "CPU",
+            "teacher_output_used": false
+          }
+        ],
+        "reload_identical": true,
+        "wall_s": 14.022706011999617,
+        "peak_rss_mib": 1964.66015625
+      }
+    },
+    "fixed_regression": {
+      "film_kd": [
+        24.771579623004534,
+        0.659159803390503
+      ],
+      "supervision": [
+        24.79830742288903,
+        0.6592954079310099
+      ],
+      "step31": [
+        24.55575530567965,
+        0.6558766802151997
+      ],
+      "prior_kd": [
+        24.647627209161584,
+        0.6586278518040974
+      ],
+      "prior_supervision": [
+        24.655677024979763,
+        0.6586527407169342
+      ],
+      "farneback": [
+        28.527316767167523,
+        0.7524156828721364
+      ]
+    },
+    "fixed_regression_by_scene": {
+      "new_eval": true,
+      "observed_per_source": {
+        "insect": {
+          "n": 3,
+          "kd_psnr": 19.194946814882943,
+          "sup_psnr": 19.195203724511746,
+          "same_budget_control": "paired",
+          "previous_kd_psnr": 19.19500861345579,
+          "farneback_psnr": 21.153395874461356,
+          "delta_db": -6.179857284749346e-05
+        },
+        "mobile": {
+          "n": 3,
+          "kd_psnr": 26.661741122737773,
+          "sup_psnr": 26.662467855737432,
+          "same_budget_control": "paired",
+          "previous_kd_psnr": 26.658475232731845,
+          "farneback_psnr": 31.697022004865026,
+          "delta_db": 0.0032658900059274742
+        },
+        "pool": {
+          "n": 3,
+          "kd_psnr": 39.88322711974881,
+          "sup_psnr": 40.01631343007774,
+          "same_budget_control": "paired",
+          "previous_kd_psnr": 39.26349121459654,
+          "farneback_psnr": 46.44129396086913,
+          "delta_db": 0.6197359051522682
+        },
+        "sands": {
+          "n": 3,
+          "kd_psnr": 22.77464321367258,
+          "sup_psnr": 22.77420203423125,
+          "same_budget_control": "paired",
+          "previous_kd_psnr": 22.77828997522318,
+          "farneback_psnr": 27.959251078432853,
+          "delta_db": -0.0036467615506019513
+        },
+        "water": {
+          "n": 3,
+          "kd_psnr": 15.343339843980567,
+          "sup_psnr": 15.343350069886988,
+          "same_budget_control": "paired",
+          "previous_kd_psnr": 15.342871009800572,
+          "farneback_psnr": 15.385620917209254,
+          "delta_db": 0.0004688341799958806
+        }
+      }
     },
     "gpu_steps": 0,
     "added_fees": 0,
